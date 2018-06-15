@@ -1,0 +1,1 @@
+This page can be a home for Analytics Hub best practices.
