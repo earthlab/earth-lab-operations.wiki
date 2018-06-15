@@ -1,4 +1,4 @@
-Welcome to the Analytics Hub wiki!
+# Welcome to the Analytics Hub wiki!
 
 This content is aimed at members of Earth Lab and the Analytics Hub. 
 We use this wiki to track the status of projects, track compute infrastructure, and assist with onboarding new team members. 
@@ -12,7 +12,7 @@ You may also find it useful to explore our [best practices](https://github.com/e
 
 ## Analytics Hub operations
 
-- [Incubator projects](https://github.com/earthlab/analytics-hub/wiki/Incubator-projects) are science projects that we undertake with Earth Lab members and affiliates that align with the vision of the Analytics Hub. 
+- [Incubator projects](https://github.com/earthlab/analytics-hub/wiki/Incubator-projects) are science projects that we undertake with Eardevelopmentth Lab members and affiliates that align with the vision of the Analytics Hub. 
 
 - [Software projects](https://github.com/earthlab/analytics-hub/wiki/Software-projects) include open source packages developed by our team and also those projects that receive contributions from the Analytics Hub (these contributions are useful for reporting purposes)
 
