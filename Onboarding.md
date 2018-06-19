@@ -21,10 +21,19 @@ As a member of Earth Lab you have access to a diverse range of resources to help
 ## Getting help
 
 Earth Lab and the Analytics Hub comprise a collaborative network of researchers that encompasses a wide variety of expertise. 
+Chances are, if you're stuck and need help with something, there is someone in Earth Lab that can point you in the right direction. 
+The following options are available to get help:
 
-- Slack (link to page, mention how to get access and ask for help)
-- E-mail (how to ask for help effectively)
-- Community incubator 
+- Ask on [Slack](https://cuearthlab.slack.com) for quick, informal help. See the channel #i-gotz-issuezzzz. To request access to the Earth Lab Slack workspace see: https://join.slack.com/t/cuearthlab/signup
+- [Create an issue on GitHub](https://help.github.com/articles/creating-an-issue/) and tag somebody with their GitHub user name e.g., @mbjoseph in the issue to send them a notification.  
+- E-mail can also work, but is less desirable than opening an issue on GitHub. 
+
+### How to ask for help
+
+You can get help more quickly when your question is easy to understand, and the problem is easy to reproduce.
+See [these guidelines on StackOverflow](https://stackoverflow.com/help/how-to-ask) for guidance on how to ask a good question. 
+If possible, point to a [Docker](https://github.com/earthlab/analytics-hub/wiki/Docker) image that you're using to ensure that your computational environment is reproducible. 
+This will help to avoid situations where it works on one person's computer and not elsewhere.
 
 ## Compute resources
 
