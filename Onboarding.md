@@ -28,7 +28,7 @@ The following options are available to get help:
 - [Create an issue on GitHub](https://help.github.com/articles/creating-an-issue/) and tag somebody with their GitHub user name e.g., @mbjoseph in the issue to send them a notification.  
 - E-mail can also work, but is less desirable than opening an issue on GitHub. 
 
-### How to ask for help
+### How to ask good questions
 
 You can get help more quickly when your question is easy to understand, and the problem is easy to reproduce.
 See [these guidelines on StackOverflow](https://stackoverflow.com/help/how-to-ask) for guidance on how to ask a good question. 
