@@ -28,7 +28,7 @@ The following options are available to get help:
 - [Create an issue on GitHub](https://help.github.com/articles/creating-an-issue/) and tag somebody with their GitHub user name e.g., @mbjoseph in the issue to send them a notification.  
 - E-mail can also work, but is less desirable than opening an issue on GitHub. 
 
-### How to ask good questions
+### Asking good questions
 
 You can get help more quickly when your question is easy to understand, and the problem is easy to reproduce.
 See [these guidelines on StackOverflow](https://stackoverflow.com/help/how-to-ask) for guidance on how to ask a good question. 
@@ -37,10 +37,11 @@ This will help to avoid situations where it works on one person's computer and n
 
 ## Compute resources
 
-- AWS 
-- HPC/RC resources
+Earth Lab uses cloud and high-performance computing resources to enable scalable scientific computing. 
+
+- [Cloud computing](https://github.com/earthlab/analytics-hub/wiki/Cloud-computing) via Amazon Web Services 
+- High performance computing via CU Boulder Research Computing
 
 ## IT Support
 
-- CIRES/OIT
-
+- Information technology support is available through the [Office of Information Technology](https://oit.colorado.edu/support/it-service-center)
