@@ -5,7 +5,7 @@ We use this wiki to track the status of projects, track compute infrastructure, 
 
 ## Onboarding for new Earth Lab members
 
-New to Earth Lab? https://github.com/earthlab/analytics-hub/wiki/Docker
+New to Earth Lab? 
 Check out our [onboarding page](https://github.com/earthlab/analytics-hub/wiki/Onboarding) for help getting started!
 You may also find it useful to explore our [best practices](https://github.com/earthlab/analytics-hub/wiki/Best-practices) wiki as you begin projects in Earth Lab.
 
