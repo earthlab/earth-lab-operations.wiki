@@ -8,7 +8,15 @@ As a member of Earth Lab you have access to a diverse range of resources to help
 
 ## Code of conduct
 
-TODO: add code of conduct/community guidelines
+- We are committed to providing a friendly, safe and welcoming environment for all, regardless of gender, sexual orientation, disability, ethnicity, religion, or similar personal characteristic.
+- Please be kind and courteous. There’s no need to be mean or rude. 
+- Code shaming is not helpful and will not be tolerated. Members of the Earth Lab community deserve a supportive learning environment to develop new skills.
+- Respect that people have differences of opinion and that every analysis, design, or implementation choice carries a trade-off and numerous costs. 
+- We don’t tolerate behavior that excludes people in socially marginalized groups.
+- Please avoid using nicknames that might detract from a friendly, safe and welcoming environment for all.
+- Any spamming, trolling, flaming, baiting or other attention-stealing behavior are not welcome.
+
+*Adapted from the [rOpenSci CoC](https://ropensci.github.io/dev_guide/policies.html#code-of-conduct), adapted from the [io.js CoC](https://github.com/nodejs/node/blob/v1.x/CONTRIBUTING.md#code-of-conduct), adapted from the [Rust CoC](https://github.com/rust-lang/rust/blob/master/CODE_OF_CONDUCT.md).
 
 ## Getting help
 
