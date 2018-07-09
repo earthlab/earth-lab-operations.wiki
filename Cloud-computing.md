@@ -19,4 +19,4 @@ The primary applications that we have for cloud computing are:
 
 ## Getting started
 
-<link to AWS quickstart tutorial>
+To get started, see our quick start tutorial: INSERT LINK HERE
