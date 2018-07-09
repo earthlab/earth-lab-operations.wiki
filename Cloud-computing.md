@@ -48,3 +48,4 @@ For more on EC2 see https://aws.amazon.com/ec2/
 
 Amazon S3 is basically a place to store data, kind of like an external hard drive.
 If you need a space to store data temporarily, S3 is relatively cheap and the transfer speeds from S3 to EC2 and from EC2 to S3 are very fast. 
+for more on S3 see https://aws.amazon.com/s3/
