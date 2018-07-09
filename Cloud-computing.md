@@ -38,5 +38,13 @@ Once you have your user name and password, log in to the AWS console here: https
 From here, you can access specific AWS services using the search bar. 
 We will cover two: 
 
-- EC2 ("Elastic Compute Cloud")
-- S3 ("Simple Storage Service")
+#### EC2 ("Elastic Compute Cloud")
+
+Amazon EC2 is basically a computer rental service. 
+In other words, if you need access to a computer with 8 CPUs and 32 GB of RAM, or a computer with a GPU, you can use EC2 to temporarily gain access, do your analysis, and pay by the hour only for the resources that you've used. 
+For more on EC2 see https://aws.amazon.com/ec2/
+
+#### S3 ("Simple Storage Service")
+
+Amazon S3 is basically a place to store data, kind of like an external hard drive.
+If you need a space to store data temporarily, S3 is relatively cheap and the transfer speeds from S3 to EC2 and from EC2 to S3 are very fast. 
