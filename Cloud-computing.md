@@ -19,4 +19,24 @@ The primary applications that we have for cloud computing are:
 
 ## Getting started
 
-To get started, see our quick start tutorial: INSERT LINK HERE
+### 1. Get AWS credentials
+
+To start using Amazon Web Services, you'll need AWS credentials. 
+Contact the Analytics Hub directly to get these. 
+Once your request is processed, you'll receive a CSV file with your user name, a temporary password, access key ID, secret access key, and a login link. 
+**Save this CSV file in a secure location on your computer**.
+
+Your AWS credentials should be kept secret. 
+Do not release them to the public, especially your password, access key ID, or secret access key. 
+In particular, never commit these to a git repository. 
+We have had these accidentally posted on GitHub in the past, and this is a major security risk. 
+
+### 2. Log in to the AWS console
+
+Once you have your user name and password, log in to the AWS console here: https://732215511434.signin.aws.amazon.com/console
+
+From here, you can access specific AWS services using the search bar. 
+We will cover two: 
+
+- EC2 ("Elastic Compute Cloud")
+- S3 ("Simple Storage Service")
