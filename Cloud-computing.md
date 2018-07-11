@@ -62,8 +62,12 @@ This will bring you to the EC2 Dashboard.
 
 Make sure that "Oregon"/US West (Oregon) is selected as your AWS region in the upper right. 
 If this is your first time logging in, your default region may be "Ohio"/US East (Ohio).
-All Earth Lab AWS infrastructure is built in this region, and many of the resources that we have will not be available for other regions. 
 
 ![](https://github.com/earthlab/analytics-hub/blob/master/fig/ec2-region-dropdown.png)
 
+#### Launching an instance
 
+Next, click the big blue button "Launch Instance".
+
+This will bring you to Step 1: Choose an Amazon Machine Image (AMI). 
+On the left panel, choose "My AMIs".
