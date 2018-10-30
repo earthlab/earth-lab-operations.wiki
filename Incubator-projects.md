@@ -25,6 +25,6 @@ https://github.com/joemcglinchy/<link_coming>
 
 This project investigates mapping urban cover type using DigitalGlobe multispectral satellite data acquired through their Geospatial Big Data (GBDX) platform.
 
-***Tracking wildfire spread using satellites machine learning***:
+***Tracking wildfire spread using IR satellites and machine learning***:
 
-This project is prototyping an approach to predict wildfire spread using GOES-16 ABI infrared observations and a machine leaning algorithm detecting hot spots and screening for clouds.
+This project is prototyping an approach to predict wildfire spread using GOES-16 ABI infrared observations and a machine leaning algorithm detecting hot spots and screening for clouds. The goal is to demonstrate a use case for the Tools-Applications-Processing (TAP) Lab as part o the CU-Boulder AIA Grant.
