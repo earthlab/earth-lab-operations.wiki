@@ -70,4 +70,5 @@ If this is your first time logging in, your default region may be "Ohio"/US East
 Next, click the big blue button "Launch Instance".
 
 This will bring you to Step 1: Choose an Amazon Machine Image (AMI). 
-On the left panel, choose "My AMIs".
+On the left panel, choose "My AMIs", and select the most recent YYYY-mm-dd-earthlab-docker image (see the AMI Name field): 
+
