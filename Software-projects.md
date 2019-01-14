@@ -6,6 +6,14 @@ This page is intended to provide better tracking of software contributions for o
 
 - **smapr** an R package to automate SMAP data discovery, acquisition, and processing: https://github.com/earthlab/smapr
 
+- **earthpy** a Python package to do basic spatial operations on vector and raster data (led by Leah Wasser): https://github.com/earthlab/earthpy
+
+- **eddi** R package for the NOAA Evaporative Demand Drought Index: https://github.com/earthlab/eddi
+
+- **leri** R package for the NOAA Lanscape Evaporative Response Index: https://github.com/earthlab/leri
+
+- **streamstats** Python package for interfacing with the USGS StreamStats API: https://github.com/earthlab/streamstats
+
 
 ## Projects we contribute to
 
