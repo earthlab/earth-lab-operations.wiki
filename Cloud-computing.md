@@ -166,3 +166,4 @@ You will probably see a message in your terminal that the authenticity of host `
 Type `yes` and hit enter to connect.
 You should now be connected to your EC2 instance. 
 
+Once you are connected, you are ready to launch your RStudio or Jupyter server via Docker. [Continue to the Docker instructions](https://github.com/earthlab/analytics-hub/wiki/Docker). 
