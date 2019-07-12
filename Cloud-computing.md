@@ -50,7 +50,7 @@ Amazon S3 is basically a place to store data, kind of like an external hard driv
 If you need a space to store data temporarily, S3 is relatively cheap and the transfer speeds from S3 to EC2 and from EC2 to S3 are very fast. 
 for more on S3 see https://aws.amazon.com/s3/
 
-### 3. Use RStudio or Jupyter on EC2
+### Launch and connect to an EC2 instance
 
 Next, we'll walk through our most common use case: setting up an RStudio or Jupyter Notebook instance on EC2. 
 The goal here is to deploy a familiar development environment in the cloud, and use a web browser to connect and do your work. 
