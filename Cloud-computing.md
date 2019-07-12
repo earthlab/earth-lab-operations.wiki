@@ -50,7 +50,7 @@ Amazon S3 is basically a place to store data, kind of like an external hard driv
 If you need a space to store data temporarily, S3 is relatively cheap and the transfer speeds from S3 to EC2 and from EC2 to S3 are very fast. 
 for more on S3 see https://aws.amazon.com/s3/
 
-### Launch and connect to an EC2 instance
+## Launch and connect to an EC2 instance
 
 Next, we'll walk through our most common use case: setting up an RStudio or Jupyter Notebook instance on EC2. 
 The goal here is to deploy a familiar development environment in the cloud, and use a web browser to connect and do your work. 
@@ -58,7 +58,7 @@ The goal here is to deploy a familiar development environment in the cloud, and 
 From the AWS console, find EC2 in the search bar and click on it.
 This will bring you to the EC2 Dashboard. 
 
-#### Selecting the Oregon region
+### Selecting the Oregon region
 
 Make sure that "Oregon"/US West (Oregon) is selected as your AWS region in the upper right. 
 If this is your first time logging in, your default region may be "Ohio"/US East (Ohio).
