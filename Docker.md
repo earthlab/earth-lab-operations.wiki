@@ -24,6 +24,14 @@ For a high level overview and "getting started" type of material see: https://do
 Earth Lab maintains RStudio Docker images based on the excellent [Rocker](https://www.rocker-project.org/) project. 
 For example, to launch our `r-spatial-aws` image that has RStudio, a bunch of spatial packages, and the AWS command line interface, follow the instructions on this page: https://cloud.docker.com/u/earthlab/repository/docker/earthlab/r-spatial-aws
 
+For example, if you are connected to an EC2 instance via SSH, run the following command from your terminal:
+
+```bash
+docker run -e PASSWORD=<<insert your password here>> -d -p 8787:8787 earthlab/r-spatial-aws
+```
+
+Then copy your EC2 instance's public DNS address and append `:8787` to the end in your web browser, e.g., navigating to the page `ec2-34-217-71-152.us-west-2.compute.amazonaws.com:8787`, replacing `ec2-34-217-71-152.us-west-2.compute.amazonaws.com` with your instance's address.
+
 ### Running a Jupyter notebook server 
 
 To run a Jupyter notebook server with conda and a bunch of spatial packages, you can check out the `earth-analytics-python-env` Docker image: https://cloud.docker.com/u/earthlab/repository/docker/earthlab/earth-analytics-python-env
