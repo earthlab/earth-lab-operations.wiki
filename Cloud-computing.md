@@ -65,10 +65,99 @@ If this is your first time logging in, your default region may be "Ohio"/US East
 
 ![](https://github.com/earthlab/analytics-hub/blob/master/fig/ec2-region-dropdown.png)
 
-#### Launching an instance
+### Launching an instance
 
 Next, click the big blue button "Launch Instance".
 
-This will bring you to Step 1: Choose an Amazon Machine Image (AMI). 
-On the left panel, choose "My AMIs", and select the most recent YYYY-mm-dd-earthlab-docker image (see the AMI Name field): 
+#### Step 1: Choose an Amazon Machine Image (AMI). 
 
+On the left panel, choose "My AMIs", and select the most recent YYYY-mm-dd-earthlab-docker image (see the AMI Name field). 
+
+#### Step 2: Choose an Instance Type
+
+Select the instance type that you need here. 
+It is helpful to know the requirements for CPU cores (vCPUs), and memory. 
+Choose the smallest instance that satisfies your requirements (instances that underutilize resources are automatically shut down). 
+More information on instance types are available here: https://aws.amazon.com/ec2/instance-types/
+
+Here are some suggestions for instance types. 
+
+- `m5.xlarge` for general purpose work (4 vCPUs, 16 GB of memory)
+- `r5.xlarge` for memory intensive work (4 vCPUs, 32 GB of memory)
+- `c5.xlarge` for compute intensive work (4 vCPUs, 8 GB of memory)
+
+Once you've selected your instance type, click "Next: Configure Instance Details".
+
+#### Step 3: Configure Instance Details
+
+The defaults can be left alone at this step. 
+Click "Next: Add Storage".
+
+#### Step 4: Add Storage
+
+This is where you specify the size of the hard disk associated with the instance. 
+You can change the "Size" field to set the number of GB you need. 
+Note that anything up to 30 GB is free. 
+It is important to estimate the amount of disk space needed ahead of time.
+
+Once you've set your hard disk size, click "Next: Add Tags".
+
+#### Step 5: Add Tags
+
+This is where you can name your instance. 
+Click "click to add a Name tag", and name your instance, e.g., `goes-active-fire-model`. 
+Tags are key/value pairs, so that your name tag has key "Name" and value "goes-active-fire-model" for example. 
+
+Then, click Next: Configure Security Group
+
+#### Step 6. Configure Security Group
+
+Security groups set the rules for how you and others can connect to your instance. 
+Click "Select an **existing** security group", and choose one of the following groups:
+
+- `jupyter-notebook` to use a Jupyter notebook
+- `rstudio` to use RStudio
+
+Please do not create new security groups unless absolutely necessary. And if you do, give them an informative name. 
+
+Then click the blue button "Review and Launch".
+
+#### Step 7: Review Instance Launch
+
+Confirm that your instance type, security group, etc. are correct then click "Launch".
+
+#### Selecting or creating a key pair
+
+Key pairs are necessary to connect to your instance.
+If you have never created a key pair, follow the instructions to create a new one, and give it the same name as your username (e.g., if your AWS username is `fflinstone`, call your key pair `fflinstone`.
+**Save your keypair in a secure location on your hard disk. 
+Do not commit this file to GitHub, or otherwise make it public.**
+
+If you have a key pair already, select it from the drop down list. 
+
+Check the box to acknowledge that you have the key pair then click "Launch Instances".
+This will take you to a Launch Status page where you can see that your instances are being launched. 
+Click the instance ID link or the "View Instances" button to see your instance in the list. 
+
+### Connecting to your instance
+
+Once you see that the Instance Sate is "running", you can connect to your instance. 
+To do so, open a bash terminal and navigate to the directory where your keypair `.pem` file is located. 
+If you have never used it before, you will need to change the permissions to not be publicly viewable:
+
+```
+cd directory/to/pem/file
+chmod 400 fflinstone.pem
+```
+
+replacing `fflinstone` with your username. 
+Then, from the EC2 console in your web browser, highlight your instance and copy the Public DNS (IPv4) address from the Description information at the bottom half of the page. 
+This will be something like `ec2-34-217-71-152.us-west-2.compute.amazonaws.com`. 
+
+To connect via ssh, from your terminal run the command:
+
+```
+ssh -i fflinstone.pem ec2-user@ec2-34-217-71-152.us-west-2.compute.amazonaws.com
+```
+
+substituting your username for `fflinstone` and your instance's Public DNS address for `ec2-34-217-71-152.us-west-2.compute.amazonaws.com`.
