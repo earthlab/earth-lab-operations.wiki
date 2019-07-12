@@ -161,3 +161,8 @@ ssh -i fflinstone.pem ec2-user@ec2-34-217-71-152.us-west-2.compute.amazonaws.com
 ```
 
 substituting your username for `fflinstone` and your instance's Public DNS address for `ec2-34-217-71-152.us-west-2.compute.amazonaws.com`.
+
+You will probably see a message in your terminal that the authenticity of host `ec2...` can't be established, and be prompted to enter yes/no to continue. 
+Type `yes` and hit enter to connect.
+You should now be connected to your EC2 instance. 
+
