@@ -167,3 +167,18 @@ Type `yes` and hit enter to connect.
 You should now be connected to your EC2 instance. 
 
 Once you are connected, you are ready to launch your RStudio or Jupyter server via Docker. [Continue to the Docker instructions](https://github.com/earthlab/analytics-hub/wiki/Docker). 
+
+### Terminating an instance
+
+To totally remove an instance and all of its data, you can terminate the instance: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html
+
+
+### Stopping an instance
+
+If you are done working with an instance for now, but want to return to it later, you have the option to stop the instance and then start it again later: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html
+
+While stopped, charges only accrue for disk space that is being held for the instance.
+Instances that are left stopped for multiple weeks will be terminated.
+
+Instance hard disks are meant only as temporary storage -- to save data for the long term, you should pull it down locally or save it in another cloud location. 
+For medium term storage, you have the option to use Amazon S3: https://aws.amazon.com/s3/
