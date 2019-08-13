@@ -22,7 +22,7 @@ For a high level overview and "getting started" type of material see: https://do
 ### Running RStudio
 
 Earth Lab maintains RStudio Docker images based on the excellent [Rocker](https://www.rocker-project.org/) project. 
-For example, to launch our `r-spatial-aws` image that has RStudio, a bunch of spatial packages, and the AWS command line interface, follow the instructions on this page: https://cloud.docker.com/u/earthlab/repository/docker/earthlab/r-spatial-aws
+For example, to launch our `r-spatial-aws` image that has RStudio, a bunch of spatial packages, and the AWS command line interface, follow the instructions on this page: https://hub.docker.com/r/earthlab/r-spatial-aws
 
 For example, if you are connected to an EC2 instance via SSH, run the following command from your terminal:
 
