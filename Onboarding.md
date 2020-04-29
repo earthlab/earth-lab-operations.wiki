@@ -45,3 +45,10 @@ Earth Lab uses cloud and high-performance computing resources to enable scalable
 ## IT Support
 
 - Information technology support is available through the [Office of Information Technology](https://oit.colorado.edu/support/it-service-center)
+
+## Other useful resources
+
+- [Earth Lab Polices and Procedures](https://docs.google.com/document/d/1EZK8EykMghvS_2ldt7dbdLlbz9lRbYYYjZkQR9RlJyk/edit)
+- [Post-doctoral Scholar Expectations and Contributions at Earth Lab](https://docs.google.com/document/d/1ri8oo-R75hwzL6VwGb8hUxy9gRHQoAg1wSW3S0eG8rA/edit)
+
+
