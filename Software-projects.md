@@ -14,7 +14,7 @@ This page is intended to provide better tracking of software contributions for o
 
 - **streamstats** Python package for interfacing with the USGS StreamStats API: https://github.com/earthlab/streamstats
 
--**cft** R package for subsetting and getting Climate model data from MACAv2Meteorological models (13 models): https://github.com/earthlab/cft
+- **cft** R package for subsetting and getting Climate model data from MACAv2Meteorological models (13 models): https://github.com/earthlab/cft
 
 
 ## Projects we contribute to
