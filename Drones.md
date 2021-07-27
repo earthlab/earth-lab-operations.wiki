@@ -1,1 +1,38 @@
 placeholder and add links to drone repo
+Earth Lab drone repository: https://github.com/earthlab/el-drones
+
+Current Earth Lab drones 
+* DJI M600 (6-rotor)
+    * Use Cases
+         * heavy payload flights, e.g., kernel camera. Can support lidar and hyperspectral if needed down the road
+    * Vendor for troubleshooting: DJI support: https://www.dji.com/support
+    * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
+* DJI M300 RTK (4-rotor)
+    * Use Cases
+         * heavy payload flights, currently equipped with MicaSense Dual Camera system
+         * can support lidar and hyperspectral, and thermal, if needed down the road
+    * Vendor for troubleshooting: DJI support: https://www.dji.com/support
+    * Flight Planning: DJI Pilot, currently Android, on smart controller. UgCS is also another option for flight planning.
+* DJI Phantom 4 Pro (4-rotor)
+    * Use Cases
+         * high-res natural color orthomosaic and structure
+    * Vendor for troubleshooting: DJI support: https://www.dji.com/support
+    * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
+    
+
+Data processing: https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_metashape_workflow.md
+* Typical workflow using Agisoft Metashape ([current licenses](https://docs.google.com/spreadsheets/d/1_qvB9C3G6XwuJrlLi8RPSpw5xS-kf-VXbsGDnKt1EKE/edit#gid=0)) is:
+1) load cameras, deselect any cameras that are not relevant to processing
+   * if a multispectral camera, have a folder containing images for each band. Select high contrast band as main camera, typically green band.
+2) Align Cameras, generates sparse point cloud
+3) Remove points obviously bad points from sparse point cloud
+4) Create Dense Point Cloud
+5) Remove obvious bad points from Dense Point Cloud
+6) Create DEM from Dense Point Cloud
+7) Create orthomosaic
+            8) Export products needed (e.g., Dense Point Cloud, DEM, orthomosaic)
+
+
+Drone piloting instructions – pilots who are certified for FAA Part 107 can fly the equipment by themselves or whenever they wish, but need to file Notice to Airmen (NOTAM) on 1800wxbrief.com for their flight area and day/time. Pilots who are certified via CU's Certificate of Authorization need to complete CU's flight school, which is offered https://www.colorado.edu/isc/flight-operations/ground-school-dates
+
+Drone purchasing information – purchasing can be done as needed under $10000 with a procurement card. Larger invoices must be formally approved by CIRES. When drone is acquired, it needs to be registered with FAA for $5, and registration number attached to drone body. Registration is done via https://faadronezone.faa.gov/
