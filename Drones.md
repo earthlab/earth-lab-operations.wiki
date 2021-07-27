@@ -1,4 +1,3 @@
-placeholder and add links to drone repo
 Earth Lab drone repository: https://github.com/earthlab/el-drones
 
 Current Earth Lab drones 
