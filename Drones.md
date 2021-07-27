@@ -1,18 +1,18 @@
 Earth Lab drone repository: https://github.com/earthlab/el-drones
 
 Current Earth Lab drones 
-* DJI M600 (6-rotor)
+* DJI M600 (6-rotor) ID: FA3EMKTK9N
     * Use Cases
          * heavy payload flights, e.g., kernel camera. Can support lidar and hyperspectral if needed down the road
     * Vendor for troubleshooting: DJI support: https://www.dji.com/support
     * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
-* DJI M300 RTK (4-rotor)
+* DJI M300 RTK (4-rotor) ID: FA37PNRWLH
     * Use Cases
          * heavy payload flights, currently equipped with MicaSense Dual Camera system
          * can support lidar and hyperspectral, and thermal, if needed down the road
     * Vendor for troubleshooting: DJI support: https://www.dji.com/support
     * Flight Planning: DJI Pilot, currently Android, on smart controller. UgCS is also another option for flight planning.
-* DJI Phantom 4 Pro (4-rotor)
+* DJI Phantom 4 Pro (4-rotor) ID: FA3KNPAXCR
     * Use Cases
          * high-res natural color orthomosaic and structure
     * Vendor for troubleshooting: DJI support: https://www.dji.com/support
