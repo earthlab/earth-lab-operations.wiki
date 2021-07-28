@@ -11,10 +11,27 @@ Current Earth Lab drones
          * heavy payload flights, currently equipped with MicaSense Dual Camera system
          * can support lidar and hyperspectral, and thermal, if needed down the road
     * Vendor for troubleshooting: DJI support: https://www.dji.com/support
+        * download DJI Assistant 2 for Matrice Enterprise
     * Flight Planning: DJI Pilot, currently Android, on smart controller. UgCS is also another option for flight planning.
         * [Terrain following in DJI Pilot](https://www.youtube.com/watch?v=Q2fEdt21jNo&ab_channel=DJIEnterprise)
         * upload either by direct USB connection, or bluetooth via laptop worked as well.
         * [mapping mission basics video](https://www.youtube.com/watch?v=92RgLBJcViI&ab_channel=DJIEnterprise)
+    * flight execution
+        * once micasense is powered on via M300, connect to its wifi at http://192.168.10.254/ to ensure everything is working properly
+        * trigger mode on micasense web interface is currently set to Overlap. Set height to same as in DJI pilot for flight plan. Height tolerance, I have set to 10m.
+    * Data Processing
+        * Red camera SD card filename mapping, IMG_0000_1 == IMG_<image_number>_<band>, i believe
+            * 1 == Blue
+            * 2 == Green
+            * 3 == Red
+            * 4 == NIR
+            * 5 == Red Edge
+        * Blue camera SD card filename mapping, IMG_0000_1 == IMG_<image_number>_<band>, i believe
+            * 6 == Blue-444
+            * 7 == Green-531
+            * 8 == Red-650
+            * 9 == Red edge-705
+            * 10 == Red edge-740
 * DJI Phantom 4 Pro (4-rotor) ID: FA3KNPAXCR
     * Use Cases
          * high-res natural color orthomosaic and structure
