@@ -20,13 +20,13 @@ Current Earth Lab drones
         * once micasense is powered on via M300, connect to its wifi at http://192.168.10.254/ to ensure everything is working properly
         * trigger mode on micasense web interface is currently set to Overlap. Set height to same as in DJI pilot for flight plan. Height tolerance, I have set to 10m.
     * Data Processing
-        * Red camera SD card filename mapping, IMG_0000_1 == IMG_<image_number>_<band>, i believe
+        * Red camera SD card filename mapping, IMG_0000_1 == IMG_IMAGNEUMBER_BAND, i believe
             * 1 == Blue
             * 2 == Green
             * 3 == Red
             * 4 == NIR
             * 5 == Red Edge
-        * Blue camera SD card filename mapping, IMG_0000_1 == IMG_<image_number>_<band>, i believe
+        * Blue camera SD card filename mapping, IMG_0000_1 == IMG_IMAGNEUMBER_BAND, i believe
             * 6 == Blue-444
             * 7 == Green-531
             * 8 == Red-650
