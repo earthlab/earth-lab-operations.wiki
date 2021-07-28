@@ -13,6 +13,7 @@ Current Earth Lab drones
     * Vendor for troubleshooting: DJI support: https://www.dji.com/support
     * Flight Planning: DJI Pilot, currently Android, on smart controller. UgCS is also another option for flight planning.
         * [Terrain following in DJI Pilot](https://www.youtube.com/watch?v=Q2fEdt21jNo&ab_channel=DJIEnterprise)
+        * load onto SD card on smart controller
 * DJI Phantom 4 Pro (4-rotor) ID: FA3KNPAXCR
     * Use Cases
          * high-res natural color orthomosaic and structure
