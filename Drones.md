@@ -21,6 +21,7 @@ Current Earth Lab drones
         * trigger mode on micasense web interface is currently set to Overlap. Set height to same as in DJI pilot for flight plan. Height tolerance, I have set to 10m.
     * Data Processing
         * [Manually capture an image of the calibration panel](https://support.micasense.com/hc/en-us/articles/1500001975662), either from the web interface or manually pressing the capture button on the camera (red button). With two people in the field, one can press the capture button to verify the image and one can hold the UAV over the panel. 
+            * [Note how to utilize the calibration images in Metashape](https://support.micasense.com/hc/en-us/articles/360002693373-Process-MicaSense-sensor-data-in-Agisoft-Metashape)
         * Red camera SD card filename mapping, IMG_0000_1 == IMG_IMAGNEUMBER_BAND, i believe
             * 1 == Blue
             * 2 == Green
