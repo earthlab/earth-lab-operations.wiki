@@ -18,7 +18,7 @@ Current Earth Lab drones
         * [mapping mission basics video](https://www.youtube.com/watch?v=92RgLBJcViI&ab_channel=DJIEnterprise)
     * flight execution
         * once micasense is powered on via M300, connect to its wifi at http://192.168.10.254/ to ensure everything is working properly
-        * trigger mode on micasense web interface is currently set to Overlap. Set height to same as in DJI pilot for flight plan. Height tolerance, I have set to 10m.
+        * trigger mode on micasense web interface is currently set to Overlap. Set height to same as in DJI pilot for flight plan (ensure units are the same!). Height tolerance, I have set to 10m. DJI Pilot should be set to 'timed interval' photo mode.
     * Data Processing
         * [Manually capture an image of the calibration panel](https://support.micasense.com/hc/en-us/articles/1500001975662), either from the web interface or manually pressing the capture button on the camera (red button). With two people in the field, one can press the capture button to verify the image and one can hold the UAV over the panel. 
             * [Note how to utilize the calibration images in Metashape](https://support.micasense.com/hc/en-us/articles/360002693373-Process-MicaSense-sensor-data-in-Agisoft-Metashape)
