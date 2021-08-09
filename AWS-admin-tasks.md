@@ -2,11 +2,11 @@
 
 - Forward monthly budget e-mails from AWS to Earth Lab program manager
 - Manage IAM keys
-- Add new users
-  * Naming conventions for users is e.g., `fflinstone` for Fred Flinstone
-  * Add users to the S3 and EC2 group
-  * Download CSV credential file, share with new user, and warn about keeping them private
-- Remove old users (~1 inactivity)
+  - Add new users
+      * Naming conventions for users is e.g., `fflinstone` for Fred Flinstone
+      * Add users to the S3 and EC2 group
+      * Download CSV credential file, share with new user, and warn about keeping them private
+  - Remove old users (~1 inactivity)
 
 ## Managing resources
 
