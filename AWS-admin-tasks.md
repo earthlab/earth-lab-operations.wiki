@@ -6,7 +6,7 @@
       * Naming conventions for users is e.g., `fflinstone` for Fred Flinstone
       * Add users to the S3 and EC2 group
       * Download CSV credential file, share with new user, and warn about keeping them private
-  - Remove old users (~1 inactivity)
+  - Remove old users (~1 year inactivity)
 
 ## Managing resources
 
