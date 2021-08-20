@@ -36,5 +36,15 @@ Then copy your EC2 instance's public DNS address and append `:8787` to the end i
 
 To run a Jupyter notebook server with conda and a bunch of spatial packages, you can check out the `earth-analytics-python-env` Docker image: https://cloud.docker.com/u/earthlab/repository/docker/earthlab/earth-analytics-python-env
 
+### Integrating Docker into your Workflows and Publishing to Docker Hub using Github Actions
+You can find out how to setup secrets to authenticate with docker here:
+https://medium.com/platformer-blog/lets-publish-a-docker-image-to-docker-hub-using-a-github-action-f0b17e5cceb3
 
+and here is how to push an image to Docker Hub from the Main Branch: 
+https://github.com/earthlab/r-python-eds-lessons-env/blob/main/.github/workflows/build-push-image.yml
+
+The way it is setup:
+* The secrets are in our repo vs the organization. Secrets are the login credentials for pushing to the repo
+* Right now you can see two actions. One is build-push-image.yml - that pushes to docker hub anytime someone commits to the MAIN branch. The build-image.yml file just tests the image so if someone opens a pull request you can see if the image will break or not.
+* Best practice would be an action that pushes when you create a tagged release. This will really make it easy to tag only when you want to push a new image. 
 
