@@ -1,6 +1,6 @@
 Earth Lab drone repository: https://github.com/earthlab/el-drones
 
-# Current Earth Lab drones 
+# Current Earth Lab Drones 
 * DJI M600 (6-rotor) ID: FA3EMKTK9N
     * Use Cases
          * heavy payload flights, e.g., kernel camera. Can support lidar and hyperspectral if needed down the road
@@ -41,7 +41,7 @@ Earth Lab drone repository: https://github.com/earthlab/el-drones
     * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
     
 
-# Data processing
+# Data Processing
 https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_metashape_workflow.md
 * Typical workflow using Agisoft Metashape ([current licenses](https://docs.google.com/spreadsheets/d/1_qvB9C3G6XwuJrlLi8RPSpw5xS-kf-VXbsGDnKt1EKE/edit#gid=0)) is:
 1. load cameras, deselect any cameras that are not relevant to processing
@@ -55,7 +55,7 @@ https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_m
 8. Export products needed (e.g., Dense Point Cloud, DEM, orthomosaic)
 
 
-# Drone pilot certifications
+# Drone Pilot Certifications
 There are two options:
 1. The CU course. In MyCUInfo, launch skillsoft and search for: "UCB: UAS Initial Pilot Training".
 2. Part 107 Certification (https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot/#ftp).
@@ -73,8 +73,8 @@ For ecology operations, we aren’t usually taking advantage of any of the speci
 # Drone Visual Observer Training
 In MyCUInfo, launch skillsoft and on the left click on "Instructor led training", then in the mid-top right click "search for sessions" then type in "pilot" then it will come up.
 
-# Drone piloting instructions
+# Drone Piloting Instructions
 Pilots who are certified for FAA Part 107 can fly the equipment by themselves or whenever they wish, but need to have contacted the Director of Flight Operations with your Remote Pilot Certificate credentials to be put on the CU Boulder list of approved Part 107 pilots. Pilots who are certified via CU's Certificate of Authorization need to complete CU's flight school, which is offered https://www.colorado.edu/isc/flight-operations/ground-school-dates
 
-# Drone purchasing information
+# Drone Purchasing Information
 Purchasing can be done as needed under $10000 with a procurement card. Larger invoices must be formally approved by CIRES. When drone is acquired, it needs to be registered with FAA for $5, and registration number attached to drone body. Registration is done via https://faadronezone.faa.gov/
