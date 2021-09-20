@@ -1,6 +1,6 @@
 Earth Lab drone repository: https://github.com/earthlab/el-drones
 
-Current Earth Lab drones 
+# Current Earth Lab drones 
 * DJI M600 (6-rotor) ID: FA3EMKTK9N
     * Use Cases
          * heavy payload flights, e.g., kernel camera. Can support lidar and hyperspectral if needed down the road
@@ -41,19 +41,40 @@ Current Earth Lab drones
     * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
     
 
-Data processing: https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_metashape_workflow.md
+# Data processing
+https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_metashape_workflow.md
 * Typical workflow using Agisoft Metashape ([current licenses](https://docs.google.com/spreadsheets/d/1_qvB9C3G6XwuJrlLi8RPSpw5xS-kf-VXbsGDnKt1EKE/edit#gid=0)) is:
-1) load cameras, deselect any cameras that are not relevant to processing
+1. load cameras, deselect any cameras that are not relevant to processing
    * if a multispectral camera, have a folder containing images for each band. Select high contrast band as main camera, typically green band.
-2) Align Cameras, generates sparse point cloud
-3) Remove points obviously bad points from sparse point cloud
-4) Create Dense Point Cloud
-5) Remove obvious bad points from Dense Point Cloud
-6) Create DEM from Dense Point Cloud
-7) Create orthomosaic
-            8) Export products needed (e.g., Dense Point Cloud, DEM, orthomosaic)
+2. Align Cameras, generates sparse point cloud
+3. Remove points obviously bad points from sparse point cloud
+4. Create Dense Point Cloud
+5. Remove obvious bad points from Dense Point Cloud
+6. Create DEM from Dense Point Cloud
+7. Create orthomosaic
+8. Export products needed (e.g., Dense Point Cloud, DEM, orthomosaic)
 
 
-Drone piloting instructions – pilots who are certified for FAA Part 107 can fly the equipment by themselves or whenever they wish, but need to have contacted the Director of Flight Operations with your Remote Pilot Certificate credentials to be put on the CU Boulder list of approved Part 107 pilots. Pilots who are certified via CU's Certificate of Authorization need to complete CU's flight school, which is offered https://www.colorado.edu/isc/flight-operations/ground-school-dates
+# Drone pilot certifications
+There are two options:
+1. The CU course. In MyCUInfo, launch skillsoft and search for: "UCB: UAS Initial Pilot Training".
+2. Part 107 Certification (https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot/#ftp).
+* The initial exam is $150 (last checked Sept 2021), but the re-certification exams (certification expires every 2 years) are online and free. 
+* Some advantages to being able to fly under the Part 107 rules:
+> * No need for a visual observer (though always nice to have one!)
+> * No need to wait until a spot in the CU course opens up
+> * It’s a transferable credential outside of CU Boulder
+> * There are no reporting requirements for your flight logs (though maybe still a good idea)
+> * No need to file NOTAMs (though still a good idea to look at the interactive map on 1800wxbrief.com to see what other operations might be nearby)
+> * You can fly aircraft that aren’t owned by CU Boulder
 
-Drone purchasing information – purchasing can be done as needed under $10000 with a procurement card. Larger invoices must be formally approved by CIRES. When drone is acquired, it needs to be registered with FAA for $5, and registration number attached to drone body. Registration is done via https://faadronezone.faa.gov/
+For ecology operations, we aren’t usually taking advantage of any of the specialized COAs that CU Boulder has with the FAA, so Part 107 grants you essentially the same privileges as the CU Boulder course (at least I haven’t found any situation where flying under the CU Boulder COA is more permissive than flying under Part 107). If the CU Boulder course is not available, one can also study with the Drone Pilot Ground School.  
+
+# Drone Visual Observer Training
+In MyCUInfo, launch skillsoft and on the left click on "Instructor led training", then in the mid-top right click "search for sessions" then type in "pilot" then it will come up.
+
+# Drone piloting instructions
+Pilots who are certified for FAA Part 107 can fly the equipment by themselves or whenever they wish, but need to have contacted the Director of Flight Operations with your Remote Pilot Certificate credentials to be put on the CU Boulder list of approved Part 107 pilots. Pilots who are certified via CU's Certificate of Authorization need to complete CU's flight school, which is offered https://www.colorado.edu/isc/flight-operations/ground-school-dates
+
+# Drone purchasing information
+Purchasing can be done as needed under $10000 with a procurement card. Larger invoices must be formally approved by CIRES. When drone is acquired, it needs to be registered with FAA for $5, and registration number attached to drone body. Registration is done via https://faadronezone.faa.gov/
