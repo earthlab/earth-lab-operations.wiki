@@ -58,7 +58,7 @@ https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_m
 https://github.com/earthlab/el-drones
 
 # Suggested Drone Data Management
-![Drone Data Management Figure](# Earth Lab Drone Equipment Inventory To check a drone out please look here for who has it (if it is checked out) and always include the owner when discussing transferring the drone from one keeper to another: https://docs.google.com/spreadsheets/d/1UFVvDG1vZknCRtNwIsbXtgmOwyINfELj-8rYWJgxLEo/edit#gid=0)
+![Drone Data Management Figure](https://drive.google.com/file/d/1YnQWwvRhbmYCjaDe-DrvprN9WkjFpoPS/view?usp=sharing)
 
 # Drone Pilot Certifications
 There are two options:
