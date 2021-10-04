@@ -1,6 +1,5 @@
-Earth Lab drone repository: https://github.com/earthlab/el-drones
-
-Earth Lab drone equipment inventory; to check a drone out please look here for who has it (if it is checked out) and always include the owner when discussing transferring the drone from one keeper to another: https://docs.google.com/spreadsheets/d/1UFVvDG1vZknCRtNwIsbXtgmOwyINfELj-8rYWJgxLEo/edit#gid=0
+# Earth Lab drone equipment inventory
+To check a drone out please look here for who has it (if it is checked out) and always include the owner when discussing transferring the drone from one keeper to another: https://docs.google.com/spreadsheets/d/1UFVvDG1vZknCRtNwIsbXtgmOwyINfELj-8rYWJgxLEo/edit#gid=0
 
 # Current Earth Lab Drones 
 * DJI M600 (6-rotor) ID: FA3EMKTK9N
@@ -56,6 +55,11 @@ https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_m
 7. Create orthomosaic
 8. Export products needed (e.g., Dense Point Cloud, DEM, orthomosaic)
 
+# Earth Lab drone repository
+https://github.com/earthlab/el-drones
+
+# Suggested Drone Data Management
+![](https://drive.google.com/file/d/1YnQWwvRhbmYCjaDe-DrvprN9WkjFpoPS/view?usp=sharing)
 
 # Drone Pilot Certifications
 There are two options:
