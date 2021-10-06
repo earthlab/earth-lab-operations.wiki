@@ -1,5 +1,6 @@
 # Team Task Tracking using Trello
 [https://trello.com/b/xfugb8Xi/earthlab-analytics-hub](TRELLO board)
+https://trello.com/b/xfugb8Xi/earthlab-analytics-hub 
 
 We use an open, transparent task tracking system to help us better serve Earth Lab and enable us to work as a team to:
 * track workloads
