@@ -14,7 +14,7 @@ Message the Analytics Hub Director an email address they'd like to authorize to 
 # Instructions for using Trello Board
 [https://drive.google.com/file/d/11DRcLfZQ5TQqlr2DxDt_kLM7nMIOzKdJ/view?usp=sharing](PDF Instructions about board organization and how-two steps on actions)
 
-# Board Organization
+## Board Organization
 * Swim Lanes are based on borad timelines of activity:
 > * This Week – URGENT/Pressing matters for “this week”
 > * Next Week – A look ahead to what’s ahead for “next week”
@@ -30,7 +30,7 @@ Within each card, you will find:
 > * Members that include the people working on that effort
 > * Comments – these can include major status updates on the effort or information updates about the activity
 
-# Actions
+## Actions
 * Search for your cards (see PDF)
 * When an activity is done, you can “archive it” in the lower right of each card
 * “Watch” cards or activities that you are not directly involved in, but interested to learn more
