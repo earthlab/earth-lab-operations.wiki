@@ -23,7 +23,7 @@ PDF Instructions about board organization and how-two steps on actions found her
 > * On Hold – Thing that are in the works, with no actions by Analytics Hub
 > * Parking Lot – Things we would like to do, but have no pressing need to do
 * Within each swim lane you will find cards, these are dedicated efforts organized by subject matter
-Within each card, you will find: 
+within each card, you will find: 
 > * A description of the effort with any links to important information
 > * To-Do lists by team member
 > * Labels that specify the type of work that it is for the Analytics Hub
