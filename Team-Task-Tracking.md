@@ -12,7 +12,7 @@ We use an open, transparent task tracking system to help us better serve Earth L
 Message the Analytics Hub Director an email address they'd like to authorize to see our board and provide which activities need help by the Analytics Hub. We likely already have a card on the board for you, but if not, we can create one and tag those working together.
 
 # Instructions for using Trello Board
-PDF Instructions about board organization and how-two steps on actions found here: https://drive.google.com/file/d/11DRcLfZQ5TQqlr2DxDt_kLM7nMIOzKdJ/view?usp=sharing
+PDF Instructions about board organization and how-to steps on actions found here: https://drive.google.com/file/d/11DRcLfZQ5TQqlr2DxDt_kLM7nMIOzKdJ/view?usp=sharing
 
 ## Board Organization
 * Swim Lanes are based on borad timelines of activity:
