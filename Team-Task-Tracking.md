@@ -22,13 +22,13 @@ PDF Instructions about board organization and how-to steps on actions found here
 > * When You Get To It – No urgency, but there is always work to do
 > * On Hold – Thing that are in the works, with no actions by Analytics Hub
 > * Parking Lot – Things we would like to do, but have no pressing need to do
-* Within each swim lane you will find cards, these are dedicated efforts organized by subject matter
-within each card, you will find: 
-> * A description of the effort with any links to important information
-> * To-Do lists by team member
-> * Labels that specify the type of work that it is for the Analytics Hub
-> * Members that include the people working on that effort
-> * Comments – these can include major status updates on the effort or information updates about the activity
+* Within each swim lane you will find cards, these are “projects” that are common themes, or dedicated efforts/focus areas, for our work
+* Within each card, you will find: 
+> *  Description of the effort with any links to important information
+> *  To-Do lists by sub-task/ sub-project
+> *  Labels that specify the type of work that it is for the Analytics Hub
+> *  Members that include the people working on that effort
+> *  Comments – these can include major status updates on the effort or information updates about the activity
 
 ## Actions
 * Search for your cards (see next slides for how to)
