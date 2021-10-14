@@ -31,8 +31,13 @@ within each card, you will find:
 > * Comments – these can include major status updates on the effort or information updates about the activity
 
 ## Actions
-* Search for your cards (see PDF)
-* When an activity is done, you can “archive it” in the lower right of each card
-* “Watch” cards or activities that you are not directly involved in, but interested to learn more
-* Add checklists – try to keep these thematic/categorical – e.g., each members’ to-do; this is flexible how each team decides to define these based on the context of the activity
+* Search for your cards (see next slides for how to)
+* Watch cards or activities that you are not directly involved in, but interested to learn more
+* Add checklists – try to keep these thematic/categorical – e.g., each members’ to-do or “sub-projects” under the larger effort; this is flexible how each team decides to define these based on the context of the “project”
+* Archive and Unarchive
+> * As cards are “projects” or dedicated efforts, they likely won’t be archived
+* Features Coming Soon
+> * Tag People (use the “@” symbol) on specific tasks
+> * Add Due Dates on specific tasks
+
 
