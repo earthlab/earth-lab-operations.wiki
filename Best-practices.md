@@ -9,6 +9,9 @@ How do you decide between HPC and Cloud?
 * Petalibrary/SUMMIT - non-urgent jobs that can wait in a queue and require personal data (e.g., drone)
 * AWS - access to NASA/ESA big data (which is moving to AWS for NASA) that needs big processing on our time not waiting for free compute credits
 
+While parallelization and container vs VM implementations are relatively similar between these two scalable compute infrastructures, the chosen workflow will try to optimize different things. On the university HPC system, you try to game the queue system and maximize your resource allocation. On AWS, you're trying to keep costs down. You can work with Analytics Hub staff to learn more about how to alter your workflows.
+
+
 # FAIR Data Principles
 
 # CARE Data Principles
