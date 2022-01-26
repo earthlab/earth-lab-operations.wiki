@@ -28,7 +28,7 @@ HPC
 * Big compute (MCMC, simulations, future projections) that doesn’t require a ton of data for batch processing
 * Access to Petalibrary and GLOBUS
 
-## CU High-Performance Computing offered by CU Research Computing
+## HPC offered by CU Research Computing
 * New User Seminar: https://github.com/ResearchComputing/New_User_Seminar
 * User Guides: https://curc.readthedocs.io/en/latest/
 * Events and Training: https://www.colorado.edu/rc/events
