@@ -75,7 +75,6 @@ Make sure that "Oregon"/US West (Oregon) is selected as your AWS region in the u
 If this is your first time logging in, your default region may be "Ohio"/US East (Ohio).
 
 ![](https://github.com/earthlab/analytics-hub/blob/master/fig/ec2-region-dropdown.png)
-
 ### Launching an instance
 
 Next, click the big blue button "Launch Instance".
@@ -193,3 +192,8 @@ Instances that are left stopped for multiple weeks will be terminated.
 
 Instance hard disks are meant only as temporary storage -- to save data for the long term, you should pull it down locally or save it in another cloud location. 
 For medium term storage, you have the option to use Amazon S3: https://aws.amazon.com/s3/
+
+## CU High-Performance Computing offered by CU Research Computing
+* New User Seminar: https://github.com/ResearchComputing/New_User_Seminar
+* User Guides: https://curc.readthedocs.io/en/latest/
+* Events and Training: https://www.colorado.edu/rc/events
