@@ -2,9 +2,15 @@ The Analytics Hub provides cloud computing infrastructure to Earth Lab members a
 
 ## What is Scalable Compute? Aren't HPC and Cloud the same? What make them different?
 
+Scalable compute refers to clusters of networked computers that increase our capacity to run jobs with big data and require many cores and/or a lot of random access memory (RAM) for intermediate data storage mid-processing stream. Physically, HPC and "cloud" are the same thing! HPC stands for High-Performance Computing that are supercomputers owned by a single organization and often available to the employees within that organization. "Cloud" is often used to reference commercial cloud that offers supercomputer capability to anyone who has funds to pay for the service. 
+
 Cloud Advantages and Disadvantages
+* **Advantages:** Non-exclusive use by anyone with money as there are lower firewall barriers for cross-organization collaboration. Users can share data easily and not have to move data around, merely open permissions for access to their collaborators (or publicly). There is also a seemingly bottom-less pit to the amount of compute you can request at any given time, provided you have the funds to pay for it.
+* **Disadvantages:** It can be expensive and often has complex cost models that result in hidden costs and surprise bills
 
 HPC Advantages and Disadvantages
+* **Advantages:** The company hosting the HPC supercomputer often offer discounts for using these services and they have built-in firewalls to protect users.
+* **Disadvantages:** There are often limits on who can access the system, which can limit collaborations. Also, there are often limits on the supercomputing resources the organization has available so you may spend time waiting in queue to run your job or waiting for a renewed compute allocation. Furthermore, you may have to spend time waiting to move data round between different owned systems as it is often hard to expose just a part of the system to an outside collaborator.
 
 ## When should I use HPC vs Cloud?
 AWS
