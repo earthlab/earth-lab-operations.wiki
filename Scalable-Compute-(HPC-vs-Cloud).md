@@ -12,6 +12,12 @@ HPC Advantages and Disadvantages
 * **Advantages:** The company hosting the HPC supercomputer often offer discounts for using these services and they have built-in firewalls to protect users.
 * **Disadvantages:** There are often limits on who can access the system, which can limit collaborations. Also, there are often limits on the supercomputing resources the organization has available so you may spend time waiting in queue to run your job or waiting for a renewed compute allocation. Furthermore, you may have to spend time waiting to move data round between different owned systems as it is often hard to expose just a part of the system to an outside collaborator.
 
+## Why use scalable compute?
+- Parallel CPU intensive applications: you are running a job that requires many CPU cores, which are running in parallel.
+- High memory applications: you are reading in some huge dataset into memory (because there is no way to chunk it out into smaller tasks), and you need a lot of RAM. 
+- GPU enabled linear algebra heavy/deep learning applications: you need access to a machine with one or more GPUs. For example, you're training a model in Pytorch or Tensorflow. 
+- Long-running applications: your workload needs to run for hours or days. 
+
 ## When should I use HPC vs Cloud?
 AWS
 * Forward-processing, streaming for real-time compute
@@ -22,25 +28,7 @@ HPC
 * Big compute (MCMC, simulations, future projections) that doesn’t require a ton of data for batch processing
 * Access to Petalibrary and GLOBUS
 
-
-## What is cloud computing
-
-Cloud computing is when you rent a computer from someone else and connect to it via the internet to do stuff. 
-Contrary to expectation, clouds do not play a significant role in the process. 
-At Earth Lab we use cloud computing to access hardware that we do not have locally. 
-For example, if I need a machine with 8 CPU cores, I can rent one from Amazon Web Services and pay an hourly rate for what I use. 
-
-## Why use cloud computing
-
-The primary applications that we have for cloud computing are:
-
-- Parallel CPU intensive applications: you are running a job that requires many CPU cores, which are running in parallel.
-- High memory applications: you are reading in some huge dataset into memory (because there is no way to chunk it out into smaller tasks), and you need a lot of RAM. 
-- GPU enabled linear algebra heavy/deep learning applications: you need access to a machine with one or more GPUs. For example, you're training a model in Pytorch or Tensorflow. 
-- Long-running applications: your workload needs to run for hours or days. 
-
-
-## Getting started
+## Getting started with Cloud Computing
 
 ### 1. Get AWS credentials
 
