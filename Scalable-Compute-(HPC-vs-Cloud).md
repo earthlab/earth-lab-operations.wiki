@@ -1,5 +1,21 @@
 The Analytics Hub provides cloud computing infrastructure to Earth Lab members and affiliates through Amazon Web Services (AWS). 
 
+## What is Scalable Compute? Aren't HPC and Cloud the same? What make them different?
+
+Cloud Advantages and Disadvantages
+
+HPC Advantages and Disadvantages
+
+## When should I use HPC vs Cloud?
+AWS
+* Forward-processing, streaming for real-time compute
+* Access to government data already in AWS without download or moving data around
+* Need for access to HPC data stored
+HPC
+* Big compute (MCMC, simulations, future projections) that doesn’t require a ton of data for batch processing
+* Access to Petalibrary and GLOBUS
+
+
 ## What is cloud computing
 
 Cloud computing is when you rent a computer from someone else and connect to it via the internet to do stuff. 
