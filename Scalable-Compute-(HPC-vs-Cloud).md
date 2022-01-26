@@ -17,6 +17,7 @@ AWS
 * Forward-processing, streaming for real-time compute
 * Access to government data already in AWS without download or moving data around
 * Need for access to HPC data stored
+
 HPC
 * Big compute (MCMC, simulations, future projections) that doesn’t require a ton of data for batch processing
 * Access to Petalibrary and GLOBUS
