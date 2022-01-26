@@ -28,6 +28,11 @@ HPC
 * Big compute (MCMC, simulations, future projections) that doesn’t require a ton of data for batch processing
 * Access to Petalibrary and GLOBUS
 
+## CU High-Performance Computing offered by CU Research Computing
+* New User Seminar: https://github.com/ResearchComputing/New_User_Seminar
+* User Guides: https://curc.readthedocs.io/en/latest/
+* Events and Training: https://www.colorado.edu/rc/events
+
 ## Getting started with Cloud Computing
 
 ### 1. Get AWS credentials
@@ -192,8 +197,3 @@ Instances that are left stopped for multiple weeks will be terminated.
 
 Instance hard disks are meant only as temporary storage -- to save data for the long term, you should pull it down locally or save it in another cloud location. 
 For medium term storage, you have the option to use Amazon S3: https://aws.amazon.com/s3/
-
-## CU High-Performance Computing offered by CU Research Computing
-* New User Seminar: https://github.com/ResearchComputing/New_User_Seminar
-* User Guides: https://curc.readthedocs.io/en/latest/
-* Events and Training: https://www.colorado.edu/rc/events
