@@ -30,7 +30,7 @@ HPC
 
 ## HPC offered by CU Research Computing
 * [New User Seminar](https://github.com/ResearchComputing/New_User_Seminar)
-* [User Guides: https](//curc.readthedocs.io/en/latest/)
+* [User Guides](https://curc.readthedocs.io/en/latest/)
 * [Events and Training](https://www.colorado.edu/rc/events)
 
 ## Getting started with Cloud Computing
