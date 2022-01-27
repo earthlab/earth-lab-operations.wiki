@@ -29,9 +29,9 @@ HPC
 * Access to Petalibrary and GLOBUS
 
 ## HPC offered by CU Research Computing
-* New User Seminar: https://github.com/ResearchComputing/New_User_Seminar
-* User Guides: https://curc.readthedocs.io/en/latest/
-* Events and Training: https://www.colorado.edu/rc/events
+* [New User Seminar](https://github.com/ResearchComputing/New_User_Seminar
+* [User Guides: https](//curc.readthedocs.io/en/latest/)
+* [Events and Training](https://www.colorado.edu/rc/events)
 
 ## Getting started with Cloud Computing
 
@@ -49,7 +49,7 @@ We have had these accidentally posted on GitHub in the past, and this is a major
 
 ### 2. Log in to the AWS console
 
-Once you have your user name and password, log in to the AWS console here: https://732215511434.signin.aws.amazon.com/console
+Once you have your user name and password, log in to the AWS console [here](https://732215511434.signin.aws.amazon.com/console)
 
 From here, you can access specific AWS services using the search bar. 
 We will cover two: 
@@ -58,13 +58,13 @@ We will cover two:
 
 Amazon EC2 is basically a computer rental service. 
 In other words, if you need access to a computer with 8 CPUs and 32 GB of RAM, or a computer with a GPU, you can use EC2 to temporarily gain access, do your analysis, and pay by the hour only for the resources that you've used. 
-For more on EC2 see https://aws.amazon.com/ec2/
+[Learn more on AWS EC2](https://aws.amazon.com/ec2/)
 
 #### S3 ("Simple Storage Service")
 
 Amazon S3 is basically a place to store data, kind of like an external hard drive.
 If you need a space to store data temporarily, S3 is relatively cheap and the transfer speeds from S3 to EC2 and from EC2 to S3 are very fast. 
-for more on S3 see https://aws.amazon.com/s3/
+[Learn more on AWS S3](https://aws.amazon.com/s3/)
 
 ## Launch and connect to an EC2 instance
 
@@ -93,7 +93,7 @@ On the left panel, choose "My AMIs", and select the most recent YYYY-mm-dd-earth
 Select the instance type that you need here. 
 It is helpful to know the requirements for CPU cores (vCPUs), and memory. 
 Choose the smallest instance that satisfies your requirements (instances that underutilize resources are automatically shut down). 
-More information on instance types are available here: https://aws.amazon.com/ec2/instance-types/
+[Learn more information on instance types.](https://aws.amazon.com/ec2/instance-types/)
 
 Here are some suggestions for instance types. 
 
@@ -185,15 +185,15 @@ Once you are connected, you are ready to launch your RStudio or Jupyter server v
 
 ### Terminating an instance
 
-To totally remove an instance and all of its data, you can terminate the instance: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html
+[To totally remove an instance and all of its data, you can terminate the instance.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html)
 
 
 ### Stopping an instance
 
-If you are done working with an instance for now, but want to return to it later, you have the option to stop the instance and then start it again later: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html
+If you are done working with an instance for now, but want to return to it later, you have [the option to stop the instance and then start it again later.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html)
 
 While stopped, charges only accrue for disk space that is being held for the instance.
 Instances that are left stopped for multiple weeks will be terminated.
 
 Instance hard disks are meant only as temporary storage -- to save data for the long term, you should pull it down locally or save it in another cloud location. 
-For medium term storage, you have the option to use Amazon S3: https://aws.amazon.com/s3/
+For medium-term storage, you have the option to use [Amazon S3](https://aws.amazon.com/s3/)
