@@ -39,7 +39,7 @@
     * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
     
 # Earth Lab Drone Equipment Inventory
-To check a drone out please look [here](ttps://docs.google.com/spreadsheets/d/1UFVvDG1vZknCRtNwIsbXtgmOwyINfELj-8rYWJgxLEo/edit#gid=0) for who has it (if it is checked out) and always include the owner when discussing transferring the drone from one keeper to another.
+To check a drone out please look [here](https://docs.google.com/spreadsheets/d/1UFVvDG1vZknCRtNwIsbXtgmOwyINfELj-8rYWJgxLEo/edit#gid=0) for who has it (if it is checked out) and always include the owner when discussing transferring the drone from one keeper to another.
 
 # Data Processing
 [Learn about how to process drone data](https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_metashape_workflow.md)
