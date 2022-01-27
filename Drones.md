@@ -2,13 +2,13 @@
 * DJI M600 (6-rotor) ID: FA3EMKTK9N
     * Use Cases
          * heavy payload flights, e.g., kernel camera. Can support lidar and hyperspectral if needed down the road
-    * Vendor for troubleshooting: DJI support: https://www.dji.com/support
+    * Vendor for [troubleshooting: DJI support](https://www.dji.com/support)
     * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
 * DJI M300 RTK (4-rotor) ID: FA37PNRWLH
     * Use Cases
          * heavy payload flights, currently equipped with MicaSense Dual Camera system
          * can support lidar and hyperspectral, and thermal, if needed down the road
-    * Vendor for troubleshooting: DJI support: https://www.dji.com/support
+    * Vendor for [troubleshooting: DJI support](https://www.dji.com/support)
         * download DJI Assistant 2 for Matrice Enterprise
     * Flight Planning: DJI Pilot, currently Android, on smart controller. UgCS is also another option for flight planning.
         * [Terrain following in DJI Pilot](https://www.youtube.com/watch?v=Q2fEdt21jNo&ab_channel=DJIEnterprise)
@@ -39,10 +39,10 @@
     * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
     
 # Earth Lab Drone Equipment Inventory
-To check a drone out please look here for who has it (if it is checked out) and always include the owner when discussing transferring the drone from one keeper to another: https://docs.google.com/spreadsheets/d/1UFVvDG1vZknCRtNwIsbXtgmOwyINfELj-8rYWJgxLEo/edit#gid=0
+To check a drone out please look [here](ttps://docs.google.com/spreadsheets/d/1UFVvDG1vZknCRtNwIsbXtgmOwyINfELj-8rYWJgxLEo/edit#gid=0) for who has it (if it is checked out) and always include the owner when discussing transferring the drone from one keeper to another.
 
 # Data Processing
-https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_metashape_workflow.md
+[Learn about how to process drone data](https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_metashape_workflow.md)
 * Typical workflow using Agisoft Metashape ([current licenses](https://docs.google.com/spreadsheets/d/1_qvB9C3G6XwuJrlLi8RPSpw5xS-kf-VXbsGDnKt1EKE/edit#gid=0)) is:
 1. load cameras, deselect any cameras that are not relevant to processing
    * if a multispectral camera, have a folder containing images for each band. Select high contrast band as main camera, typically green band.
@@ -55,7 +55,7 @@ https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_m
 8. Export products needed (e.g., Dense Point Cloud, DEM, orthomosaic)
 
 # Earth Lab drone repository
-https://github.com/earthlab/el-drones
+[Earth Lab drone repository](https://github.com/earthlab/el-drones)
 
 # Suggested Drone Data Management
 ![Drone Data Management Figure](https://drive.google.com/file/d/1YnQWwvRhbmYCjaDe-DrvprN9WkjFpoPS/view?usp=sharing)
@@ -63,7 +63,7 @@ https://github.com/earthlab/el-drones
 # Drone Pilot Certifications
 There are two options:
 1. The CU course. In MyCUInfo, launch skillsoft and search for: "UCB: UAS Initial Pilot Training".
-2. Part 107 Certification (https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot/#ftp).
+2. [Part 107 Certification](https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot/#ftp).
 * The initial exam is $150 (last checked Sept 2021), but the re-certification exams (certification expires every 2 years) are online and free. 
 * Some advantages to being able to fly under the Part 107 rules:
 > * No need for a visual observer (though always nice to have one!)
