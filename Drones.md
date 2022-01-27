@@ -79,7 +79,7 @@ For ecology operations, we aren’t usually taking advantage of any of the speci
 In MyCUInfo, launch skillsoft and on the left click on "Instructor led training", then in the mid-top right click "search for sessions" then type in "pilot" then it will come up.
 
 # Drone Piloting Instructions
-Pilots who are certified for FAA Part 107 can fly the equipment by themselves or whenever they wish, but need to have contacted the Director of Flight Operations with your Remote Pilot Certificate credentials to be put on the CU Boulder list of approved Part 107 pilots. Pilots who are certified via CU's Certificate of Authorization need to complete CU's flight school. Sign up here for course offerings](https://www.colorado.edu/isc/flight-operations/ground-school-dates)
+Pilots who are certified for FAA Part 107 can fly the equipment by themselves or whenever they wish, but need to have contacted the Director of Flight Operations with your Remote Pilot Certificate credentials to be put on the CU Boulder list of approved Part 107 pilots. Pilots who are certified via CU's Certificate of Authorization need to complete CU's flight school. [Sign up here for course offerings](https://www.colorado.edu/isc/flight-operations/ground-school-dates)
 
 # Drone Purchasing Information
 Purchasing can be done as needed under $10000 with a procurement card. Larger invoices must be formally approved by CIRES. When drone is acquired, it needs to be registered with FAA for $5, and registration number attached to drone body. [Register here](https://faadronezone.faa.gov/)
