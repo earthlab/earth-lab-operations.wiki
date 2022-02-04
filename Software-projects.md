@@ -6,8 +6,6 @@ This page is intended to provide better tracking of software contributions for o
 
 - **smapr** an R package to automate SMAP data discovery, acquisition, and processing: https://github.com/earthlab/smapr
 
-- **earthpy** a Python package to do basic spatial operations on vector and raster data (led by Leah Wasser): https://github.com/earthlab/earthpy
-
 - **eddi** R package for the NOAA Evaporative Demand Drought Index: https://github.com/earthlab/eddi
 
 - **leri** R package for the NOAA Lanscape Evaporative Response Index: https://github.com/earthlab/leri
@@ -21,7 +19,12 @@ This page is intended to provide better tracking of software contributions for o
 > - [Read the Docs documentation](https://earthpy.readthedocs.io/) (sphinx)
 > - [Pypi](https://pypi.org/manage/project/earthpy/releases/)
 > - [Conda forge feedstock](https://github.com/conda-forge/earthpy-feedstock) 
-> > **What it does:** earthpy is a tool that we use in most of our lessons on earthdatascience.org. The most used functionality of that package is the data download and the et.io.home method which allows a user to automagically drop data into their home directory. This makes all workflows using our data reproducible. It also links to a suite of data subsets on figshare <Credentials for earth lab figshare should be in Chelsea’s hands. >. It finally has some plotting helpers. A few years back we were about to source out all of our vector data operations to geopandas for long term maintenance (open source win!) given the functionality fit better there. The less we maintain, the better. We built this because the code for doing many of the spatial operations was redundant and complex. 
+> > **What it does:** earthpy is a tool that we use in most of our lessons on earthdatascience.org. The most used functionality of that package is the data download and the et.io.home method which allows a user to automagically drop data into their home directory. This makes all workflows using our data reproducible. It also links to a suite of data subsets on figshare <Credentials for earth lab figshare should be in Chelsea’s hands. >. It finally has some plotting helpers. A few years back we were about to source out all of our vector data operations to geopandas for long term maintenance (open source win!) given the functionality fit better there. The less we maintain, the better. We built this because the code for doing many of the spatial operations was redundant and complex.
+
+ ## [Abc-classroom](https://www.github.com/earthlab/abc-classroom)
+> - *What it does:* This is the tool that we use to manage teaching using GitHub classroom. It operates at the command line by default. I added some package based functionality so it could be run in a notebook, at the python command line etc. This tool is easily the most complex tool that we maintain now given the API interactions and wrappers around git that require subprocess calls. 
+> - *Background:* The scripts that power abc-classroom originally came from Jed Brown in Computer science. So we don’t own the idea. We turned those scripts with help from Karen Cranston (who now has a full time job) into a full package that works at the command line. I had been working on ensuring it works as a package as well (at a python prompt or in a notebook vs only as a command line tool). 
+
 
 ## Projects we contribute to
 
