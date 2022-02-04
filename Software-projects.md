@@ -25,6 +25,10 @@ This page is intended to provide better tracking of software contributions for o
 > - **What it does:** This is the tool that we use to manage teaching using GitHub classroom. It operates at the command line by default. I added some package based functionality so it could be run in a notebook, at the python command line etc. This tool is easily the most complex tool that we maintain now given the API interactions and wrappers around git that require subprocess calls. 
 > - **Background:** The scripts that power abc-classroom originally came from Jed Brown in Computer science. So we don’t own the idea. We turned those scripts with help from Karen Cranston (who now has a full time job) into a full package that works at the command line. I had been working on ensuring it works as a package as well (at a python prompt or in a notebook vs only as a command line tool). 
 
+## [Matplotcheck](https://www.github.com/earthlab/matplotcheck)
+> - Docs - read the docs [needs hyperlink]
+> - **Background:** This package was designed building upon the code from plotchecker  created by jess hamrick (who also designed and created nbgrader). We worked with her and she is ok that we created it based upon her code. In hind sight it would have been better to take her code base and build directly on top of it because there are now two plot checking tools on pypi.This tool was designed to support autograding / testing plots in our courses and for on your own style assignments. The idea behind it is great. However, it is likely worth talking with Elsa about whether we want to use these tests in the future. In some cases, the tests can cause more problems than efficiency in grading given the many nuances of plot objects and approaches. 
+
 
 ## Projects we contribute to
 
