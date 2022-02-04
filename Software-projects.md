@@ -2,22 +2,27 @@ As part of our mission to support open, reproducible research, the Analytics Hub
 We also occasionally contribute to other software projects. 
 This page is intended to provide better tracking of software contributions for our group. 
 
-## Analytics Hub projects
+# Analytics Hub Tools
 
-- **smapr** an R package to automate SMAP data discovery, acquisition, and processing: https://github.com/earthlab/smapr
+## [**smapr**](https://github.com/earthlab/smapr)
+> R package to automate SMAP data discovery, acquisition, and processing
 
-- **eddi** R package for the NOAA Evaporative Demand Drought Index: https://github.com/earthlab/eddi
+## [**eddi**](https://github.com/earthlab/eddi)
+> R package for the NOAA Evaporative Demand Drought Index
 
-- **leri** R package for the NOAA Lanscape Evaporative Response Index: https://github.com/earthlab/leri
+## [**leri**](https://github.com/earthlab/leri)
+> R package for the NOAA Landscape Evaporative Response Index
 
-- **streamstats** Python package for interfacing with the USGS StreamStats API: https://github.com/earthlab/streamstats
+## [**streamstats**](https://github.com/earthlab/streamstats) 
+> Python package for interfacing with the USGS StreamStats API
 
-- **cft** R package for subsetting and getting Climate model data from MACAv2Meteorological models (13 models): https://github.com/earthlab/cft
+## [**cft**](https://github.com/earthlab/cft) 
+> R package for subsetting and getting Climate model data from MACAv2Meteorological models (13 models)
 
 ## [**qtoolkit**](https://www.github.com/earthlab/qtoolkit)
-This tool makes it much easier to work with Qualtrics survey data. We dropped support for it.
+> This tool makes it much easier to work with Qualtrics survey data. We dropped support for it.
 
-## Education Program Tools
+# Education Program Tools
 ## [**earthpy**](https://www.github.com/earthlab/earthpy) 
 > - [Read the Docs documentation](https://earthpy.readthedocs.io/) (sphinx)
 > - [Pypi](https://pypi.org/manage/project/earthpy/releases/)
