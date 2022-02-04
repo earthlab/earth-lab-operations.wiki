@@ -22,6 +22,9 @@ This page is intended to provide better tracking of software contributions for o
 ## [**qtoolkit**](https://www.github.com/earthlab/qtoolkit)
 > This tool makes it much easier to work with Qualtrics survey data. We dropped support for it.
 
+## [**neonhs**](https://github.com/earthlab/neonhs)
+> This tool enables extraction of point location information from NEON airborne observing platforms (AOP)
+
 # Education Program Tools
 ## [**earthpy**](https://www.github.com/earthlab/earthpy) 
 > - [Read the Docs documentation](https://earthpy.readthedocs.io/) (sphinx)
