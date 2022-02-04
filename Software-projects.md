@@ -37,7 +37,11 @@ This page is intended to provide better tracking of software contributions for o
 > - Docs - read the docs [needs hyperlink]
 > > **Background:** This package was designed building upon the code from plotchecker  created by jess hamrick (who also designed and created nbgrader). We worked with her and she is ok that we created it based upon her code. In hind sight it would have been better to take her code base and build directly on top of it because there are now two plot checking tools on pypi.This tool was designed to support autograding / testing plots in our courses and for on your own style assignments. The idea behind it is great. However, it is likely worth talking with Elsa about whether we want to use these tests in the future. In some cases, the tests can cause more problems than efficiency in grading given the many nuances of plot objects and approaches. 
 
+# Projects we contribute to
+## [**Stan**](http://mc-stan.org/users/documentation/case-studies/mbjoseph-CARStan.html) 
+> A probabilistic programming language. In the process of modeling wildfires, we developed a Stan case study on sparse conditional autoregressive spatial models
 
-## Projects we contribute to
-
-- **Stan** a probabilistic programming language. In the process of modeling wildfires, we developed a Stan case study on sparse conditional autoregressive spatial models: http://mc-stan.org/users/documentation/case-studies/mbjoseph-CARStan.html
+# Projects in development
+- [Firedpy](https://github.com/earthlab/firedpy)
+- spectral convolution
+- spatial diversity
