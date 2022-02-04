@@ -16,6 +16,12 @@ This page is intended to provide better tracking of software contributions for o
 
 - **cft** R package for subsetting and getting Climate model data from MACAv2Meteorological models (13 models): https://github.com/earthlab/cft
 
+## Education Program Tools
+- [**earthpy**](https://www.github.com/earthlab/earthpy) 
+> - [Read the Docs documentation](https://earthpy.readthedocs.io/) (sphinx)
+> - [Pypi](https://pypi.org/manage/project/earthpy/releases/)
+> - [Conda forge feedstock](https://github.com/conda-forge/earthpy-feedstock) 
+> > **What it does:** earthpy is a tool that we use in most of our lessons on earthdatascience.org. The most used functionality of that package is the data download and the et.io.home method which allows a user to automagically drop data into their home directory. This makes all workflows using our data reproducible. It also links to a suite of data subsets on figshare <Credentials for earth lab figshare should be in Chelsea’s hands. >. It finally has some plotting helpers. A few years back we were about to source out all of our vector data operations to geopandas for long term maintenance (open source win!) given the functionality fit better there. The less we maintain, the better. We built this because the code for doing many of the spatial operations was redundant and complex. 
 
 ## Projects we contribute to
 
