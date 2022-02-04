@@ -11,5 +11,5 @@ This page is a work in progress
 # Earth Lab Resources
 ## [Incorporating Planet Dove Imagery for Scientific Investigation](https://github.com/joemcglinchy/<link_coming>)
 > - [Notebooks to merge Planet with other data sources](https://github.com/joemcglinchy/earthlab_planet_notebooks)
-> - [planet and landsat exploration](https://github.com/earthlab/planet_landsat8_dataExplore)
+> - [Planet and Landsat exploration](https://github.com/earthlab/planet_landsat8_dataExplore)
 > This project seeks to understand how we can incorporate the multi-system and multitemporal image data acquired by Planet Dove satellites for scientific investigation along with other well characterized satellite image data sources such as Landsat.
