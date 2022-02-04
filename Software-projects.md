@@ -23,7 +23,7 @@ This page is intended to provide better tracking of software contributions for o
 
  ## [Abc-classroom](https://www.github.com/earthlab/abc-classroom)
 > - **What it does:** This is the tool that we use to manage teaching using GitHub classroom. It operates at the command line by default. I added some package based functionality so it could be run in a notebook, at the python command line etc. This tool is easily the most complex tool that we maintain now given the API interactions and wrappers around git that require subprocess calls. 
-> - *Background:* The scripts that power abc-classroom originally came from Jed Brown in Computer science. So we don’t own the idea. We turned those scripts with help from Karen Cranston (who now has a full time job) into a full package that works at the command line. I had been working on ensuring it works as a package as well (at a python prompt or in a notebook vs only as a command line tool). 
+> - **Background:** The scripts that power abc-classroom originally came from Jed Brown in Computer science. So we don’t own the idea. We turned those scripts with help from Karen Cranston (who now has a full time job) into a full package that works at the command line. I had been working on ensuring it works as a package as well (at a python prompt or in a notebook vs only as a command line tool). 
 
 
 ## Projects we contribute to
