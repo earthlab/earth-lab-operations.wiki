@@ -20,18 +20,8 @@
     * Data Processing
         * [Manually capture an image of the calibration panel](https://support.micasense.com/hc/en-us/articles/1500001975662), either from the web interface or manually pressing the capture button on the camera (red button). With two people in the field, one can press the capture button to verify the image and one can hold the UAV over the panel. 
             * [Note how to utilize the calibration images in Metashape](https://support.micasense.com/hc/en-us/articles/360002693373-Process-MicaSense-sensor-data-in-Agisoft-Metashape)
-        * Red camera SD card filename mapping, IMG_0000_1 == IMG_IMAGNEUMBER_BAND, i believe
-            * 1 == Blue
-            * 2 == Green
-            * 3 == Red
-            * 4 == NIR
-            * 5 == Red Edge
-        * Blue camera SD card filename mapping, IMG_0000_1 == IMG_IMAGNEUMBER_BAND, i believe
-            * 6 == Blue-444
-            * 7 == Green-531
-            * 8 == Red-650
-            * 9 == Red edge-705
-            * 10 == Red edge-740
+        * Red camera SD card filename mapping, IMG_0000_1 == IMG_IMAGNEUMBER_BAND, I believe: Band 1 == Blue, Band 2 == Green, Band 3 == Red, Band 4 == NIR, and Band 5 == Red Edge
+        * Blue camera SD card filename mapping, IMG_0000_1 == IMG_IMAGNEUMBER_BAND, I believe: Band 6 == Blue-444, Band 7 == Green-531, Band 8 == Red-650, Band 9 == Red edge-705, and Band 10 == Red edge-740
 * DJI Phantom 4 Pro (4-rotor) ID: FA3KNPAXCR
     * Use Cases
          * high-res natural color orthomosaic and structure
@@ -79,7 +69,7 @@ For ecology operations, we aren’t usually taking advantage of any of the speci
 ## Visual Observer Training
 In MyCUInfo, launch skillsoft and on the left click on "Instructor led training", then in the mid-top right click "search for sessions" then type in "pilot" then it will come up.
 
-# Drone Piloting Instructions
+# Piloting Instructions & COAs
 Pilots who are certified for FAA Part 107 can fly the equipment by themselves or whenever they wish, but need to have contacted the Director of Flight Operations with your Remote Pilot Certificate credentials to be put on the CU Boulder list of approved Part 107 pilots. Pilots who are certified via CU's Certificate of Authorization need to complete CU's flight school. [Sign up here for course offerings](https://www.colorado.edu/isc/flight-operations/ground-school-dates)
 
 # Drone Purchasing Information
