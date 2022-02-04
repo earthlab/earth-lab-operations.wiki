@@ -14,6 +14,9 @@ This page is intended to provide better tracking of software contributions for o
 
 - **cft** R package for subsetting and getting Climate model data from MACAv2Meteorological models (13 models): https://github.com/earthlab/cft
 
+## [**qtoolkit**]
+This tool makes it much easier to work with Qualtrics survey data. We dropped support for it.
+
 ## Education Program Tools
 ## [**earthpy**](https://www.github.com/earthlab/earthpy) 
 > - [Read the Docs documentation](https://earthpy.readthedocs.io/) (sphinx)
