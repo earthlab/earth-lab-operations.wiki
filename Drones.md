@@ -52,19 +52,20 @@ To check a drone out please look [here](https://docs.google.com/spreadsheets/d/1
 
 # Drone Certifications
 ## Pilots
-There are two options::
-1. The CU course. In MyCUInfo, launch skillsoft and search for: "UCB: UAS Initial Pilot Training".
-2. [Part 107 Certification](https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot/#ftp).
-* The initial exam is $150 (last checked Sept 2021), but the re-certification exams (certification expires every 2 years) are online and free. 
-* Some advantages to being able to fly under the Part 107 rules:
-> * No need for a visual observer (though always nice to have one!)
-> * No need to wait until a spot in the CU course opens up
-> * It’s a transferable credential outside of CU Boulder
-> * There are no reporting requirements for your flight logs (though maybe still a good idea)
-> * No need to file NOTAMs (though still a good idea to look at the interactive map on 1800wxbrief.com to see what other operations might be nearby)
-> * You can fly aircraft that aren’t owned by CU Boulder
+### OPTION 1 
+The CU course. In MyCUInfo, launch skillsoft and search for: "UCB: UAS Initial Pilot Training".
+### OPTION 2 
+[Part 107 Certification](https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot/#ftp).
+> * The initial exam is $150 (last checked Sept 2021), but the re-certification exams (certification expires every 2 years) are online and free. 
+> > * Some advantages to being able to fly under the Part 107 rules:
+> > * No need for a visual observer (though always nice to have one!)
+> > * No need to wait until a spot in the CU course opens up
+> > * It’s a transferable credential outside of CU Boulder
+> > * There are no reporting requirements for your flight logs (though maybe still a good idea)
+> > * No need to file NOTAMs (though still a good idea to look at the interactive map on 1800wxbrief.com to see what other operations might be nearby)
+> > * You can fly aircrafts that aren’t owned by CU Boulder
 
-For ecology operations, we aren’t usually taking advantage of any of the specialized COAs that CU Boulder has with the FAA, so Part 107 grants you essentially the same privileges as the CU Boulder course (at least I haven’t found any situation where flying under the CU Boulder COA is more permissive than flying under Part 107). If the CU Boulder course is not available, one can also study with the Drone Pilot Ground School.  
+For ecology operations, we aren’t usually taking advantage of any of the specialized COAs that CU Boulder has with the FAA, so Part 107 grants you essentially the same privileges as the CU Boulder course (at least I haven’t found any situation where flying under the CU Boulder COA is more permissive than flying under Part 107). If the CU Boulder course is not available, one can also study with the Drone Pilot Ground School. See more about submitting for COAs under Piloting Instructions.  
 
 ## Visual Observer Training
 In MyCUInfo, launch skillsoft and on the left click on "Instructor led training", then in the mid-top right click "search for sessions" then type in "pilot" then it will come up.
