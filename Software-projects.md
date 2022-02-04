@@ -45,3 +45,4 @@ This page is intended to provide better tracking of software contributions for o
 - [Firedpy](https://github.com/earthlab/firedpy)
 - spectral convolution
 - spatial diversity
+- fire dynamic risk index
