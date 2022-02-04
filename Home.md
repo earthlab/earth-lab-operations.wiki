@@ -26,6 +26,7 @@ To better track the compute infrastructure development and curation by our team,
 
 - [Docker](https://github.com/earthlab/analytics-hub/wiki/Docker) containerization technology to enhance workflow portability.
 
+## Incubator Projects
 The Analytics Hub engages Earth Lab members and affiliates in incubator science projects: 
 
 - **Understanding and predicting wildfire extremes**: 
