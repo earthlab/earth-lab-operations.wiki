@@ -43,6 +43,6 @@ This page is intended to provide better tracking of software contributions for o
 
 # Projects in development
 - [Firedpy](https://github.com/earthlab/firedpy)
-- spectral convolution
+- [spectral convolution](https://github.com/earthlab/NSS-Satellite-Imagery-with-NEON-AOP-Data)
 - spatial diversity
 - fire dynamic risk index
