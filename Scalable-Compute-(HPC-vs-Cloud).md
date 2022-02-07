@@ -34,19 +34,13 @@ Scalable compute refers to clusters of networked computers that increase our cap
 * [User Guides](https://curc.readthedocs.io/en/latest/)
 * [Events and Training](https://www.colorado.edu/rc/events)
 
-### Getting started with Cloud Computing
+### Getting started with AWS Cloud Computing
 
-#### 1. Get AWS credentials
+**1. Get AWS credentials. ** To start using Amazon Web Services, you'll need AWS credentials. Contact the Analytics Hub directly to get these. 
+Once your request is processed, you'll receive a CSV file with your user name, a temporary password, access key ID, secret access key, and a login link. *Save this CSV file in a secure location on your computer.*
 
-To start using Amazon Web Services, you'll need AWS credentials. 
-Contact the Analytics Hub directly to get these. 
-Once your request is processed, you'll receive a CSV file with your user name, a temporary password, access key ID, secret access key, and a login link. 
-**Save this CSV file in a secure location on your computer**.
-
-Your AWS credentials should be kept secret. 
-Do not release them to the public, especially your password, access key ID, or secret access key. 
-In particular, never commit these to a git repository. 
-We have had these accidentally posted on GitHub in the past, and this is a major security risk. 
+Your AWS credentials should be kept secret! Do not release them to the public, especially your password, access key ID, or secret access key. 
+In particular, never commit these to a git repository. We have had these accidentally posted on GitHub in the past, and this is a major security risk. 
 
 #### 2. Log in to the AWS console
 
