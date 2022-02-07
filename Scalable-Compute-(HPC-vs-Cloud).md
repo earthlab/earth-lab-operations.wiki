@@ -4,14 +4,6 @@ The Analytics Hub provides cloud computing infrastructure to Earth Lab members a
 
 Scalable compute refers to clusters of networked computers that increase our capacity to run jobs with big data and require many cores and/or a lot of random access memory (RAM) for intermediate data storage mid-processing stream. Physically, HPC and "cloud" are the same thing! HPC stands for High-Performance Computing that are supercomputers owned by a single organization and often available to the employees within that organization. "Cloud" is often used to reference commercial cloud that offers supercomputer capability to anyone who has funds to pay for the service. 
 
-Cloud Advantages and Disadvantages
-* **Advantages:** Non-exclusive use by anyone with money as there are lower firewall barriers for cross-organization collaboration. Users can share data easily and not have to move data around, merely open permissions for access to their collaborators (or publicly). There is also a seemingly bottom-less pit to the amount of compute you can request at any given time, provided you have the funds to pay for it.
-* **Disadvantages:** It can be expensive and often has complex cost models that result in hidden costs and surprise bills
-
-HPC Advantages and Disadvantages
-* **Advantages:** The company hosting the HPC supercomputer often offer discounts for using these services and they have built-in firewalls to protect users.
-* **Disadvantages:** There are often limits on who can access the system, which can limit collaborations. Also, there are often limits on the supercomputing resources the organization has available so you may spend time waiting in queue to run your job or waiting for a renewed compute allocation. Furthermore, you may have to spend time waiting to move data round between different owned systems as it is often hard to expose just a part of the system to an outside collaborator.
-
 ## Why use scalable compute?
 - Parallel CPU intensive applications: you are running a job that requires many CPU cores, which are running in parallel.
 - High memory applications: you are reading in some huge dataset into memory (because there is no way to chunk it out into smaller tasks), and you need a lot of RAM. 
@@ -19,23 +11,32 @@ HPC Advantages and Disadvantages
 - Long-running applications: your workload needs to run for hours or days. 
 
 ## When should I use HPC vs Cloud?
-AWS
+### Cloud Advantages and Disadvantages
+* **Advantages:** Non-exclusive use by anyone with money as there are lower firewall barriers for cross-organization collaboration. Users can share data easily and not have to move data around, merely open permissions for access to their collaborators (or publicly). There is also a seemingly bottom-less pit to the amount of compute you can request at any given time, provided you have the funds to pay for it.
+* **Disadvantages:** It can be expensive and often has complex cost models that result in hidden costs and surprise bills
+
+### Use AWS for:
 * Forward-processing, streaming for real-time compute
 * Access to government data already in AWS without download or moving data around
 * Need for access to HPC data stored
 
-HPC
+### HPC Advantages and Disadvantages
+* **Advantages:** The company hosting the HPC supercomputer often offer discounts for using these services and they have built-in firewalls to protect users.
+* **Disadvantages:** There are often limits on who can access the system, which can limit collaborations. Also, there are often limits on the supercomputing resources the organization has available so you may spend time waiting in queue to run your job or waiting for a renewed compute allocation. Furthermore, you may have to spend time waiting to move data round between different owned systems as it is often hard to expose just a part of the system to an outside collaborator.
+
+### Use HPC for:
 * Big compute (MCMC, simulations, future projections) that doesn’t require a ton of data for batch processing
 * Access to Petalibrary and GLOBUS
 
-## HPC offered by CU Research Computing
+## Trainings
+### HPC offered by CU Research Computing
 * [New User Seminar](https://github.com/ResearchComputing/New_User_Seminar)
 * [User Guides](https://curc.readthedocs.io/en/latest/)
 * [Events and Training](https://www.colorado.edu/rc/events)
 
-## Getting started with Cloud Computing
+### Getting started with Cloud Computing
 
-### 1. Get AWS credentials
+#### 1. Get AWS credentials
 
 To start using Amazon Web Services, you'll need AWS credentials. 
 Contact the Analytics Hub directly to get these. 
@@ -47,48 +48,35 @@ Do not release them to the public, especially your password, access key ID, or s
 In particular, never commit these to a git repository. 
 We have had these accidentally posted on GitHub in the past, and this is a major security risk. 
 
-### 2. Log in to the AWS console
+#### 2. Log in to the AWS console
 
 Once you have your user name and password, log in to the AWS console [here](https://732215511434.signin.aws.amazon.com/console)
 
 From here, you can access specific AWS services using the search bar. 
 We will cover two: 
+* EC2 ("Elastic Compute Cloud") - Amazon EC2 is basically a computer rental service.  In other words, if you need access to a computer with 8 CPUs and 32 GB of RAM, or a computer with a GPU, you can use EC2 to temporarily gain access, do your analysis, and pay by the hour only for the resources that you've used. [Learn more on AWS EC2](https://aws.amazon.com/ec2/)
+* S3 ("Simple Storage Service") Amazon S3 is basically a place to store data, kind of like an external hard drive. If you need a space to store data temporarily, S3 is relatively cheap and the transfer speeds from S3 to EC2 and from EC2 to S3 are very fast. [Learn more on AWS S3](https://aws.amazon.com/s3/)
 
-#### EC2 ("Elastic Compute Cloud")
+#### 3. Launch and connect to an EC2 instance
 
-Amazon EC2 is basically a computer rental service. 
-In other words, if you need access to a computer with 8 CPUs and 32 GB of RAM, or a computer with a GPU, you can use EC2 to temporarily gain access, do your analysis, and pay by the hour only for the resources that you've used. 
-[Learn more on AWS EC2](https://aws.amazon.com/ec2/)
+Next, we'll walk through our most common use case: setting up an RStudio or Jupyter Notebook instance on EC2. The goal here is to deploy a familiar development environment in the cloud, and use a web browser to connect and do your work. From the AWS console, find EC2 in the search bar and click on it. This will bring you to the EC2 Dashboard. 
 
-#### S3 ("Simple Storage Service")
-
-Amazon S3 is basically a place to store data, kind of like an external hard drive.
-If you need a space to store data temporarily, S3 is relatively cheap and the transfer speeds from S3 to EC2 and from EC2 to S3 are very fast. 
-[Learn more on AWS S3](https://aws.amazon.com/s3/)
-
-## Launch and connect to an EC2 instance
-
-Next, we'll walk through our most common use case: setting up an RStudio or Jupyter Notebook instance on EC2. 
-The goal here is to deploy a familiar development environment in the cloud, and use a web browser to connect and do your work. 
-
-From the AWS console, find EC2 in the search bar and click on it.
-This will bring you to the EC2 Dashboard. 
-
-### Selecting the Oregon region
+#### 4. Selecting the Oregon region
 
 Make sure that "Oregon"/US West (Oregon) is selected as your AWS region in the upper right. 
 If this is your first time logging in, your default region may be "Ohio"/US East (Ohio).
 
 ![](https://github.com/earthlab/analytics-hub/blob/master/fig/ec2-region-dropdown.png)
-### Launching an instance
+
+#### 5. Launching an instance
 
 Next, click the big blue button "Launch Instance".
 
-#### Step 1: Choose an Amazon Machine Image (AMI). 
+#### 6. Choose an Amazon Machine Image (AMI). 
 
 On the left panel, choose "My AMIs", and select the most recent YYYY-mm-dd-earthlab-docker image (see the AMI Name field). 
 
-#### Step 2: Choose an Instance Type
+#### 7. Choose an Instance Type
 
 Select the instance type that you need here. 
 It is helpful to know the requirements for CPU cores (vCPUs), and memory. 
@@ -103,12 +91,12 @@ Here are some suggestions for instance types.
 
 Once you've selected your instance type, click "Next: Configure Instance Details".
 
-#### Step 3: Configure Instance Details
+#### 8. Configure Instance Details
 
 The defaults can be left alone at this step. 
 Click "Next: Add Storage".
 
-#### Step 4: Add Storage
+#### 9. Add Storage
 
 This is where you specify the size of the hard disk associated with the instance. 
 You can change the "Size" field to set the number of GB you need. 
@@ -117,7 +105,7 @@ It is important to estimate the amount of disk space needed ahead of time.
 
 Once you've set your hard disk size, click "Next: Add Tags".
 
-#### Step 5: Add Tags
+#### 10. Add Tags
 
 This is where you can name your instance. 
 Click "click to add a Name tag", and name your instance, e.g., `goes-active-fire-model`. 
@@ -125,7 +113,7 @@ Tags are key/value pairs, so that your name tag has key "Name" and value "goes-a
 
 Then, click Next: Configure Security Group
 
-#### Step 6. Configure Security Group
+#### 11. Configure Security Group
 
 Security groups set the rules for how you and others can connect to your instance. 
 Click "Select an **existing** security group", and choose one of the following groups:
@@ -137,11 +125,11 @@ Please do not create new security groups unless absolutely necessary. And if you
 
 Then click the blue button "Review and Launch".
 
-#### Step 7: Review Instance Launch
+#### 11. Review Instance Launch
 
 Confirm that your instance type, security group, etc. are correct then click "Launch".
 
-#### Selecting or creating a key pair
+#### 12. Selecting or creating a key pair
 
 Key pairs are necessary to connect to your instance.
 If you have never created a key pair, follow the instructions to create a new one, and give it the same name as your username (e.g., if your AWS username is `fflinstone`, call your key pair `fflinstone`.
