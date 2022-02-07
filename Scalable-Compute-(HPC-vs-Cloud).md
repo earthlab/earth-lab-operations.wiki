@@ -36,56 +36,35 @@ Scalable compute refers to clusters of networked computers that increase our cap
 
 ### Getting started with AWS Cloud Computing
 
-**1. Get AWS credentials. ** To start using Amazon Web Services, you'll need AWS credentials. Contact the Analytics Hub directly to get these. 
+**Get AWS credentials** To start using Amazon Web Services, you'll need AWS credentials. Contact the Analytics Hub directly to get these. 
 Once your request is processed, you'll receive a CSV file with your user name, a temporary password, access key ID, secret access key, and a login link. *Save this CSV file in a secure location on your computer.*
 
 Your AWS credentials should be kept secret! Do not release them to the public, especially your password, access key ID, or secret access key. 
 In particular, never commit these to a git repository. We have had these accidentally posted on GitHub in the past, and this is a major security risk. 
 
-#### 2. Log in to the AWS console
+**Log in to the AWS console** Once you have your user name and password, log in to the AWS console [here](https://732215511434.signin.aws.amazon.com/console). From here, you can access specific AWS services using the search bar. We will cover two: 
+> * EC2 ("Elastic Compute Cloud") - Amazon EC2 is basically a computer rental service.  In other words, if you need access to a computer with 8 CPUs and 32 GB of RAM, or a computer with a GPU, you can use EC2 to temporarily gain access, do your analysis, and pay by the hour only for the resources that you've used. [Learn more on AWS EC2](https://aws.amazon.com/ec2/)
+> * S3 ("Simple Storage Service") Amazon S3 is basically a place to store data, kind of like an external hard drive. If you need a space to store data temporarily, S3 is relatively cheap and the transfer speeds from S3 to EC2 and from EC2 to S3 are very fast. [Learn more on AWS S3](https://aws.amazon.com/s3/)
 
-Once you have your user name and password, log in to the AWS console [here](https://732215511434.signin.aws.amazon.com/console)
+**Launch and connect to an EC2 instance** Next, we'll walk through our most common use case: setting up an RStudio or Jupyter Notebook instance on EC2. The goal here is to deploy a familiar development environment in the cloud, and use a web browser to connect and do your work. From the AWS console, find EC2 in the search bar and click on it. This will bring you to the EC2 Dashboard. 
 
-From here, you can access specific AWS services using the search bar. 
-We will cover two: 
-* EC2 ("Elastic Compute Cloud") - Amazon EC2 is basically a computer rental service.  In other words, if you need access to a computer with 8 CPUs and 32 GB of RAM, or a computer with a GPU, you can use EC2 to temporarily gain access, do your analysis, and pay by the hour only for the resources that you've used. [Learn more on AWS EC2](https://aws.amazon.com/ec2/)
-* S3 ("Simple Storage Service") Amazon S3 is basically a place to store data, kind of like an external hard drive. If you need a space to store data temporarily, S3 is relatively cheap and the transfer speeds from S3 to EC2 and from EC2 to S3 are very fast. [Learn more on AWS S3](https://aws.amazon.com/s3/)
-
-#### 3. Launch and connect to an EC2 instance
-
-Next, we'll walk through our most common use case: setting up an RStudio or Jupyter Notebook instance on EC2. The goal here is to deploy a familiar development environment in the cloud, and use a web browser to connect and do your work. From the AWS console, find EC2 in the search bar and click on it. This will bring you to the EC2 Dashboard. 
-
-#### 4. Selecting the Oregon region
-
-Make sure that "Oregon"/US West (Oregon) is selected as your AWS region in the upper right. 
-If this is your first time logging in, your default region may be "Ohio"/US East (Ohio).
+**Select the Oregon region** Make sure that "Oregon"/US West (Oregon) is selected as your AWS region in the upper right. If this is your first time logging in, your default region may be "Ohio"/US East (Ohio).
 
 ![](https://github.com/earthlab/analytics-hub/blob/master/fig/ec2-region-dropdown.png)
 
-#### 5. Launching an instance
+**Launching an instance** Next, click the big blue button "Launch Instance". Choose an Amazon Machine Image (AMI). On the left panel, choose "My AMIs", and select the most recent YYYY-mm-dd-earthlab-docker image (see the AMI Name field). 
 
-Next, click the big blue button "Launch Instance".
+**Choose an Instance Type**
 
-#### 6. Choose an Amazon Machine Image (AMI). 
+Select the instance type that you need here. It is helpful to know the requirements for CPU cores (vCPUs), and memory. Choose the smallest instance that satisfies your requirements (instances that underutilize resources are automatically shut down). [Learn more information on instance types.](https://aws.amazon.com/ec2/instance-types/). Here are some suggestions for instance types: 
 
-On the left panel, choose "My AMIs", and select the most recent YYYY-mm-dd-earthlab-docker image (see the AMI Name field). 
-
-#### 7. Choose an Instance Type
-
-Select the instance type that you need here. 
-It is helpful to know the requirements for CPU cores (vCPUs), and memory. 
-Choose the smallest instance that satisfies your requirements (instances that underutilize resources are automatically shut down). 
-[Learn more information on instance types.](https://aws.amazon.com/ec2/instance-types/)
-
-Here are some suggestions for instance types. 
-
-- `m5.xlarge` for general purpose work (4 vCPUs, 16 GB of memory)
-- `r5.xlarge` for memory intensive work (4 vCPUs, 32 GB of memory)
-- `c5.xlarge` for compute intensive work (4 vCPUs, 8 GB of memory)
+> - `m5.xlarge` for general purpose work (4 vCPUs, 16 GB of memory)
+> - `r5.xlarge` for memory intensive work (4 vCPUs, 32 GB of memory)
+> - `c5.xlarge` for compute intensive work (4 vCPUs, 8 GB of memory)
 
 Once you've selected your instance type, click "Next: Configure Instance Details".
 
-#### 8. Configure Instance Details
+**Configure Instance Details**
 
 The defaults can be left alone at this step. 
 Click "Next: Add Storage".
