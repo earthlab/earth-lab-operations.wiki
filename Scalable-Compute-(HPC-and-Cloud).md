@@ -38,6 +38,7 @@ Scalable compute refers to clusters of networked computers that increase our cap
 
 ### AWS Cloud Computing
 
+
 #### Set-Up
 **Get AWS credentials.** To start using Amazon Web Services, you'll need AWS credentials. Contact the Analytics Hub directly to get these. 
 Once your request is processed, you'll receive a CSV file with your user name, a temporary password, access key ID, secret access key, and a login link. *Save this CSV file in a secure location on your computer.*
@@ -52,8 +53,6 @@ In particular, never commit these to a git repository. We have had these acciden
 **Launch and connect to an EC2 instance.** Next, we'll walk through our most common use case: setting up an RStudio or Jupyter Notebook instance on EC2. The goal here is to deploy a familiar development environment in the cloud, and use a web browser to connect and do your work. From the AWS console, find EC2 in the search bar and click on it. This will bring you to the EC2 Dashboard. 
 
 **Select the Oregon region.** Make sure that "Oregon"/US West (Oregon) is selected as your AWS region in the upper right. If this is your first time logging in, your default region may be "Ohio"/US East (Ohio).
-
-![](https://github.com/earthlab/analytics-hub/blob/master/fig/ec2-region-dropdown.png)
 
 **Launching an instance.** Next, click the big blue button "Launch Instance". Choose an Amazon Machine Image (AMI). On the left panel, choose "My AMIs", and select the most recent YYYY-mm-dd-earthlab-docker image (see the AMI Name field). 
 
@@ -79,6 +78,7 @@ Please do not create new security groups unless absolutely necessary. And if you
 
 **Review Instance Launch.** Confirm that your instance type, security group, etc. are correct then click "Launch".
 
+
 #### Select/Create a key pair
 
 Key pairs are necessary to connect to your instance.
@@ -91,6 +91,7 @@ If you have a key pair already, select it from the drop down list.
 Check the box to acknowledge that you have the key pair then click "Launch Instances".
 This will take you to a Launch Status page where you can see that your instances are being launched. 
 Click the instance ID link or the "View Instances" button to see your instance in the list. 
+
 
 #### Connect to your instance
 
@@ -121,9 +122,11 @@ You should now be connected to your EC2 instance.
 
 Once you are connected, you are ready to launch your RStudio or Jupyter server via Docker. [Continue to the Docker instructions](https://github.com/earthlab/analytics-hub/wiki/Docker). 
 
+
 #### Terminate an instance
 
 [To totally remove an instance and all of its data, you can terminate the instance.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html)
+
 
 #### Stop an instance
 
