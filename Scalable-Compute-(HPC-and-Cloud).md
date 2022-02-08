@@ -10,23 +10,23 @@ Scalable compute refers to clusters of networked computers that increase our cap
 
 ## When should I use HPC vs Cloud?
 ### Cloud Advantages and Disadvantages
-* **Advantages:** Non-exclusive use by anyone with money as there are lower firewall barriers for cross-organization collaboration. Users can share data easily and not have to move data around, merely open permissions for access to their collaborators (or publicly). There is also a seemingly bottom-less pit to the amount of compute you can request at any given time, provided you have the funds to pay for it.
-* **Disadvantages:** It can be expensive and often has complex cost models that result in hidden costs and surprise bills
+> * **Advantages:** Non-exclusive use by anyone with money as there are lower firewall barriers for cross-organization collaboration. Users can share data easily and not have to move data around, merely open permissions for access to their collaborators (or publicly). There is also a seemingly bottom-less pit to the amount of compute you can request at any given time, provided you have the funds to pay for it.
+> * **Disadvantages:** It can be expensive and often has complex cost models that result in hidden costs and surprise bills
 
-### Use AWS for:
+#### Use AWS for:
 * Forward-processing, streaming for real-time compute
 * Access to government data already in AWS without download or moving data around
 * Need for access to HPC data stored
 
-### Use Google Earth Engine for:
+#### Use Google Earth Engine for:
 * analyzing datasets that are already stored in Google Earth Engine
 * LIMITS: you can't load external data and downloading data is very limited and challenging. It's really designed for you to do your data in their environment. Also, you have to learn a new language, but there are libraries of other users' code you can leverage.
 
 ### HPC Advantages and Disadvantages
-* **Advantages:** The company hosting the HPC supercomputer often offer discounts for using these services and they have built-in firewalls to protect users.
-* **Disadvantages:** There are often limits on who can access the system, which can limit collaborations. Also, there are often limits on the supercomputing resources the organization has available so you may spend time waiting in queue to run your job or waiting for a renewed compute allocation. Furthermore, you may have to spend time waiting to move data round between different owned systems as it is often hard to expose just a part of the system to an outside collaborator.
+> * **Advantages:** The company hosting the HPC supercomputer often offer discounts for using these services and they have built-in firewalls to protect users.
+> * **Disadvantages:** There are often limits on who can access the system, which can limit collaborations. Also, there are often limits on the supercomputing resources the organization has available so you may spend time waiting in queue to run your job or waiting for a renewed compute allocation. Furthermore, you may have to spend time waiting to move data round between different owned systems as it is often hard to expose just a part of the system to an outside collaborator.
 
-### Use HPC for:
+#### Use HPC for:
 * Big compute (MCMC, simulations, future projections) that doesn’t require a ton of data for batch processing
 * Access to Petalibrary and GLOBUS
 
