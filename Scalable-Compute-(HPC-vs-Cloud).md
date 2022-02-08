@@ -1,6 +1,4 @@
-The Analytics Hub provides cloud computing infrastructure to Earth Lab members and affiliates through Amazon Web Services (AWS). 
-
-## What is Scalable Compute? Aren't HPC and Cloud the same? What make them different?
+## What is Scalable Compute? Aren't HPC and Cloud the same? What makes them different?
 
 Scalable compute refers to clusters of networked computers that increase our capacity to run jobs with big data and require many cores and/or a lot of random access memory (RAM) for intermediate data storage mid-processing stream. Physically, HPC and "cloud" are the same thing! HPC stands for High-Performance Computing that are supercomputers owned by a single organization and often available to the employees within that organization. "Cloud" is often used to reference commercial cloud that offers supercomputer capability to anyone who has funds to pay for the service. 
 
@@ -20,6 +18,10 @@ Scalable compute refers to clusters of networked computers that increase our cap
 * Access to government data already in AWS without download or moving data around
 * Need for access to HPC data stored
 
+### Use Google Earth Engine for:
+* analyzing datasets that are already stored in Google Earth Engine
+* LIMITS: you can't load external data and downloading data is very limited and challenging. It's really designed for you to do your data in their environment. Also, you have to learn a new language, but there are libraries of other users' code you can leverage.
+
 ### HPC Advantages and Disadvantages
 * **Advantages:** The company hosting the HPC supercomputer often offer discounts for using these services and they have built-in firewalls to protect users.
 * **Disadvantages:** There are often limits on who can access the system, which can limit collaborations. Also, there are often limits on the supercomputing resources the organization has available so you may spend time waiting in queue to run your job or waiting for a renewed compute allocation. Furthermore, you may have to spend time waiting to move data round between different owned systems as it is often hard to expose just a part of the system to an outside collaborator.
@@ -34,9 +36,9 @@ Scalable compute refers to clusters of networked computers that increase our cap
 * [User Guides](https://curc.readthedocs.io/en/latest/)
 * [Events and Training](https://www.colorado.edu/rc/events)
 
-### Getting started with AWS Cloud Computing
+### AWS Cloud Computing
 
-#### Getting Set-Up
+#### Set-Up
 **Get AWS credentials.** To start using Amazon Web Services, you'll need AWS credentials. Contact the Analytics Hub directly to get these. 
 Once your request is processed, you'll receive a CSV file with your user name, a temporary password, access key ID, secret access key, and a login link. *Save this CSV file in a secure location on your computer.*
 
@@ -77,7 +79,7 @@ Please do not create new security groups unless absolutely necessary. And if you
 
 **Review Instance Launch.** Confirm that your instance type, security group, etc. are correct then click "Launch".
 
-#### Selecting or creating a key pair
+#### Select/Create a key pair
 
 Key pairs are necessary to connect to your instance.
 If you have never created a key pair, follow the instructions to create a new one, and give it the same name as your username (e.g., if your AWS username is `fflinstone`, call your key pair `fflinstone`.
@@ -90,7 +92,7 @@ Check the box to acknowledge that you have the key pair then click "Launch Insta
 This will take you to a Launch Status page where you can see that your instances are being launched. 
 Click the instance ID link or the "View Instances" button to see your instance in the list. 
 
-#### Connecting to your instance
+#### Connect to your instance
 
 Once you see that the Instance Sate is "running", you can connect to your instance. 
 To do so, open a bash terminal and navigate to the directory where your keypair `.pem` file is located. 
@@ -119,11 +121,11 @@ You should now be connected to your EC2 instance.
 
 Once you are connected, you are ready to launch your RStudio or Jupyter server via Docker. [Continue to the Docker instructions](https://github.com/earthlab/analytics-hub/wiki/Docker). 
 
-#### Terminating an instance
+#### Terminate an instance
 
 [To totally remove an instance and all of its data, you can terminate the instance.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html)
 
-#### Stopping an instance
+#### Stop an instance
 
 If you are done working with an instance for now, but want to return to it later, you have [the option to stop the instance and then start it again later.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html)
 
