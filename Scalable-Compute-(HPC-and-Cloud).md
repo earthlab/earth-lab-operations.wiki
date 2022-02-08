@@ -39,7 +39,7 @@ Scalable compute refers to clusters of networked computers that increase our cap
 ### AWS Cloud Computing
 
 
-#### Set-Up
+#### **Set-Up**
 **Get AWS credentials.** To start using Amazon Web Services, you'll need AWS credentials. Contact the Analytics Hub directly to get these. 
 Once your request is processed, you'll receive a CSV file with your user name, a temporary password, access key ID, secret access key, and a login link. *Save this CSV file in a secure location on your computer.*
 
@@ -79,7 +79,9 @@ Please do not create new security groups unless absolutely necessary. And if you
 **Review Instance Launch.** Confirm that your instance type, security group, etc. are correct then click "Launch".
 
 
-#### Select/Create a key pair
+***
+
+#### **Select/Create a key pair**
 
 Key pairs are necessary to connect to your instance.
 If you have never created a key pair, follow the instructions to create a new one, and give it the same name as your username (e.g., if your AWS username is `fflinstone`, call your key pair `fflinstone`.
@@ -93,7 +95,9 @@ This will take you to a Launch Status page where you can see that your instances
 Click the instance ID link or the "View Instances" button to see your instance in the list. 
 
 
-#### Connect to your instance
+***
+
+#### **Connect to your instance**
 
 Once you see that the Instance Sate is "running", you can connect to your instance. 
 To do so, open a bash terminal and navigate to the directory where your keypair `.pem` file is located. 
@@ -123,12 +127,16 @@ You should now be connected to your EC2 instance.
 Once you are connected, you are ready to launch your RStudio or Jupyter server via Docker. [Continue to the Docker instructions](https://github.com/earthlab/analytics-hub/wiki/Docker). 
 
 
-#### Terminate an instance
+***
+
+#### **Terminate an instance**
 
 [To totally remove an instance and all of its data, you can terminate the instance.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html)
 
 
-#### Stop an instance
+***
+
+#### **Stop an instance**
 
 If you are done working with an instance for now, but want to return to it later, you have [the option to stop the instance and then start it again later.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html)
 
