@@ -16,8 +16,8 @@ PDF Instructions about board organization and how-to steps on actions found here
 
 ## Board Organization
 * Swim Lanes are based on borad timelines of activity:
-> * This Week – URGENT/Pressing matters for “this week”
-> * Next Week – A look ahead to what’s ahead for “next week”
+> * Active Analytics Efforts – active analytics tasks
+> * Active Admin/Programmatic  – active administrative and programmatic efforts
 > * On the Horizon – Things that are due in the next month
 > * When You Get To It – No urgency, but there is always work to do
 > * On Hold – Thing that are in the works, with no actions by Analytics Hub
