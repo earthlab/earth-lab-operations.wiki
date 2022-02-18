@@ -1,0 +1,17 @@
+There are multiple options for cloud storage at CU:
+* AWS (commercial: Amazon)
+* Google Drive (commercial: Google)
+* OneDrive (commercial: Microsoft)
+* Petalibrary (internal: CU Research Computing)
+
+Note that each of these have pros/cons and limits:
+> * _**AWS**_ - has tiers of storage on temperature gradient from cold ("Glacier") to hot ("S3"). The temperature associates with how often you might access the storage and how fast it is to access it. For example, Glacier is cheap, but it is slow to access because it sits on an external drive that they have to go get and load. You would use this for big data archive that you don't really access very frequently. S3 is great for data you are constantly and actively working with, but is quite costly, so it doesn't make sense of longer-term storage.
+> * _**Google Drive**_ - is limited storage at CU. The current storage thresholds are 5GB per user. That seems like an archaically small storage size given that free accounts get 15 GB for free, but this is a contractual limitation for CU based on Google constraints. Google Drive is best suited for ACTIVE COLLABORATIONS. Google Drive offers something called GSuite, which have office applicaitons like google docs, sheets, slides, etc that are fantastic at version control and real-time collaborative writing/editing. Google outpaces any other commercial provider in real-time collaborations and version control. It's great to use this resource for this purpose, but once the active collaboration ends, you will want to zip your drive and move it to One Drive (see next bullet).
+> * _**One Drive**_ -  has unlimited storage. This is great for longer-term personal data storage for projects. 
+> * _**Petalibrary**_ - is a CU Research Computing resource for data storage and shared access within the CU network as well as external users through Globus. This is a paid service, for which Earth Lab has an account, but is much cheaper than any commercial option. Please work with the Analytics Hub staff to use this option. 
+
+# Best Practices for getting the most of Google Drive and One Drive
+* Create a folder on Google Drive > My Drive > ACTIVE COLLABORATIONS for work that is in google docs, slides, sheets, etc and is actively worked on by big teams of people
+* Create a folder on One Drive > My Drive > ARCHIVED COLLABORATIONS for data, videos, past projects where files are more or less “locked” and not dynamic
+* Maintain the same folder and organizational structure and just archive when done (easily export whole folder by zipping)
+
