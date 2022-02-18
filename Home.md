@@ -1,7 +1,6 @@
 # Welcome to the Analytics Hub wiki!
 
-This content is aimed at members of Earth Lab and the Analytics Hub. 
-We use this wiki to track the status of projects, track compute infrastructure, and assist with onboarding new team members. 
+This content is aimed at members of Earth Lab and the Analytics Hub. We use this wiki to document best practices and use of CU and Earth Lab resources and assist with onboarding new team members. 
 
 ## Onboarding for new Earth Lab members
 
@@ -12,19 +11,30 @@ You may also find it useful to explore our [best practices](https://github.com/e
 
 ## Analytics Hub operations
 
-- [Incubator projects](https://github.com/earthlab/analytics-hub/wiki/Incubator-projects) are science projects that we undertake with Eardevelopmentth Lab members and affiliates that align with the vision of the Analytics Hub. 
+- [Our Portfolio of Active Tasks](https://github.com/earthlab/analytics-hub/wiki/Analytics-Hub-Active-Tasks) that links to our Trello board with transparent task tracking across the breadth of our active projects and efforts.
 
-- [Software projects](https://github.com/earthlab/analytics-hub/wiki/Software-projects) include open source packages developed by our team and also those projects that receive contributions from the Analytics Hub (these contributions are useful for reporting purposes)
+- [Data Tools and Software projects](https://github.com/earthlab/analytics-hub/wiki/Software-and-Data-Tools) includes open source data tools (not quite software) and packages developed by our team and also those projects that receive contributions from the Analytics Hub (these contributions are useful for reporting purposes)
 
-- [Future development](https://github.com/earthlab/analytics-hub/wiki/Future-development) items are longer term to-do tasks/a wish list for future resource development and research activities.
+- [Drones](https://github.com/earthlab/analytics-hub/wiki/Drones) includes what Earth Lab is doing in the drone space, what drones we have, how to access them and use them.
+
+- [Trainings](https://github.com/earthlab/analytics-hub/wiki/Training-activities) includes trainings that Earth Lab hosts.
 
 ## Compute infrastructure documentation
 
 To better track the compute infrastructure development and curation by our team, we have the following pages: 
 
-- [Cloud computing](https://github.com/earthlab/analytics-hub/wiki/Cloud-computing), including Amazon Web Services, to enable scalable compute. 
+- [CU Cloud Storage](https://github.com/earthlab/analytics-hub/wiki/CU-Cloud-Storage) that talks about the different data storage options available, best practices for getting the most of each, and what to do when you leave CU Earth Lab.
+
+- [Scalable Compute with HPC and Cloud computing](https://github.com/earthlab/analytics-hub/wiki/Scalable-Compute-(HPC-and-Cloud)), including CU High Performance Computing, Google Earth Engine, and Amazon Web Services to enable scalable compute on BIG data that cannot be processed on your local desktop without access to these resources. 
 
 - [Docker](https://github.com/earthlab/analytics-hub/wiki/Docker) containerization technology to enhance workflow portability.
+
+- [Using Very High Resolution Satellite Imagery](https://github.com/earthlab/analytics-hub/wiki/Very-High-Resolution-(VHR)-Commercial-Imagery) includes how to access different resources from Digital Globe, Planet, NAIP, Worldview, etc.
+
+
+
+
+
 
 ## Incubator Projects
 The Analytics Hub engages Earth Lab members and affiliates in incubator science projects: 
