@@ -15,9 +15,9 @@ Note that each of these have pros/cons and limits:
 * Create a folder on One Drive > My Drive > ARCHIVED COLLABORATIONS for data, videos, past projects where files are more or less “locked” and not dynamic
 * Maintain the same folder and organizational structure and just archive when done (easily export whole folder by zipping)
 
-Here is
+Here is an example:
 ![Screen Shot 2022-02-18 at 9 46 06 AM](https://user-images.githubusercontent.com/32376901/154725953-fab02de7-f4d8-4c0a-8382-9db10b3409f9.png)
- an example:
+
 
 
 # What to do when you leave CU?
