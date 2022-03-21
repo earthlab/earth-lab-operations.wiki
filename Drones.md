@@ -1,7 +1,7 @@
 # Current Earth Lab Drones 
 * DJI M600 (6-rotor) ID: FA3EMKTK9N
     * Use Cases
-         * heavy payload flights, e.g., kernel camera. Can support lidar and hyperspectral if needed down the road
+         * heavy payload flights, e.g., kernel camera. Can support lidar and imaging spectroscopy if needed down the road
     * Vendor for [troubleshooting: DJI support](https://www.dji.com/support)
     * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
 * DJI M300 RTK (4-rotor) ID: FA37PNRWLH
