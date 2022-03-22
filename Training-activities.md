@@ -6,12 +6,15 @@ This page is aimed to help track these contributions and provide a set of traini
 * Earth Lab Analytics Hub works with the Earth Lab Education Program through their Professional Program that offers a professional certificate for learning data science skills
 * Earth Lab Analytics Hub supports development of online text book materials used by the Earth Lab Education program. These are hosted through Earthdatascience.org
 
-## Training repositories
-
-
-## Earth Data Science tutorials
-
+## Training repositories from Hosted Workshops
+* Coding Best Practices for FAIR-compliance
+* Creating Scalable Workflows
+* Real-research Use Cases for using [Scalable Compute (CU High Performance Computing and Commercial Cloud)](https://github.com/earthlab/analytics-hub/wiki/Scalable-Compute-(HPC-and-Cloud))
+* Hackathons we have supported:
+> * X
+> * Y
+> * Z
 
 ## How to request training
-
+coming soon
 
