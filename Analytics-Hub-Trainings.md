@@ -9,8 +9,7 @@ NOTE: this is PLACEHOLDER text for the kind of trainings we will host
 * Earth Lab Analytics Hub supports development of online text book materials used by the Earth Lab Education program. These are hosted through Earthdatascience.org
 
 ## Training repositories from Hosted Workshops
-* Coding Best Practices for FAIR-compliance
-* Creating Scalable Workflows
+* [Coding Best Practices for FAIR-compliance and Creating Scalable Workflows](https://github.com/earthlab/analytics-hub/wiki/Coding-Best-practices)
 * Real-research Use Cases for using [Scalable Compute (CU High Performance Computing and Commercial Cloud)](https://github.com/earthlab/analytics-hub/wiki/Scalable-Compute-(HPC-and-Cloud))
 * Hackathons we have supported:
 > * X
