@@ -52,3 +52,11 @@ The way it is setup:
 * Right now you can see two actions. One is build-push-image.yml - that pushes to docker hub anytime someone commits to the MAIN branch. The build-image.yml file just tests the image so if someone opens a pull request you can see if the image will break or not.
 * Best practice would be an action that pushes when you create a tagged release. This will really make it easy to tag only when you want to push a new image. 
 
+# Trainings
+Research Computing holds trainings, Docker, and singularity/apptainer. Find them [Here](https://www.colorado.edu/rc/events)
+
+# Earth Lab Dockers that need maintenance
+- https://github.com/earthlab/r-python-eds-lessons-env
+- https://github.com/earthlab/earth-analytics-python-env
+- https://github.com/earthlab/dockerfiles
+- https://github.com/earthlab/docker-training
