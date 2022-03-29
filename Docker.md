@@ -1,5 +1,6 @@
-This page gives an overview of the container infrastructure provided by the Analytics Hub via Docker. 
+This page gives an overview of the container infrastructure provided by the Analytics Hub via Docker (a specific type of container).
 
+# Docker 101
 ## What is Docker?
 
 Docker is a containerization technology that bundles up operating systems and other software that can run on a variety of machines. 
