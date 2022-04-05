@@ -40,10 +40,11 @@ Scalable compute refers to clusters of networked computers that increase our cap
 To set up an account, please work with the Analytics Hub Staff. We will need to identify a project for the work you expect to perform. Note that every project must have its own account as this is linked to the payment of your use on that account. We use the CU Federated AWS with each grant linked to its own AWS project. Analytics Hub will help you set up your account through CU to ensure proper project tagging. Once you are set up, you can follow the instructions below on how to set up an instance and get to work!
 
 There are many advantages to using the CU Federated AWS:
-1. You can use your CU Identikey log-in and DUO MFA (two-factor authentication)
-2. You may have several AWS accounts for your single sign-on
+1. Simplified user onboarding and account maintenance. You can use your CU Identikey log-in and DUO MFA (two-factor authentication). Also,  You can have several AWS accounts for your single sign-on.
+2. Improved Security - CU supported IT security (i.e., removal of public access keys to Github)
 3. Each Account is linked to a single grant workspace, that will help you with reproducibility as you can easily (dockerize)[https://github.com/earthlab/analytics-hub/wiki/Docker] only the relevant code for the workflows specific to a grant
-4. It's cheaper! CU has a negotiated a discounted rate as a big institution. This can save you up to 5%!
+4. It's cheaper! CU has a negotiated a discounted rate as a big institution. This can save you up to 5%! CU is part of a consortium that gets a bulk price discount from AWS on the order of 5% this Reduced overhead to Earth Lab staff for monthly charging.
+5. There is a direct line of communication between AWS and CU High Performance Computing so you can work with Analytics Hub staff to create a cost-optimized data processing and storage getting from both types of scalable compute.
 
 Some caveats:
 1. You _**must be diligent about using the appropriate account for the work you are doing**_. It is illegal to use federal dollars on a grant for use on another project.
