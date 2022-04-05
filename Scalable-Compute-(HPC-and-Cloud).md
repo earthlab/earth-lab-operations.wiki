@@ -20,7 +20,7 @@ Scalable compute refers to clusters of networked computers that increase our cap
 
 #### Use Google Earth Engine for:
 * analyzing datasets that are already stored in Google Earth Engine
-* LIMITS: you can't load external data and downloading data is very limited and challenging. It's really designed for you to do your data in their environment. Also, you have to learn a new language, but there are libraries of other users' code you can leverage.
+* LIMITS: downloading lots of raster data is challenging. The learning curve for the programming language can be steep because there are many Earth Engine-specific syntax rules (even though the base languages are JavaScript and Python). However, there are libraries of other users' code, as well as dedicated tutorials that are constantly improving and becoming more available.
 
 ### HPC Advantages and Disadvantages
 > * **Advantages:** The company hosting the HPC supercomputer often offer discounts for using these services and they have built-in firewalls to protect users.
