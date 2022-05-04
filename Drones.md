@@ -33,7 +33,7 @@ To check a drone out please look [here](https://docs.google.com/spreadsheets/d/1
 
 # Data Processing
 [Learn about how to process drone data](https://github.com/earthlab/el-drones/blob/master/docs/03_post-mission_agisoft_metashape_workflow.md)
-* Typical workflow using Agisoft Metashape ([current licenses](https://docs.google.com/spreadsheets/d/1_qvB9C3G6XwuJrlLi8RPSpw5xS-kf-VXbsGDnKt1EKE/edit#gid=0)) is:
+A typical workflow using Agisoft Metashape ([current licenses](https://docs.google.com/spreadsheets/d/1_qvB9C3G6XwuJrlLi8RPSpw5xS-kf-VXbsGDnKt1EKE/edit#gid=0)) is:
 1. load cameras, deselect any cameras that are not relevant to processing
    * if a multispectral camera, have a folder containing images for each band. Select high contrast band as main camera, typically green band.
 2. Align Cameras, generates sparse point cloud
@@ -43,6 +43,8 @@ To check a drone out please look [here](https://docs.google.com/spreadsheets/d/1
 6. Create DEM from Dense Point Cloud
 7. Create orthomosaic
 8. Export products needed (e.g., Dense Point Cloud, DEM, orthomosaic)
+
+We are set up to use [CU Research Computing scalable compute](https://github.com/earthlab/analytics-hub/wiki/Scalable-Compute-(HPC-and-Cloud)) Viz Cluster with a GUI for Structure from Motion. Please talk to the Analytics Hub Staff to figure out how to gain access.
 
 # Earth Lab drone repository
 [Earth Lab drone repository](https://github.com/earthlab/el-drones)
