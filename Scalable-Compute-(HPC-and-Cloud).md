@@ -1,4 +1,4 @@
-## What is Scalable Compute? Aren't HPC and Cloud the same? What makes them different?
+## What is Scalable Compute?
 
 Scalable compute refers to clusters of networked computers that increase our capacity to run jobs with big data and require many cores and/or a lot of random access memory (RAM) for intermediate data storage mid-processing stream. Physically, HPC and "cloud" are the same thing! HPC stands for High-Performance Computing that are supercomputers owned by a single organization and often available to the employees within that organization. "Cloud" is often used to reference commercial cloud that offers supercomputer capability to anyone who has funds to pay for the service. 
 
@@ -40,7 +40,7 @@ Scalable compute refers to clusters of networked computers that increase our cap
 * [Researcher-Oriented AWS Trainings](https://aws.amazon.com/government-education/research-and-technical-computing/research-seminar-series/?research-hub-on-demand-all-1.sort-by=item.additionalFields.startDateTime&research-hub-on-demand-all-1.sort-order=desc&awsf.research-hub-on-demand-master-format=*all&awsf.research-hub-on-demand-master-category=*all&awsf.research-hub-on-demand-all-master-level=*all)
 
 ## Earth Lab AWS Cloud Computing
-### Getting Started
+### **Getting Started**
 To set up an account, please work with the Analytics Hub Staff. We will need to identify a project for the work you expect to perform. Note that every project must have its own account as this is linked to the payment of your use on that account. We use the CU Federated AWS with each grant linked to its own AWS project. Analytics Hub will help you set up your account through CU to ensure proper project tagging. Once you are set up, you can follow the instructions below on how to set up an instance and get to work!
 
 There are many advantages to using the CU Federated AWS:
@@ -55,12 +55,12 @@ Some caveats:
 2. AWS costs money, so we don’t want to be using it for long-term data storage (see HPC vs AWS use cases)
 3. Please notify Analytics Hub Director if you plan to do any big computing pushes as this costs money and we want to make sure you have the funds available.
 
-#### AWS Resources
+### **Research Computing Resources about AWS**
 
 * [AWS Frequently Asked Questions](https://curc.readthedocs.io/en/latest/cloud/aws/index.html)
 * [AWS Troubleshooting](https://curc.readthedocs.io/en/latest/cloud/aws/troubleshooting/troubleshooting.html)
 
-#### **Set-Up**
+### **Set-Up**
 **Get AWS credentials.** To start using Amazon Web Services, you'll need AWS credentials. Contact the Analytics Hub directly to get these. 
 Once your request is processed, you'll receive a CSV file with your user name, a temporary password, access key ID, secret access key, and a login link. *Save this CSV file in a secure location on your computer.*
 Your AWS credentials should be kept secret! Do not release them to the public, especially your password, access key ID, or secret access key. 
@@ -85,7 +85,7 @@ Once you've selected your instance type, click "Next: Configure Instance Details
 Please do not create new security groups unless absolutely necessary. And if you do, give them an informative name. Then click the blue button "Review and Launch".
 **Review Instance Launch.** Confirm that your instance type, security group, etc. are correct then click "Launch".
 ***
-#### **Select/Create a key pair**
+### **Select/Create a key pair**
 Key pairs are necessary to connect to your instance.
 If you have never created a key pair, follow the instructions to create a new one, and give it the same name as your username (e.g., if your AWS username is `fflinstone`, call your key pair `fflinstone`.
 **Save your keypair in a secure location on your hard disk. 
@@ -95,7 +95,7 @@ Check the box to acknowledge that you have the key pair then click "Launch Insta
 This will take you to a Launch Status page where you can see that your instances are being launched. 
 Click the instance ID link or the "View Instances" button to see your instance in the list. 
 ***
-#### **Connect to your instance**
+### **Connect to your instance**
 Once you see that the Instance Sate is "running", you can connect to your instance. 
 To do so, open a bash terminal and navigate to the directory where your keypair `.pem` file is located. 
 If you have never used it before, you will need to change the permissions to not be publicly viewable:
@@ -116,10 +116,10 @@ Type `yes` and hit enter to connect.
 You should now be connected to your EC2 instance. 
 Once you are connected, you are ready to launch your RStudio or Jupyter server via Docker. [Continue to the Docker instructions](https://github.com/earthlab/analytics-hub/wiki/Docker). 
 ***
-#### **Terminate an instance**
+### **Terminate an instance**
 [To totally remove an instance and all of its data, you can terminate the instance.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html)
 ***
-#### **Stop an instance**
+### **Stop an instance**
 If you are done working with an instance for now, but want to return to it later, you have [the option to stop the instance and then start it again later.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html)
 While stopped, charges only accrue for disk space that is being held for the instance.
 Instances that are left stopped for multiple weeks will be terminated.
