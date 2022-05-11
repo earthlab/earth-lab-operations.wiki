@@ -36,6 +36,9 @@ Scalable compute refers to clusters of networked computers that increase our cap
 * [User Guides](https://curc.readthedocs.io/en/latest/)
 * [Events and Training](https://www.colorado.edu/rc/events)
 
+### Other
+* [Researcher-Oriented AWS Trainings](https://aws.amazon.com/government-education/research-and-technical-computing/research-seminar-series/?research-hub-on-demand-all-1.sort-by=item.additionalFields.startDateTime&research-hub-on-demand-all-1.sort-order=desc&awsf.research-hub-on-demand-master-format=*all&awsf.research-hub-on-demand-master-category=*all&awsf.research-hub-on-demand-all-master-level=*all)
+
 ### AWS Cloud Computing
 To set up an account, please work with the Analytics Hub Staff. We will need to identify a project for the work you expect to perform. Note that every project must have its own account as this is linked to the payment of your use on that account. We use the CU Federated AWS with each grant linked to its own AWS project. Analytics Hub will help you set up your account through CU to ensure proper project tagging. Once you are set up, you can follow the instructions below on how to set up an instance and get to work!
 
