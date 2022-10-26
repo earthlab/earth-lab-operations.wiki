@@ -1,6 +1,6 @@
-# Welcome to the Analytics Hub wiki!
+# Welcome to the Earth Lab wiki!
 
-This content is aimed at members of Earth Lab and the Analytics Hub. We use this wiki to document best practices and use of CU and Earth Lab resources and assist with onboarding new team members. 
+This content is aimed at members of Earth Lab. We use this wiki to document best practices and use of CU and Earth Lab resources and assist with onboarding new team members. 
 
 ## Onboarding for new Earth Lab members
 
