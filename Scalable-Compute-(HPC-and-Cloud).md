@@ -3,7 +3,7 @@
 Scalable compute refers to clusters of networked computers that increase our capacity to run jobs with big data and require many cores and/or a lot of random access memory (RAM) for intermediate data storage mid-processing stream. Physically, HPC and "cloud" are the same thing! HPC stands for High-Performance Computing that are supercomputers owned by a single organization and often available to the employees within that organization. "Cloud" is often used to reference commercial cloud that offers supercomputer capability to anyone who has funds to pay for the service. 
 
 ## Why use scalable compute?
-- Parallel CPU intensive applications: you are running a job that requires many CPU cores, which are running in parallel.
+- Parallel CPU/GPU intensive applications: you are running a job that requires many CPU/GPU cores, which are running in parallel.
 - High memory applications: you are reading in some huge dataset into memory (because there is no way to chunk it out into smaller tasks), and you need a lot of RAM. 
 - GPU enabled linear algebra heavy/deep learning applications: you need access to a machine with one or more GPUs. For example, you're training a model in Pytorch or Tensorflow. 
 - Long-running applications: your workload needs to run for hours or days. 
