@@ -103,7 +103,7 @@ Please follow the general rules below when creating or publishing content (excep
   * [Pixabay](https://pixabay.com/)
   * [Google Images](https://www.google.com/imghp?hl=en): Search images labeled for reuse, or cite ones that aren’t
   * [Tinypng](http://tinypng/) for image compression  
-*Title
+* Title
   * [Capitalize My Title](https://capitalizemytitle.com/): Check your title for AP style
   * [CoSchedule:](https://coschedule.com/) Headline analyzer that provides a score for your title and how to improve it.
 
