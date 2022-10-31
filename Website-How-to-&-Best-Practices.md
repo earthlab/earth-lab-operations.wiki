@@ -222,4 +222,4 @@ Indexes are usually much longer and cover various mentions of a term across all 
 ** Data Collection
 ** Data Tools
 ** Software
-* * Cyberinfrastructure
+ * Cyberinfrastructure
