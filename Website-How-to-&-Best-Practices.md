@@ -75,8 +75,8 @@ Please follow the general rules below when creating or publishing content (excep
 * Planning
 + [Blog brief](https://docs.google.com/document/d/1PYLa1F4VzGoBJtsd7RW5xGpqPg_0ay_9Jb8SZRzT0WU/edit): Before you start writing, fill this out. 
 * Topics
-* * [SEMRush](https://www.semrush.com/): Tells you trending topics that others are writing about.
-* * [Buzzsumo](https://buzzsumo.com/): Tells you what topics are trending around a particular keyword.
++[SEMRush](https://www.semrush.com/): Tells you trending topics that others are writing about.
++ [Buzzsumo](https://buzzsumo.com/): Tells you what topics are trending around a particular keyword.
 * Keywords:
 * * List of free tools to identify keywords 
 * Writing:
