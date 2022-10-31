@@ -1,3 +1,12 @@
+# Relevant Links
+* [Blog writing sign-up sheet](https://docs.google.com/spreadsheets/d/1nka6tr1naADJZGHNcUf_n9kqyGQudDMxwrOkVpBQPIw/edit#gid=1631326218) - This is a document where you can sign up to write a blog for the Earth Lab website and see what others are writing about.
+* [Earth lab Website Drupal 8 user guide](https://docs.google.com/document/d/1hb50RSUUqu8QmMC6OZ6drD5KWsaYy_4a/edit#) - This Drupal 8 guide explains how to create pages and make edits to the Earth Lab website.
+* Analytics Hub Website Content: [Analytics Hub Website and Strategy](https://docs.google.com/document/d/1OdugKX0tviEe9rIZzKlFsYM7Rn4QmrdgrVwmSu6HV-o/edit#)
+* Analytics Hub Website To Dos: [Analytics Hub - Website To Do](https://docs.google.com/spreadsheets/d/1_Lj88yeMqa4stp3fzRFz8ARd37krQO1m4m7O0mOl7zo/edit#gid=0)
+* Tutorial Video: https://www.youtube.com/watch?v=JqZNB1ajALU
+* Drupal Site Resources Guide: [Earth Lab Drupal Site Resources - 6.1.22](https://docs.google.com/document/d/14O9WZQvWzmmfJuWecYlVjlcs_bqTtxGuroTfB45jrn0/edit)
+ * * Explains some specific circumstances & best practices
+
 # Earth Lab Site Structure
 ### Focus Areas
 Earth Lab has six **focus areas**: Extremes & Natural Hazards, Adaptation Science, Earth Data Across Scales, Teaching & Learning Earth Data Science, Cutting-Edge Earth Analytics, and Landscape Dynamics. These are the unifying themes that all Earth Lab research and projects fall within. These themes are meant to remain static---they will not change over time depending on grants or personnel moves.
@@ -73,7 +82,7 @@ Please follow the general rules below when creating or publishing content (excep
 
 ### Resources & Tools
 * Planning
-+ [Blog brief](https://docs.google.com/document/d/1PYLa1F4VzGoBJtsd7RW5xGpqPg_0ay_9Jb8SZRzT0WU/edit): Before you start writing, fill this out. 
+* [Blog brief](https://docs.google.com/document/d/1PYLa1F4VzGoBJtsd7RW5xGpqPg_0ay_9Jb8SZRzT0WU/edit): Before you start writing, fill this out. 
 * Topics
 * * [SEMRush](https://www.semrush.com/): Tells you trending topics that others are writing about.
 * * [Buzzsumo](https://buzzsumo.com/): Tells you what topics are trending around a particular keyword.
@@ -86,17 +95,17 @@ Please follow the general rules below when creating or publishing content (excep
 * * Video on [7 Tips That Will Make Your Blog Successful](https://www.youtube.com/watch?v=wDuL4N1Gi5g)
 * * Article on [How to Write a Blog Post for Beginners (And Even Experienced Bloggers)](https://norakramerdesigns.com/how-to-write-a-blog-post-for-beginners-and-even-experienced-bloggers/)
 * Editing:
-* *[Associated Press (AP) Stylebook](https://www.apstylebook.com/)
-* *[Purdue Online Writing Lab:](https://owl.english.purdue.edu/owl/) Associated Press (AP) style guidance at 
-* *[Grammar Girl Quick and Dirty Tips](http://www.quickanddirtytips.com/grammar-girl)
+* * [Associated Press (AP) Stylebook](https://www.apstylebook.com/)
+* * [Purdue Online Writing Lab:](https://owl.english.purdue.edu/owl/) Associated Press (AP) style guidance at 
+* * [Grammar Girl Quick and Dirty Tips](http://www.quickanddirtytips.com/grammar-girl)
 *Images
-* *[Unsplash](https://unsplash.com/)
-* *[Pixabay](https://pixabay.com/)
-* *[Google Images](https://www.google.com/imghp?hl=en): Search images labeled for reuse, or cite ones that aren’t
-* *[Tinypng](http://tinypng/) for image compression  
+* * [Unsplash](https://unsplash.com/)
+* * [Pixabay](https://pixabay.com/)
+* * [Google Images](https://www.google.com/imghp?hl=en): Search images labeled for reuse, or cite ones that aren’t
+* * [Tinypng](http://tinypng/) for image compression  
 *Title
-* *[Capitalize My Title](https://capitalizemytitle.com/): Check your title for AP style
-* *[CoSchedule:](https://coschedule.com/) Headline analyzer that provides a score for your title and how to improve it.
+* * [Capitalize My Title](https://capitalizemytitle.com/): Check your title for AP style
+* * [CoSchedule:](https://coschedule.com/) Headline analyzer that provides a score for your title and how to improve it.
 
 ### Blog Goals
 All content should meet one or more of Earth Lab’s blog goals below:
