@@ -5,7 +5,7 @@ Earth Lab has six **focus areas**: Extremes & Natural Hazards, Adaptation Scienc
 
 
 ### Project Pages
-Each Earth Lab **focus area **has projects nested within it. Each **project** is led by an Earth Lab scientist. In contrast to **focus areas**, these **projects** may change based on funding or personnel changes however ideally the project areas remain somewhat consistent so earth lab doesn’t build up dozens of project pages that become dated over time. Ideally however project pages generally describe project areas that you are working on. For example for the education team, the focus area that we are most focused on is teaching EDS. Some of our project themes include:
+Each Earth Lab **focus area** has projects nested within it. Each **project** is led by an Earth Lab scientist. In contrast to **focus areas**, these **projects** may change based on funding or personnel changes however ideally the project areas remain somewhat consistent so earth lab doesn’t build up dozens of project pages that become dated over time. Ideally however project pages generally describe project areas that you are working on. For example for the education team, the focus area that we are most focused on is teaching EDS. Some of our project themes include:
 * Open education 
 * Diversity in STEM
 * Evaluation of teaching and learning EDS
