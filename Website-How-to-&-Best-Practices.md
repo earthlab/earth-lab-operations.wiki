@@ -70,9 +70,10 @@ Please follow the general rules below when creating or publishing content (excep
 * Connect your work to the big picture and why it matters
 * Focus on telling a story even if it means not being able to include every detail of research
 * Before writing, fill out a [blog brief](https://docs.google.com/document/d/1c5RVu3lDFaN5erBJnzuuYXqSeKNb_RsItPXG54UQryw/edit) to target keywords, audience, objectives, headings & subheadings (that include keywords), and writing outline
+
 ### Resources & Tools
 * Planning
-* * [Blog brief](https://docs.google.com/document/d/1PYLa1F4VzGoBJtsd7RW5xGpqPg_0ay_9Jb8SZRzT0WU/edit): Before you start writing, fill this out. 
++ [Blog brief](https://docs.google.com/document/d/1PYLa1F4VzGoBJtsd7RW5xGpqPg_0ay_9Jb8SZRzT0WU/edit): Before you start writing, fill this out. 
 * Topics
 * * [SEMRush](https://www.semrush.com/): Tells you trending topics that others are writing about.
 * * [Buzzsumo](https://buzzsumo.com/): Tells you what topics are trending around a particular keyword.
@@ -118,7 +119,7 @@ Does your content comply with AP style guidelines (except do not use Oxford comm
 Do you link to two or more internal pages?
 Do you have reference links to support research, facts and statistics instead of a works cited section?
 Do you have a short and engaging title that is less than 75 characters (including spaces, delineator and brand name)?
-Does your page have one <h1> tag that includes keywords?
+Does your page have one < h1 > tag that includes keywords?
 Do you have a meta description that is between 160 characters (including spaces) and has a strong call to action?
 Did you include relevant images?
 Are the image filenames and ALT texts optimized with keywords?
