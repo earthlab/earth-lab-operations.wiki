@@ -86,22 +86,24 @@ Please follow the general rules below when creating or publishing content (excep
 * * Video on [7 Tips That Will Make Your Blog Successful](https://www.youtube.com/watch?v=wDuL4N1Gi5g)
 * * Article on [How to Write a Blog Post for Beginners (And Even Experienced Bloggers)](https://norakramerdesigns.com/how-to-write-a-blog-post-for-beginners-and-even-experienced-bloggers/)
 * Editing:
-**[Associated Press (AP) Stylebook](https://www.apstylebook.com/)
-**[Purdue Online Writing Lab:](https://owl.english.purdue.edu/owl/) Associated Press (AP) style guidance at 
-**[Grammar Girl Quick and Dirty Tips](http://www.quickanddirtytips.com/grammar-girl)
+* *[Associated Press (AP) Stylebook](https://www.apstylebook.com/)
+* *[Purdue Online Writing Lab:](https://owl.english.purdue.edu/owl/) Associated Press (AP) style guidance at 
+* *[Grammar Girl Quick and Dirty Tips](http://www.quickanddirtytips.com/grammar-girl)
 *Images
-**[Unsplash](https://unsplash.com/)
-**[Pixabay](https://pixabay.com/)
-**[Google Images](https://www.google.com/imghp?hl=en): Search images labeled for reuse, or cite ones that aren’t
-**[Tinypng](http://tinypng/) for image compression  
+* *[Unsplash](https://unsplash.com/)
+* *[Pixabay](https://pixabay.com/)
+* *[Google Images](https://www.google.com/imghp?hl=en): Search images labeled for reuse, or cite ones that aren’t
+* *[Tinypng](http://tinypng/) for image compression  
 *Title
-**[Capitalize My Title](https://capitalizemytitle.com/): Check your title for AP style
-**[CoSchedule:](https://coschedule.com/) Headline analyzer that provides a score for your title and how to improve it.
+* *[Capitalize My Title](https://capitalizemytitle.com/): Check your title for AP style
+* *[CoSchedule:](https://coschedule.com/) Headline analyzer that provides a score for your title and how to improve it.
+
 ### Blog Goals
 All content should meet one or more of Earth Lab’s blog goals below:
 1. Establish Earth Lab’s domain authority and thought leadership in our areas of expertise (e.g. fire, machine learning, forests, etc.).
 2. Teach core data-intensive skills that blend science with data science.
 3. Advertise or raise awareness of professional certificate and forthcoming Master’s Degree in Earth Data Analytics and associated programs, including workshops.
+
 ### Blog Audience
 When developing and managing online content, it is important to consider the user first and foremost (but in tandem with the program’s goals). Find more information on Earth Lab’s user personas [here](https://docs.google.com/presentation/d/1h62S4SZG55OdC-vdXN0rt6ErPuUdaf8TT0FaCBJXosw/edit). 
 
@@ -141,15 +143,15 @@ Blogs should be geared towards a **general audience**, not Earth Lab. This means
 * Focused on telling a story, even if that means not getting across every detail of your research (e.g. no need for a detailed description of your field site like you’d include in a research paper)
 * Written in an accessible style. Use this tool, [The Hemingway Editor](http://www.hemingwayapp.com/), to check what grade level your blog reads at and fix overly complicated sentences.
 * General tips include:
-** Use the conversational voice of a blog and not a research paper
-** All jargon terms defined
-** Attention grabbing subheadings (3-7 of them)
-** Short, concise sentences
-** Short paragraphs (even a one sentence paragraph is ok for a blog)
-** Break up the text with bullet points and lists
-** Link to sources, no need for a works cited
-** Text broken up with Images - to find some that are legal to use, do an advanced search for “Labeled for reuse” on [Google Images](https://www.google.com/search?q=images&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjpnoHV75jfAhUJ54MKHYz2Dk4Q_AUIDigB&biw=1920&bih=970)
-** Don’t know what to write about? Use this tool [Buzzsumo](https://buzzsumo.com/) that tells you what topics are trending around a particular keyword.
+* * Use the conversational voice of a blog and not a research paper
+* * All jargon terms defined
+* * Attention grabbing subheadings (3-7 of them)
+* * Short, concise sentences
+* * Short paragraphs (even a one sentence paragraph is ok for a blog)
+* * Break up the text with bullet points and lists
+* * Link to sources, no need for a works cited
+* * Text broken up with Images - to find some that are legal to use, do an advanced search for “Labeled for reuse” on [Google Images](https://www.google.com/search?q=images&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjpnoHV75jfAhUJ54MKHYz2Dk4Q_AUIDigB&biw=1920&bih=970)
+* * Don’t know what to write about? Use this tool [Buzzsumo](https://buzzsumo.com/) that tells you what topics are trending around a particular keyword.
 
 
 ## Blog Tags
@@ -167,59 +169,59 @@ Indexes are usually much longer and cover various mentions of a term across all 
 * Multiple tags may be used on each piece of content
 
 * Themes
-** Career development
-** Open reproducible science
-** Collaborative science
-** Data science
-** Diversity and inclusion
-** Open education
-** Open source software
-** Convergence Research
-** Co-production
+* * Career development
+* * Open reproducible science
+* * Collaborative science
+* * Data science
+* * Diversity and inclusion
+* * Open education
+* * Open source software
+* * Convergence Research
+* * Co-production
 * Subjects/Topics/Disciplines 
-** Fire Ecology 
-** Resilience
-** Disturbance
-** Invasive plants
-** Carbon
-** Urban Ecology
-** Forest dynamics
-** Extreme events
-** Natural hazards
-** Climate change
-** Adaptation and risk
+* * Fire Ecology 
+* * Resilience
+* * Disturbance
+* * Invasive plants
+* * Carbon
+* * Urban Ecology
+* * Forest dynamics
+* * Extreme events
+* * Natural hazards
+* * Climate change
+* * Adaptation and risk
 * Sponsors
-** NASA
-** USGS
-** NC CASC
-** SCE
-** Open Philanthropy Project (OPP, roof material/land use classification from Planet for the Nuclear War Scenarios effort)
+* * NASA
+* * USGS
+* * NC CASC
+* * SCE
+* * Open Philanthropy Project (OPP, roof material/land use classification from Planet for the Nuclear War Scenarios effort)
 * Data
-** Active Sensors 
-** Passive Sensors
-** Remote Sensing
-** Inventory
-** Social Sensing
-** Consumer Data
-** Other?
+* * Active Sensors 
+* * Passive Sensors
+* * Remote Sensing
+* * Inventory
+* * Social Sensing
+* * Consumer Data
+* * Other?
 * Languages
-** R
-** Python
+* * R
+* * Python
 * Things We Do
-** Scientific programming
-** Education & training
-** Professional certificate program
-** Data Skills
-** Machine Learning
-** Deep Learning
-** Computer Vision
-** Artificial Intelligence
-** Statistics
-** Modeling
-** UAV
-** Analytics
-** Data Curation
-** Data Collection
-** Data Tools
-** Software
- * Cyberinfrastructure
+* * Scientific programming
+* * Education & training
+* * Professional certificate program
+* * Data Skills
+* * Machine Learning
+* * Deep Learning
+* * Computer Vision
+* * Artificial Intelligence
+* * Statistics
+* * Modeling
+* * UAV
+* * Analytics
+* * Data Curation
+* * Data Collection
+* * Data Tools
+* * Software
+* * Cyberinfrastructure
