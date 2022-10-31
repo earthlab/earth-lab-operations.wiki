@@ -5,7 +5,7 @@
 * Analytics Hub Website To Dos: [Analytics Hub - Website To Do](https://docs.google.com/spreadsheets/d/1_Lj88yeMqa4stp3fzRFz8ARd37krQO1m4m7O0mOl7zo/edit#gid=0)
 * Tutorial Video: https://www.youtube.com/watch?v=JqZNB1ajALU
 * Drupal Site Resources Guide: [Earth Lab Drupal Site Resources - 6.1.22](https://docs.google.com/document/d/14O9WZQvWzmmfJuWecYlVjlcs_bqTtxGuroTfB45jrn0/edit)
- * * Explains some specific circumstances & best practices
+   * Explains some specific circumstances & best practices
 
 # Earth Lab Site Structure
 ### Focus Areas
