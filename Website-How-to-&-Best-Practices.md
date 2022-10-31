@@ -141,15 +141,15 @@ Blogs should be geared towards a **general audience**, not Earth Lab. This means
 * Focused on telling a story, even if that means not getting across every detail of your research (e.g. no need for a detailed description of your field site like you’d include in a research paper)
 * Written in an accessible style. Use this tool, [The Hemingway Editor](http://www.hemingwayapp.com/), to check what grade level your blog reads at and fix overly complicated sentences.
 * General tips include:
-* * Use the conversational voice of a blog and not a research paper
-**All jargon terms defined
-**Attention grabbing subheadings (3-7 of them)
-**Short, concise sentences
-**Short paragraphs (even a one sentence paragraph is ok for a blog)
-**Break up the text with bullet points and lists
-**Link to sources, no need for a works cited
-**Text broken up with Images - to find some that are legal to use, do an advanced search for “Labeled for reuse” on [Google Images](https://www.google.com/search?q=images&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjpnoHV75jfAhUJ54MKHYz2Dk4Q_AUIDigB&biw=1920&bih=970)
-**Don’t know what to write about? Use this tool [Buzzsumo](https://buzzsumo.com/) that tells you what topics are trending around a particular keyword.
+** Use the conversational voice of a blog and not a research paper
+** All jargon terms defined
+** Attention grabbing subheadings (3-7 of them)
+** Short, concise sentences
+** Short paragraphs (even a one sentence paragraph is ok for a blog)
+** Break up the text with bullet points and lists
+** Link to sources, no need for a works cited
+** Text broken up with Images - to find some that are legal to use, do an advanced search for “Labeled for reuse” on [Google Images](https://www.google.com/search?q=images&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjpnoHV75jfAhUJ54MKHYz2Dk4Q_AUIDigB&biw=1920&bih=970)
+** Don’t know what to write about? Use this tool [Buzzsumo](https://buzzsumo.com/) that tells you what topics are trending around a particular keyword.
 
 
 ## Blog Tags
@@ -167,59 +167,59 @@ Indexes are usually much longer and cover various mentions of a term across all 
 * Multiple tags may be used on each piece of content
 
 * Themes
-**Career development
-**Open reproducible science
-**Collaborative science
-**Data science
-**Diversity and inclusion
-**Open education
-**Open source software
-**Convergence Research
-**Co-production
-*Subjects/Topics/Disciplines 
-**Fire Ecology 
-**Resilience
-**Disturbance
-**Invasive plants
-**Carbon
-**Urban Ecology
-**Forest dynamics
-**Extreme events
-**Natural hazards
-**Climate change
-**Adaptation and risk
-*Sponsors
-**NASA
-**USGS
-**NC CASC
-**SCE
-**Open Philanthropy Project (OPP, roof material/land use classification from Planet for the Nuclear War Scenarios effort)
-*Data
-**Active Sensors 
-**Passive Sensors
-**Remote Sensing
-**Inventory
-**Social Sensing
-**Consumer Data
-**Other?
-*Languages
-**R
-**Python
-*Things We Do
-**Scientific programming
-**Education & training
-**Professional certificate program
-**Data Skills
-**Machine Learning
-**Deep Learning
-**Computer Vision
-**Artificial Intelligence
-**Statistics
-**Modeling
-**UAV
-**Analytics
-**Data Curation
-**Data Collection
-**Data Tools
-**Software
-**Cyberinfrastructure
+** Career development
+** Open reproducible science
+** Collaborative science
+** Data science
+** Diversity and inclusion
+** Open education
+** Open source software
+** Convergence Research
+** Co-production
+* Subjects/Topics/Disciplines 
+** Fire Ecology 
+** Resilience
+** Disturbance
+** Invasive plants
+** Carbon
+** Urban Ecology
+** Forest dynamics
+** Extreme events
+** Natural hazards
+** Climate change
+** Adaptation and risk
+* Sponsors
+** NASA
+** USGS
+** NC CASC
+** SCE
+** Open Philanthropy Project (OPP, roof material/land use classification from Planet for the Nuclear War Scenarios effort)
+* Data
+** Active Sensors 
+** Passive Sensors
+** Remote Sensing
+** Inventory
+** Social Sensing
+** Consumer Data
+** Other?
+* Languages
+** R
+** Python
+* Things We Do
+** Scientific programming
+** Education & training
+** Professional certificate program
+** Data Skills
+** Machine Learning
+** Deep Learning
+** Computer Vision
+** Artificial Intelligence
+** Statistics
+** Modeling
+** UAV
+** Analytics
+** Data Curation
+** Data Collection
+** Data Tools
+** Software
+* * Cyberinfrastructure
