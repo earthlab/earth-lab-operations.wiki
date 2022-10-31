@@ -167,7 +167,7 @@ Blogs should be geared towards a **general audience**, not Earth Lab. This means
 ### What are Tags? 
 Tags convey specific content details. They are micro-data that can be used to further categorize content. Tags are not hierarchical.
 
-Tags function like a book’s index. 
+_Tags function like a book’s index. _
 
 Indexes are usually much longer and cover various mentions of a term across all content. A book’s index is usually longer than list of chapters and adjusting terms doesn’t affect the structure of the book.
 ### Tags
