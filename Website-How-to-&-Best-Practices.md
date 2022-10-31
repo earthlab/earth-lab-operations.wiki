@@ -1,4 +1,4 @@
-# ## Adding Content using Project Pages
+# Adding Content using Project Pages
 Link to Video Tutorial: https://www.youtube.com/watch?v=JqZNB1ajALU (min ___)
 
 **Ideas for what content should be on a project page:**
