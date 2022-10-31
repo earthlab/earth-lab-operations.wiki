@@ -1,5 +1,5 @@
 # Earth Lab Site Structure
-## Focus Areas
+### Focus Areas
 Earth Lab has six **focus areas**: Extremes & Natural Hazards, Adaptation Science, Earth Data Across Scales, Teaching & Learning Earth Data Science, Cutting-Edge Earth Analytics, and Landscape Dynamics. These are the unifying themes that all Earth Lab research and projects fall within. These themes are meant to remain static---they will not change over time depending on grants or personnel moves.
 
 
