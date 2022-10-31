@@ -119,21 +119,21 @@ When developing and managing online content, it is important to consider the use
 
 ## Blog Content Checklist
 - [ ] Is your content original and unpublished elsewhere?
-[ ] Does your content relate to Earth Lab’s website goals?
-- [x]Does the content meet the needs of blog [user personas](https://docs.google.com/presentation/d/1h62S4SZG55OdC-vdXN0rt6ErPuUdaf8TT0FaCBJXosw/edit)?
-Is the point of the page clear? Can you summarize the content when skimming it?
-Have you removed unnecessary [passive voice](http://www.hemingwayapp.com/)?
-Is the language conversational, clear, concise and active?
-Are your paragraphs short and concise?
-Do you have concise headings or subheadings every 1-2 paragraphs?
-Does your content comply with AP style guidelines (except do not use Oxford comma)?
-Do you link to two or more internal pages?
-Do you have reference links to support research, facts and statistics instead of a works cited section?
-Do you have a short and engaging title that is less than 75 characters (including spaces, delineator and brand name)?
-Does your page have one < h1 > tag that includes keywords?
-Do you have a meta description that is between 160 characters (including spaces) and has a strong call to action?
-Did you include relevant images?
-Are the image filenames and ALT texts optimized with keywords?
+- [ ] Does your content relate to Earth Lab’s website goals?
+- [ ] Does the content meet the needs of blog [user personas](https://docs.google.com/presentation/d/1h62S4SZG55OdC-vdXN0rt6ErPuUdaf8TT0FaCBJXosw/edit)?
+- [ ] Is the point of the page clear? Can you summarize the content when skimming it?
+- [ ] Have you removed unnecessary [passive voice](http://www.hemingwayapp.com/)?
+- [ ] Is the language conversational, clear, concise and active?
+- [ ] Are your paragraphs short and concise?
+- [ ] Do you have concise headings or subheadings every 1-2 paragraphs?
+- [ ] Does your content comply with AP style guidelines (except do not use Oxford comma)?
+- [ ] Do you link to two or more internal pages?
+- [ ] Do you have reference links to support research, facts and statistics instead of a works cited section?
+- [ ] Do you have a short and engaging title that is less than 75 characters (including spaces, delineator and brand name)?
+- [ ] Does your page have one < h1 > tag that includes keywords?
+- [ ] Do you have a meta description that is between 160 characters (including spaces) and has a strong call to action?
+- [ ] Did you include relevant images?
+- [ ] Are the image filenames and ALT texts optimized with keywords?
 
 
 # How to Write a Blog
