@@ -118,9 +118,9 @@ When developing and managing online content, it is important to consider the use
 
 
 ## Blog Content Checklist
-Is your content original and unpublished elsewhere?
-Does your content relate to Earth Lab’s website goals?
-Does the content meet the needs of blog [user personas](https://docs.google.com/presentation/d/1h62S4SZG55OdC-vdXN0rt6ErPuUdaf8TT0FaCBJXosw/edit)?
+- [ ] Is your content original and unpublished elsewhere?
+[ ] Does your content relate to Earth Lab’s website goals?
+- [x]Does the content meet the needs of blog [user personas](https://docs.google.com/presentation/d/1h62S4SZG55OdC-vdXN0rt6ErPuUdaf8TT0FaCBJXosw/edit)?
 Is the point of the page clear? Can you summarize the content when skimming it?
 Have you removed unnecessary [passive voice](http://www.hemingwayapp.com/)?
 Is the language conversational, clear, concise and active?
