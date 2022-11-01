@@ -1,3 +1,5 @@
+<img width="700" alt="Home" src="https://user-images.githubusercontent.com/116755959/199325358-bc4547d5-4836-490b-8792-f18b6f8aeba5.png">
+
 # Relevant Links
 * [Blog writing sign-up sheet](https://docs.google.com/spreadsheets/d/1nka6tr1naADJZGHNcUf_n9kqyGQudDMxwrOkVpBQPIw/edit#gid=1631326218) - This is a document where you can sign up to write a blog for the Earth Lab website and see what others are writing about.
 * [Earth lab Website Drupal 8 user guide](https://docs.google.com/document/d/1hb50RSUUqu8QmMC6OZ6drD5KWsaYy_4a/edit#) - This Drupal 8 guide explains how to create pages and make edits to the Earth Lab website.
@@ -11,7 +13,7 @@
 ### Focus Areas
 Earth Lab has six **focus areas**: Extremes & Natural Hazards, Adaptation Science, Earth Data Across Scales, Teaching & Learning Earth Data Science, Cutting-Edge Earth Analytics, and Landscape Dynamics. These are the unifying themes that all Earth Lab research and projects fall within. These themes are meant to remain static---they will not change over time depending on grants or personnel moves.
 
-
+<img width="500" alt="FocusAreas" src="https://user-images.githubusercontent.com/116755959/199325426-dfeffefb-55dc-4421-8094-0bf98dab08fa.png">
 
 ### Project Pages
 Each Earth Lab **focus area** has projects nested within it. Each **project** is led by an Earth Lab scientist. In contrast to **focus areas**, these **projects** may change based on funding or personnel changes however ideally the project areas remain somewhat consistent so earth lab doesn’t build up dozens of project pages that become dated over time. Ideally however project pages generally describe project areas that you are working on. For example for the education team, the focus area that we are most focused on is teaching EDS. Some of our project themes include:
@@ -21,6 +23,7 @@ Each Earth Lab **focus area** has projects nested within it. Each **project** is
 
 It is not likely that those project areas will change in the near or even distant future. This allows us to talk about these areas with confidence. When we have new funded projects such as the earth data science corps we then write blog posts about the work. This keeps the project area content new and up to date. A blog can be tagged allowing it to live in several places given a project may span multiple project areas and in some cases it could span focus areas as well. Example with the EDSC we have evaluation, it targets diversity and we also are using open education modules. 
 
+<img width="386" alt="ProjectPage" src="https://user-images.githubusercontent.com/116755959/199325531-77caf4f9-6d5b-4e26-ac85-554c8062ccb0.png">
 
 ### Blog Posts
 The flexibility of blog posts allow earth lab to “Cross publish” content across focus areas in an attempt to remove the siloed appearance of the previous website design.
