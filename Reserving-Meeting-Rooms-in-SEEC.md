@@ -6,7 +6,7 @@ A guide for Earth Lab Research Scientists and Postdocs to reserve conference roo
 <img width="398" alt="Screen Shot 2022-11-01 at 1 17 25 PM" src="https://user-images.githubusercontent.com/116755959/199317680-a63592dc-8dea-407d-bf01-d2600e79a7e3.png">
 
 3. Log in using your CU Boulder IdentiKey credentials
-
+<img width="439" alt="2" src="https://user-images.githubusercontent.com/116755959/199318147-20070823-eb2e-4dbc-8250-ba690050ca3a.png">
 4. Click “CREATE A RESERVATION” link
 
 5. Click “Book now” button for SEEC (second row from bottom as of 2022-11-01)
