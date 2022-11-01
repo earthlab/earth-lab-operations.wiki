@@ -3,7 +3,7 @@ A guide for Earth Lab Research Scientists and Postdocs to reserve conference roo
  Helpful how-to video from CIRES folks: https://www.youtube.com/watch?v=j6UE1DI7TuM
 1. Navigate to https://ems.colorado.edu/
 2. Click the “Sign In” button
-
+![](Screen Shot 2022-11-01 at 1.17.25 PM)
 3. Log in using your CU Boulder IdentiKey credentials
 
 4. Click “CREATE A RESERVATION” link
