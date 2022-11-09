@@ -1,8 +1,7 @@
-A guide for Earth Lab Research Scientists and Postdocs to reserve conference rooms in SEEC for any purpose. These rooms are particularly useful for attending video call meetings.
+A guide for Earth Lab Research Scientists and Postdocs to reserve conference rooms in SEEC for any purpose. These rooms are particularly useful for attending video call meetings. These instructions can also be found in [this Google Doc](https://docs.google.com/document/d/11rTfRf3DU_spEz04HTR37bCHGYEU8-xD7ShNUasTjXg/edit).
 
  Helpful how-to video from CIRES folks: https://www.youtube.com/watch?v=j6UE1DI7TuM
- These instructions can also be found [here](https://docs.google.com/document/d/11rTfRf3DU_spEz04HTR37bCHGYEU8-xD7ShNUasTjXg/edit).
-
+ 
 1. Navigate to https://ems.colorado.edu/
 
 2. Click the “Sign In” button
@@ -27,10 +26,12 @@ A guide for Earth Lab Research Scientists and Postdocs to reserve conference roo
 <img width="500" alt="8" src="https://user-images.githubusercontent.com/116755959/199320865-18e3b85d-16a9-4583-b0e2-df4077579f06.png">
 
 9. The rooms you can reserve immediately are shown here:
-        <img width="500" alt="8a" src="https://user-images.githubusercontent.com/116755959/199320779-ee22cd30-0e20-4f11-9917-18a0e99d3335.png">
+
+<img width="500" alt="8a" src="https://user-images.githubusercontent.com/116755959/199320779-ee22cd30-0e20-4f11-9917-18a0e99d3335.png">
   
 10. The rooms that you can request to reserve are shown here:
-       <img width="500" alt="8b" src="https://user-images.githubusercontent.com/116755959/199320708-f03d8346-8ec0-4e87-b00f-6d0526496254.png">
+
+<img width="500" alt="8b" src="https://user-images.githubusercontent.com/116755959/199320708-f03d8346-8ec0-4e87-b00f-6d0526496254.png">
 
 11. Click the green plus sign next to the room you want to reserve and it will be added to your “Selected Rooms” section.
 <img width="500" alt="9" src="https://user-images.githubusercontent.com/116755959/199320660-1b6536c2-6f9f-4749-9711-936adee4fe54.png">
