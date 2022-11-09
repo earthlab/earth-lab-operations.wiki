@@ -1,6 +1,7 @@
 A guide for Earth Lab Research Scientists and Postdocs to reserve conference rooms in SEEC for any purpose. These rooms are particularly useful for attending video call meetings.
 
  Helpful how-to video from CIRES folks: https://www.youtube.com/watch?v=j6UE1DI7TuM
+ These instructions can also be found [here](https://docs.google.com/document/d/11rTfRf3DU_spEz04HTR37bCHGYEU8-xD7ShNUasTjXg/edit).
 
 1. Navigate to https://ems.colorado.edu/
 
@@ -24,26 +25,26 @@ A guide for Earth Lab Research Scientists and Postdocs to reserve conference roo
 
 8. Rooms in the top section can be immediately reserved. Rooms in the bottom section go through a “request to reserve” process. The request process usually proceeds fairly quickly (less than a day). These rooms are a little bigger, so might be better for larger meetings. Room capacity is listed in the details for each room. The red vertical bars represent the bounds of the time window you specified for the meeting.The blue boxes are other peoples’ reservations. The green boxes are your reservations from previous sessions.
 <img width="500" alt="8" src="https://user-images.githubusercontent.com/116755959/199320865-18e3b85d-16a9-4583-b0e2-df4077579f06.png">
-   
-     a. The rooms you can reserve immediately are shown here:
+
+9. The rooms you can reserve immediately are shown here:
         <img width="500" alt="8a" src="https://user-images.githubusercontent.com/116755959/199320779-ee22cd30-0e20-4f11-9917-18a0e99d3335.png">
   
-     b. The rooms that you can request to reserve are shown here:
+10. The rooms that you can request to reserve are shown here:
        <img width="500" alt="8b" src="https://user-images.githubusercontent.com/116755959/199320708-f03d8346-8ec0-4e87-b00f-6d0526496254.png">
 
-9. Click the green plus sign next to the room you want to reserve and it will be added to your “Selected Rooms” section.
+11. Click the green plus sign next to the room you want to reserve and it will be added to your “Selected Rooms” section.
 <img width="500" alt="9" src="https://user-images.githubusercontent.com/116755959/199320660-1b6536c2-6f9f-4749-9711-936adee4fe54.png">
 
-10. Click the “Next Step” button near the top right of the screen 
+12. Click the “Next Step” button near the top right of the screen 
 <img width="500" alt="10" src="https://user-images.githubusercontent.com/116755959/199320599-8f14ea8e-da3b-4b0a-9570-375ac8a03f02.png">
 
-11. Fill in all required details in both the “Event Details” section and the “Additional Information” section (asterisked items). The form won’t let you continue until you fill in all required information
+13. Fill in all required details in both the “Event Details” section and the “Additional Information” section (asterisked items). The form won’t let you continue until you fill in all required information
 <img width="500" alt="11" src="https://user-images.githubusercontent.com/116755959/199320550-c9bd2af6-d8bb-4722-abd3-c3448863ec40.png">
 
-12. Click the “Create Reservation” button near the top right of your screen
+14. Click the “Create Reservation” button near the top right of your screen
 <img width="500" alt="12" src="https://user-images.githubusercontent.com/116755959/199320463-585aa900-13cb-4621-a13f-6787b8b8f640.png">
 
-13. **Done!** You will receive an email confirmation of your reservation, or the progress of your request for a reservation.
+15. **Done!** You will receive an email confirmation of your reservation, or the progress of your request for a reservation.
 
 
 
