@@ -43,6 +43,11 @@ We are set up to use [CU Research Computing scalable compute](https://github.com
 7. Create orthomosaic
 8. Export products needed (e.g., Dense Point Cloud, DEM, orthomosaic)
 
+# Resources for learning how to work with drones and drone-derived data
+##Fundamentals of Capturing and Processing Drone Imagery and Data, edited by Amy E. Frazier & Kunwar K. Singh
+CU Boulder has purchased digital access to a textbook on drone-related subjects (published 2021). [The book can be accessed and downloaded at this link](https://discovery.ebsco.com/c/3czfwv/details/xuuujz7orv?limiters=FT1:Y&q=kunwar%20frazier), and should include access to sample data for processing. In order to access the textbook you will be required to enter your CU Boulder credentials.
+
+
 # Earth Lab drone repository
 [Earth Lab drone repository](https://github.com/earthlab/el-drones)
 
