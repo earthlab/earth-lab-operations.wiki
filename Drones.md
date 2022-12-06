@@ -82,3 +82,8 @@ Pilots who are certified for FAA Part 107 can fly the equipment by themselves or
 
 # Drone Purchasing Information
 Purchasing can be done as needed under $10000 with a procurement card. Larger invoices must be formally approved by CIRES. When drone is acquired, it needs to be registered with FAA for $5, and registration number attached to drone body. [Register here](https://faadronezone.faa.gov/)
+
+# DJI Drone Maintenance & Repair Information
+Drones can be sent in to DJI, either with a specific issue (repair) or for general maintenance.
+For maintenance service, [visit this page] (https://repair.dji.com/repair/maintenance?lang=en) and click "Maintenance Application."
+For repair service, [visit this page] (https://repair.dji.com/repair/index?lang=en) and click "Repair Application Submission."
