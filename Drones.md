@@ -85,5 +85,5 @@ Purchasing can be done as needed under $10000 with a procurement card. Larger in
 
 # DJI Drone Maintenance & Repair Information
 Drones can be sent in to DJI, either with a specific issue (repair) or for general maintenance.
-For maintenance service, [visit this page] (https://repair.dji.com/repair/maintenance?lang=en) and click "Maintenance Application."
-For repair service, [visit this page] (https://repair.dji.com/repair/index?lang=en) and click "Repair Application Submission."
+For maintenance service, [visit this page](https://repair.dji.com/repair/maintenance?lang=en) and click "Maintenance Application."
+For repair service, [visit this page](https://repair.dji.com/repair/index?lang=en) and click "Repair Application Submission."
