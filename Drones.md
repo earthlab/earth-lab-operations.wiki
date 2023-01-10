@@ -102,7 +102,6 @@ Setting up Agisoft Metashpe on CURC resources should be done with the assistance
 
 > on macOS - /Library/Application Support/Reprise/agisoft/photoscan-pro/
 
-
 > The error message "No rehostable root dir " indicates that the rehostable directory was removed from your machine for some reason. This could happen if you have some background rule in the system that clears the contents of the corresponding folder.
 
 > It is possible to alter the default location by setting up AGISOFT_REHOST_PATH environment variable prior to the license activation. Use only safe location that wouldn't be cleared by any background services, as any modification of the "rehostable" directory contents including its removal will lead to the license invalidation.
