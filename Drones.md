@@ -92,19 +92,12 @@ For repair service, [visit this page](https://repair.dji.com/repair/index?lang=e
 Setting up Agisoft Metashpe on CURC resources should be done with the assistance of CURC staff. There are two things to be aware of when performing this task:
 1) In order to run any Python scripts for Metashape, the user will need access to the location of the Metashape installation.
 2) Information from Agisoft on issues with licensing:
-> Please note that during the license activation of node-locked license an additional so-called "rehostable" directory is created. It is used later to validate the available license and stores the system parameters, that why it is important to deactivate the license before applying any major changes to the system, such as OS upgrade/re-install or hardware components replacement. 
-
-> The default location of the "rehostable" directory differs depending on the OS used:
-
-> on Windows - C:/ProgramData/Reprise/agisoft/photoscan-pro/
-
-> on Linux  -  /var/tmp/agisoft/photoscan-pro/
-
-> on macOS - /Library/Application Support/Reprise/agisoft/photoscan-pro/
-
-> The error message "No rehostable root dir " indicates that the rehostable directory was removed from your machine for some reason. This could happen if you have some background rule in the system that clears the contents of the corresponding folder.
-
-> It is possible to alter the default location by setting up AGISOFT_REHOST_PATH environment variable prior to the license activation. Use only safe location that wouldn't be cleared by any background services, as any modification of the "rehostable" directory contents including its removal will lead to the license invalidation.
-
-> During the activation and application utilization, please make sure that current user has access rights to the rehostable directory and folder where from Metashape Pro is started (the license file will be written to that folder).
-> Please note that the deactivation is necessary before re-installing or installing new OS or changing hardware components, since these parameters may be used by the activation process to lock the license to the certain system. Also the license should be deactivated in order to be transferred to another computer. To deactivate the license please use the corresponding button in the Help Menu -> Activate Product dialog.
+> * Please note that during the license activation of node-locked license an additional so-called "rehostable" directory is created. It is used later to validate the available license and stores the system parameters, that why it is important to deactivate the license before applying any major changes to the system, such as OS upgrade/re-install or hardware components replacement. 
+> * The default location of the "rehostable" directory differs depending on the OS used:
+> * on Windows - C:/ProgramData/Reprise/agisoft/photoscan-pro/
+> * on Linux  -  /var/tmp/agisoft/photoscan-pro/
+> * on macOS - /Library/Application Support/Reprise/agisoft/photoscan-pro/
+> * The error message "No rehostable root dir " indicates that the rehostable directory was removed from your machine for some reason. This could happen if you have some background rule in the system that clears the contents of the corresponding folder.
+> * It is possible to alter the default location by setting up AGISOFT_REHOST_PATH environment variable prior to the license activation. Use only safe location that wouldn't be cleared by any background services, as any modification of the "rehostable" directory contents including its removal will lead to the license invalidation.
+> * During the activation and application utilization, please make sure that current user has access rights to the rehostable directory and folder where from Metashape Pro is started (the license file will be written to that folder).
+> * Please note that the deactivation is necessary before re-installing or installing new OS or changing hardware components, since these parameters may be used by the activation process to lock the license to the certain system. Also the license should be deactivated in order to be transferred to another computer. To deactivate the license please use the corresponding button in the Help Menu -> Activate Product dialog.
