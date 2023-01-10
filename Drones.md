@@ -97,12 +97,7 @@ The default location of the "rehostable" directory differs depending on the OS u
 on Windows - C:/ProgramData/Reprise/agisoft/photoscan-pro/
 on Linux  -  /var/tmp/agisoft/photoscan-pro/
 on macOS - /Library/Application Support/Reprise/agisoft/photoscan-pro/
-​
 The error message "No rehostable root dir " indicates that the rehostable directory was removed from your machine for some reason. This could happen if you have some background rule in the system that clears the contents of the corresponding folder.
-
 It is possible to alter the default location by setting up AGISOFT_REHOST_PATH environment variable prior to the license activation. Use only safe location that wouldn't be cleared by any background services, as any modification of the "rehostable" directory contents including its removal will lead to the license invalidation.
 During the activation and application utilization, please make sure that current user has access rights to the rehostable directory and folder where from Metashape Pro is started (the license file will be written to that folder).
-
-We have manually revoked the license activation for this key, now it can be used again to activate Metashape Professional.
-​
 Please note that the deactivation is necessary before re-installing or installing new OS or changing hardware components, since these parameters may be used by the activation process to lock the license to the certain system. Also the license should be deactivated in order to be transferred to another computer. To deactivate the license please use the corresponding button in the Help Menu -> Activate Product dialog.
