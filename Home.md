@@ -27,6 +27,8 @@ To better track the compute infrastructure development and curation by our team,
 
 - [Scalable Compute with HPC and Cloud computing](https://github.com/earthlab/analytics-hub/wiki/Scalable-Compute-(HPC-and-Cloud)), including CU High Performance Computing, Google Earth Engine, and Amazon Web Services to enable scalable compute on BIG data that cannot be processed on your local desktop without access to these resources. 
 
+- [Deploying code from Jupyter Notebook on HPC](https://earthlab.colorado.edu/blog/jupyter-notebooks-hpc) Learn how to convert your Notebook code to an executable and run it on the university HPC. Also useful for learning general HPC skills.
+
 - [Docker](https://github.com/earthlab/analytics-hub/wiki/Docker) containerization technology to enhance workflow portability.
 
 - [Using Very High Resolution Satellite Imagery](https://github.com/earthlab/analytics-hub/wiki/Very-High-Resolution-(VHR)-Commercial-Imagery) includes how to access different resources from Digital Globe, Planet, NAIP, Worldview, etc.
