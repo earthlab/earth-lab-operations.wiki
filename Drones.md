@@ -22,6 +22,7 @@
             * [Note how to utilize the calibration images in Metashape](https://support.micasense.com/hc/en-us/articles/360002693373-Process-MicaSense-sensor-data-in-Agisoft-Metashape)
         * Red camera SD card filename mapping, IMG_0000_1 == IMG_IMAGNEUMBER_BAND, I believe: Band 1 == Blue, Band 2 == Green, Band 3 == Red, Band 4 == NIR, and Band 5 == Red Edge
         * Blue camera SD card filename mapping, IMG_0000_1 == IMG_IMAGNEUMBER_BAND, I believe: Band 6 == Blue-444, Band 7 == Green-531, Band 8 == Red-650, Band 9 == Red edge-705, and Band 10 == Red edge-740
+        * [Here's the MicaSense Redege workflow that the company has published](https://agisoft.freshdesk.com/support/solutions/articles/31000148780-micasense-rededge-mx-processing-workflow-including-reflectance-calibration-in-agisoft-metashape-pro).
 * DJI Phantom 4 Pro (4-rotor) ID: FA3KNPAXCR
     * Use Cases
          * high-res natural color orthomosaic and structure
