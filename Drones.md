@@ -27,6 +27,9 @@
          * high-res natural color orthomosaic and structure
     * Vendor for [troubleshooting: DJI support](https://www.dji.com/support)
     * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
+
+# Earth Lab 'How-To-Drone' / Checklist Document
+[This document](https://docs.google.com/document/d/1r_OoGRn0J6M--mA5OQc8BaterLIH4j6VHpvokBaC-9o/edit?usp=sharing) contains extensive pilot resources and checklists for UAS activities.
     
 # Earth Lab Drone Equipment Inventory
 To check a drone out please look [here](https://docs.google.com/spreadsheets/d/1UFVvDG1vZknCRtNwIsbXtgmOwyINfELj-8rYWJgxLEo/edit#gid=0) for who has it (if it is checked out) and always include the owner when discussing transferring the drone from one keeper to another.
