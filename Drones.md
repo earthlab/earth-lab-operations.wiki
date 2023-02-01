@@ -43,10 +43,24 @@ We are set up to use [CU Research Computing scalable compute](https://github.com
 7. Create orthomosaic
 8. Export products needed (e.g., Dense Point Cloud, DEM, orthomosaic)
 
+# Drone Maintenance, Repair, and Firmware Updates
+## Firmware Updates
+The drones should regularly be updated. For the M300, turn on the drone and connect the controller. Turn it on, enter the DJI Pilot App, and click in the top right corner where it shows what device you are connected to. At the left hand side you will see 'Firmware' it will either say 'Latest,' or, if not, you need to click it to update to the latest version. This same process is used for the DJI Intelligent Battery Case.
+
+The Phantom 4 Pro should be updated by connecting it to a computer with DJI Assistant intalled.
+
+After updating any firmware, make note of it in the [Drone Maintenance Log](https://docs.google.com/spreadsheets/d/1Ez06zdBc2OlXpJQXdglKzWqJuxj-oFxj-5U-D54T_WA/edit?usp=sharing).
+
+## Maintenance & Repairs
+The drone maintenance log can be found [here](https://docs.google.com/spreadsheets/d/1Ez06zdBc2OlXpJQXdglKzWqJuxj-oFxj-5U-D54T_WA/edit?usp=sharing).
+
+Drones can be sent in to DJI, either with a specific issue (repair) or for general maintenance.
+
+For maintenance service, [visit this page](https://repair.dji.com/repair/maintenance?lang=en) and click "Maintenance Application."
+For repair service, [visit this page](https://repair.dji.com/repair/index?lang=en) and click "Repair Application Submission."
 # Resources for learning how to work with drones and drone-derived data
 ### Fundamentals of Capturing and Processing Drone Imagery and Data, edited by Amy E. Frazier & Kunwar K. Singh
 CU Boulder has purchased digital access to a textbook on drone-related subjects (published 2021). [The book can be accessed and downloaded at this link](https://discovery.ebsco.com/c/3czfwv/details/xuuujz7orv?limiters=FT1:Y&q=kunwar%20frazier), and should include access to sample data for processing. In order to access the textbook you will be required to enter your CU Boulder credentials.
-
 
 # Earth Lab drone repository
 [Earth Lab drone repository](https://github.com/earthlab/el-drones)
@@ -82,11 +96,6 @@ Pilots who are certified for FAA Part 107 can fly the equipment by themselves or
 
 # Drone Purchasing Information
 Purchasing can be done as needed under $10000 with a procurement card. Larger invoices must be formally approved by CIRES. When drone is acquired, it needs to be registered with FAA for $5, and registration number attached to drone body. [Register here](https://faadronezone.faa.gov/)
-
-# DJI Drone Maintenance & Repair Information
-Drones can be sent in to DJI, either with a specific issue (repair) or for general maintenance.
-For maintenance service, [visit this page](https://repair.dji.com/repair/maintenance?lang=en) and click "Maintenance Application."
-For repair service, [visit this page](https://repair.dji.com/repair/index?lang=en) and click "Repair Application Submission."
 
 # Agisoft Metashape
 Setting up Agisoft Metashpe on CURC resources should be done with the assistance of CURC staff. There are two things to be aware of when performing this task:
