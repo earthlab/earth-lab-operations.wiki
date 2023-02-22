@@ -138,6 +138,9 @@ Prior to any event, check in with the CIRES IT team. Events are currently handle
 * Nate: [nathan.campbell@colorado.edu](mailto:nathan.campbell@colorado.edu)
 * Dave: [david.zakavec@colorado.edu](mailto:david.zakavec@colorado.edu)
 
+## Portable PA System
+You can acquire a portable PA (mic) system from Troy Burke (troy.burke@colorado.edu). This is especially helpful for quiet speakers.
+
 # Photo / Comms Support
 If you would like any photography or comms support during the event, contact Katy Human with CIRES Comms: [kathleen.human@colorado.edu](mailto:kathleen.human@colorado.edu).
 
