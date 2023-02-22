@@ -1,0 +1,1 @@
+[Here](https://docs.google.com/spreadsheets/d/1p4WLCSpSiEmZg-ZDO43TVwybji3Ism9Kcgz6PQJYtQ0/edit?usp=sharing) is a list of trainings and workshops offered around CU Boulder.
