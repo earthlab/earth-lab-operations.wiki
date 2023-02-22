@@ -60,9 +60,6 @@ If you want to have participants book their own accommodations, CU has [a set of
 
 > When booking with one of these restaurants ([instructions on the site](https://www.cu.edu/psc/travel/preferred-hotel-program-local/preferred-hotel-program-local-ucb)), note that you need to mention “The University of Colorado special rate” and that you will be staying for a university-sponsored event. You should be able to get these rates up until the day before the event, but we recommend booking sooner than later to ensure that there is space at your preferred location.
 
-# Transportation
-
-
 # Catering
 There are a number of catering options available; contact Linda Pendergrass (contact at top) for a full rundown.
 
@@ -79,13 +76,28 @@ It is good to collect evaluation information/data on any event run by Earth Lab/
 
 For Earth Lab events, connect with the Education Team, as they have standard evaluation content. For ESIIL events, also connect with Anne Gold ([Anne.U.Gold@Colorado.EDU](mailto:Anne.U.Gold@Colorado.EDU)). You should provide an event description, a list of event goals, an agenda, and a brief overview of the audience.
 
-# Communications
+# Communication & Collaboration
 It is often useful to create a Slack channel for event participants to communicate. Helpful channels to add all participants to include:
 * social
 * jobs
 * shared-resources
 * welcome (have people share a brief introduction before the event)
 * help-me
+
+It can also be helpful to set up a shared Google Drive if the event is a working group.
+
+**Sample language to send to guests**
+_Communication_
+Throughout the week we will use Slack as our primary communication tool.
+
+You should have received an invite to join a working group Forest Resiliency Slack workspace–if not, please follow [this link](https://join.slack.com/t/forest2023/shared_invite/zt-1ooxpl7dt-UpkpAjqydh8HyGm_xzyi1w) to join the Slack. If you do not already have Slack downloaded, you will be asked to download the app (free).
+
+Prior to arriving on Monday morning, please introduce yourself in the “Welcome” channel. Who are you, why are you here, what gets you excited?!
+
+There are other channels already set up for things such as shared resources, socializing, etc. Feel free to make others as needed.
+
+_Collaboration_
+We have a Google Drive **[ADD LINK]** set up for the working group. This will be a place where you can make slides, docs, and spreadsheets to help enable your collaborative work throughout the week.
 
 # IT Needs
 Prior to any event, check in with the CIRES IT team. Events are currently handled by Nate & Dave, emails below. They will likely offer to have one of them present at the beginning of the event to ensure that IT needs are met.
@@ -103,51 +115,84 @@ You do not need to get photo consent as long as all of your participants are adu
 # Information for participants
 Below is some stock language that can be sent to participants about transportation, internet access, health and safety resources, etc.
 
-**Sample language to send to guests**
-> **Air Transportation**
-> If you are flying in for the event you will want to fly into the Denver International Airport (DIA). Note that the airport is quite large and you will need to take an airport train to the main terminal.
+## Transportation
+**Air Transportation**
 
-> **Ground Transportation**
-> _Public transportation to/from airport_
+If you are flying in for the event you will want to fly into the Denver International Airport (DIA). Note that the airport is quite large and you will need to take an airport train to the main terminal.
 
-> Transit from the Denver airport to Boulder is quite easy via the [AB1 Boulder/Denver airport bus](https://www.rtd-denver.com/app/route/AB1/schedule?direction=westbound). This bus runs at least once an hour during the day, with more frequent trips at popular times. 
+**Ground Transportation**
 
-> To locate the bus, follow signs in the Denver airport baggage claim area to ‘Train to city,’ which will lead you down an escalator. At the base of the escalator, instead of continuing straight towards the visible train station, turn left and you should see a bus terminal with an RTD ticket machine. Tickets for the AB1 can be purchased for 0. Find the gate for the AB1 / Downtown Boulder line.
+_Public transportation to/from airport_
 
-> _Airport shuttle services_
-> If you would prefer to book a shuttle to/from DIA (Denver International Airport) & Boulder, there are two options:
-> *Green Ride Boulder: www.greenrideboulder.com 303-997-0238
-> *SuperShuttle: www.supershuttle.com 800-258-3826
+Transit from the Denver airport to Boulder is quite easy via the [AB1 Boulder/Denver airport bus](https://www.rtd-denver.com/app/route/AB1/schedule?direction=westbound). This bus runs at least once an hour during the day, with more frequent trips at popular times. 
 
+To locate the bus, follow signs in the Denver airport baggage claim area to ‘Train to city,’ which will lead you down an escalator. At the base of the escalator, instead of continuing straight towards the visible train station, turn left and you should see a bus terminal with an RTD ticket machine. Tickets for the AB1 can be purchased for 0. Find the gate for the AB1 / Downtown Boulder line.
 
+_Airport shuttle services_
 
-> **Internet Access**
-> Access wireless service on campus by selecting UCB Guest Wireless from your available Wi-Fi network options and accepting the terms and conditions upon opening your web browser. You will be prompted to re-accept these terms and conditions periodically.
+If you would prefer to book a shuttle to/from DIA (Denver International Airport) & Boulder, there are two options:
+*Green Ride Boulder: www.greenrideboulder.com 303-997-0238
+*SuperShuttle: www.supershuttle.com 800-258-3826
 
-> If you encounter difficulty accessing the Internet, call 303-735-HELP (4357) or email help@colorado.edu for assistance during their business hours.
+_Car Rentals_
 
-> Check firewalls or security settings on your computer that could possibly complicate accessing the campus Wi-Fi system before you arrive. 
+There are a number of rental car agencies located at the Denver International Airport:
+* Advantage: [www.advantage.com](http://www.advantage.com/)
+* Alamo: [www.alamo.com](http://www.alamo.com/)
+* Avis: [www.avis.com](http://www.avis.com/)
+* Budget: [www.budget.com](http://www.budget.com/)
+* Dollar: [www.dollar.com](http://www.dollar.com/)
+* Enterprise: [www.enterprise.com](http://www.enterprise.com/)
+* Hertz: [www.hertz.com](http://www.hertz.com/)
+* National: [www.nationalcar.com](http://www.nationalcar.com/)
+* Payless: [www.paylesscarrental.com](http://secure-web.cisco.com/1dHEHBBPe3KN9yqftnkTF7VMZd1f3hYTYHVPI_3ewR-aZES4HGlytWgvfV-q1IF8YuTGyXfoleAaNIvfgQAVXrF0Ja0RhVD6iE9Ah1bfLV6GaD4YenkKuLB9DVaeQL3rvrGZTysepdSN0yPIKjMLm3i19bl_YCZHHFJLEIl2fRW54avaQlLdd5G1aHdFE8_ruhoea9skMFVVS_rQcIKBgAQW0kz0wjmb_M90volI3lvKcPNIOw36W2WNkLiH0kaAiKFwQCeLEYQ5XOlBHp_RZ3seuYC_jx2Rzlo2zsOb2fqRMJDfCb-CdfUcalsLhYP0yBJDz14GEtvsEguXjQmL5DncN2N3hw4DGg6ryXobN9Wxw_18nRkcFUmMu0njeI6Zp1AqqMqYmMaymsxXWxxf3bDMn9uqyqcLOQxce0te-XpUU0wsn2omAvNtlf7SwGcsJ/http%3A%2F%2Fwww.paylesscarrental.com%2F)
 
-> **Health & Safety Resources**
-> * Campus and Off-Campus Emergencies 911
-> * CU Police Department (On-Campus, Non-Emergency) 303-492-6666
-> * City of Boulder Police Department (Non-Emergency) 303-441-3333
-> * Boulder Community Hospital 303-415-7000: 4747 Arapahoe Ave, Boulder, CO 80303
+Additional car rental options include:
+* [eGo CarShare](www.carshare.org)
+* [Zipcar](www.zipcar.com)
 
-> **Smoking**
-> The University is a smoke-free environment; smoking is not permitted anywhere on campus. Electronic cigarettes are included in the smoking ban.
+**Transportation around the Boulder area**
 
-> **Explore Boulder Like a Local!**
-> Want to get out to explore while you’re here? [This website](https://www.bouldercoloradousa.com/things-to-do/) has lots of information on things to do in Boulder, such as shopping, restaurants, nightlife, and much more!
+Boulder has a number of public transportation options for traversing Boulder and the surrounding area.
 
-> **Weather and Packing**
-> Boulder is 5,430 feet in elevation and has a sunny, semi-arid climate. Hydrating during your stay is very important, as altitude sickness (headache, nausea, shortness of breath, dizziness, and tiredness) can occur.
+_Bus lines_
 
-> Weather conditions can change rapidly throughout each day and from day to day. Layers are always a good choice.
+[Information about Boulder’s local bus network can be found here](http://www.bouldercolorado.gov/goboulder/bus). Note that the Skip, Bound, and Hop lines pass campus regularly.
 
-> In summer months, average high daily temperatures are in the 80s and 90s, with lows in the 50s and 60s. The sun is strong in Boulder, so please bring sunscreen, sunglasses, and a hat. Afternoon thunderstorms aren’t unusual, so a rain jacket is helpful. There are many trails near Boulder, so hiking or running shoes and a set of workout clothes can help get you outside during your stay.
+If you need to travel to Denver for any reason, the [Flatiron Flyer](https://www.rtd-denver.com/services/flatiron-flyer) bus connects Denver to Boulder. Currently the FF1 is the best option, and connects Denver’s Union Station to the Downtown Boulder Station (with numerous stops in-between). 
 
-> In winter months, average high daily temperatures are in the high 40s, while average lows get down to the low 20s. We recommend bringing a warm hat, gloves, and jacket. Boulder is sometimes snow-covered in the winter. Snowfall often occurs in storm cycles, which then stays for a few days before melting and leaving Boulder snow-free again. If snowfall is followed by cold periods, snow and ice can remain for a few weeks.
+_Biking & Walking_
+
+Boulder has an extensive system of [city walking/biking paths; maps can be found here](https://bouldercolorado.gov/goboulder/walk).
+[Boulder B-Cycle](http://www.boulder.bcycle.com/) is a community non-profit bike sharing system with daily and month passes available.
+
+## Internet Access
+Access wireless service on campus by selecting UCB Guest Wireless from your available Wi-Fi network options and accepting the terms and conditions upon opening your web browser. You will be prompted to re-accept these terms and conditions periodically.
+
+If you encounter difficulty accessing the Internet, call 303-735-HELP (4357) or email help@colorado.edu for assistance during their business hours.
+
+Check firewalls or security settings on your computer that could possibly complicate accessing the campus Wi-Fi system before you arrive. 
+
+## Health & Safety Resources
+* Campus and Off-Campus Emergencies 911
+* CU Police Department (On-Campus, Non-Emergency) 303-492-6666
+* City of Boulder Police Department (Non-Emergency) 303-441-3333
+* Boulder Community Hospital 303-415-7000: 4747 Arapahoe Ave, Boulder, CO 80303
+
+## Smoking
+The University is a smoke-free environment; smoking is not permitted anywhere on campus. Electronic cigarettes are included in the smoking ban.
+
+## Explore Boulder Like a Local!
+Want to get out to explore while you’re here? [This website](https://www.bouldercoloradousa.com/things-to-do/) has lots of information on things to do in Boulder, such as shopping, restaurants, nightlife, and much more!
+
+## Weather and Packing
+Boulder is 5,430 feet in elevation and has a sunny, semi-arid climate. Hydrating during your stay is very important, as altitude sickness (headache, nausea, shortness of breath, dizziness, and tiredness) can occur.
+
+Weather conditions can change rapidly throughout each day and from day to day. Layers are always a good choice.
+
+In summer months, average high daily temperatures are in the 80s and 90s, with lows in the 50s and 60s. The sun is strong in Boulder, so please bring sunscreen, sunglasses, and a hat. Afternoon thunderstorms aren’t unusual, so a rain jacket is helpful. There are many trails near Boulder, so hiking or running shoes and a set of workout clothes can help get you outside during your stay.
+
+In winter months, average high daily temperatures are in the high 40s, while average lows get down to the low 20s. We recommend bringing a warm hat, gloves, and jacket. Boulder is sometimes snow-covered in the winter. Snowfall often occurs in storm cycles, which then stays for a few days before melting and leaving Boulder snow-free again. If snowfall is followed by cold periods, snow and ice can remain for a few weeks.
 
 
 
