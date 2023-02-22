@@ -48,6 +48,37 @@ Rooms on CU Campus can be reserved through the [EMS system](https://ems.colorado
 * [SEEC Building Maps](https://seec.colorado.edu/getting-here/building-maps) (these can be useful to print out and highlight so that participants can find assigned rooms)
 * [CU Boulder Interactive Map](https://www.colorado.edu/map)
 
+# Cyberinfrastructure
+Coordinate with the Earth Lab Analytics Hub team to set up cyberinfrastructure for your event. Do this far in advance of the event to allow time for module teachings and event coordinators to familiarize themselves with the interface and ensure that all code works smoothly on the infrastructure.
+
+# Participant funding
+Contact your Finance Officer prior to planning any participant funding. The below information is general and contextual.
+
+There are a few different options for providing funding to participants (when budgeted for). The below options and guidance are from the CIRES Finance team.
+
+Note that processing stipends (if you decide on this approach) will take at least two weeks to process, and the wait time can be up to a month.
+
+There are some complications with non-US participants; if you have any, contact your finance officer.
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-ba60ec72-7fff-0ad8-d404-98dd4ac9b0b1"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Payment Option | Description | Drawbacks
+-- | -- | --
+1 | We can pay for the actual travel costs of participants by reimbursing them after their trips are complete. | Participants would need to follow all of the CIRES & CU policies for conducting business travel (including restrictions on requesting trip approval, including personal travel, and adhering to the Fly America Act); because the travelers make all arrangements themselves, there is some risk that their trips will not comply with the policies and then their travel costs cannot be charged to the project.
+2 | You (or a member of the project team) can arrange and pay for all of the travel costs on behalf of participants by booking their airfare in Concur and reserving their hotel rooms (NOTE: you would need to confirm with the hotel(s) that they will accept credit card payment over the phone on behalf of the participants). | It could be very time-consuming for you or another person on the project team to arrange all of the airfare in Concur and reserve and pay for hotel rooms. In my experience, doing this for as few as 3 participants can take at least a few hours; I’m not sure it would be practical to do this for as many as 20 participants. Additionally, all of the travel would need to follow the CIRES & CU policies mentioned above in drawbacks for option #1.
+3 | We can pay a fixed-amount travel stipend to participants intended to defray their travel costs after the workshop is complete. | The fixed-amount stipend could either be too much or too little to cover the participant’s actual expense.
+4 | We can pay a fixed-amount travel stipend before the workshop to participants to help them make their travel arrangements to attend the workshop. | The participant is provided with their stipend before they’ve actually attended the workshop and they may not then follow-through with actually attending the workshop.
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+"To account for all participant costs consistently and appropriately, you can either do the same option for all participants, a combination of options #1 and #2, or a combination of options #3 and #4. In other words, you can either cover the actual travel costs for participants or you can pay a fixed-amount stipend to each participant, but it would not be appropriate to pay some participants for actual costs and others a fixed-amount stipend."
+ 
+"In my own experience, paying fixed-amount travel stipends is a better option when there are more than 5 participants. If you are still a few months out from the workshop dates, you’d also have plenty of time to communicate to each participant how much they can expect to receive in their stipend to attend the workshop so they can make their travel plans accordingly. You do not have to pay the same amount to each participant, provided that there is a reasonable justification for paying different amounts to participants (e.g. some participants are in-state and do not need airfare covered)." 
+
 # Lodging
 There are two options for guest lodging. 1) Reserving a block of rooms for people to book, or 2) having participants book their own accommodations.
 
@@ -196,62 +227,3 @@ Weather conditions can change rapidly throughout each day and from day to day. L
 In summer months, average high daily temperatures are in the 80s and 90s, with lows in the 50s and 60s. The sun is strong in Boulder, so please bring sunscreen, sunglasses, and a hat. Afternoon thunderstorms aren’t unusual, so a rain jacket is helpful. There are many trails near Boulder, so hiking or running shoes and a set of workout clothes can help get you outside during your stay.
 
 In winter months, average high daily temperatures are in the high 40s, while average lows get down to the low 20s. We recommend bringing a warm hat, gloves, and jacket. Boulder is sometimes snow-covered in the winter. Snowfall often occurs in storm cycles, which then stays for a few days before melting and leaving Boulder snow-free again. If snowfall is followed by cold periods, snow and ice can remain for a few weeks.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
