@@ -119,19 +119,19 @@ It can also be helpful to set up a shared Google Drive if the event is a working
 
 **Sample language to send to guests**
 
-_Communication_
+> _Communication_
 
-Throughout the week we will use Slack as our primary communication tool.
+> Throughout the week we will use Slack as our primary communication tool.
 
-You should have received an invite to join a working group Forest Resiliency Slack workspace–if not, please follow [this link](https://join.slack.com/t/forest2023/shared_invite/zt-1ooxpl7dt-UpkpAjqydh8HyGm_xzyi1w) to join the Slack. If you do not already have Slack downloaded, you will be asked to download the app (free).
+> You should have received an invite to join a working group Forest Resiliency Slack workspace–if not, please follow [this link](https://join.slack.com/t/forest2023/shared_invite/zt-1ooxpl7dt-UpkpAjqydh8HyGm_xzyi1w) to join the Slack. If you do not already have Slack downloaded, you will be asked to download the app (free).
 
-Prior to arriving on Monday morning, please introduce yourself in the “Welcome” channel. Who are you, why are you here, what gets you excited?!
+> Prior to arriving on Monday morning, please introduce yourself in the “Welcome” channel. Who are you, why are you here, what gets you excited?!
 
-There are other channels already set up for things such as shared resources, socializing, etc. Feel free to make others as needed.
+> There are other channels already set up for things such as shared resources, socializing, etc. Feel free to make others as needed.
 
-_Collaboration_
+> _Collaboration_
 
-We have a Google Drive **[ADD LINK]** set up for the working group. This will be a place where you can make slides, docs, and spreadsheets to help enable your collaborative work throughout the week.
+> We have a Google Drive **[ADD LINK]** set up for the working group. This will be a place where you can make slides, docs, and spreadsheets to help enable your collaborative work throughout the week.
 
 # IT Needs
 Prior to any event, check in with the CIRES IT team. Events are currently handled by Nate & Dave, emails below. They will likely offer to have one of them present at the beginning of the event to ensure that IT needs are met.
