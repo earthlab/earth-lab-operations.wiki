@@ -24,7 +24,7 @@ Note that the website will inform guests that they need to print out the permit;
 **Sample language to send to guests**
 > For any of you who will need to park a vehicle on campus, you will need to get a free permit and park in lot 556 near the SEEC building (map below).
 
-> To acquire a permit you will need to go to [cuboulder.pmreserve.com](https://cuboulder.pmreserve.com/) and select “Find Parking” next to “2023 Forest Resiliency Data Synthesis Working Group.” Add the parking permit (it will say that it is 0) to your cart and go to checkout. When you checkout, use code “FOREST23” to reduce your permit price to .
+> To acquire a permit you will need to go to [cuboulder.pmreserve.com](https://cuboulder.pmreserve.com/) and select “Find Parking” next to “[NAME OF EVENT].” Add the parking permit (it will say that it is 0) to your cart and go to checkout. When you checkout, use code “[CODE]” to reduce your permit price to .
 
 > Note that the website will tell you that you need to print out the parking permit and display it on the dashboard of your vehicle–this is NOT correct and you are good to go as long as you enter your correct license plate number into the website when purchasing the permit.
 
@@ -123,7 +123,7 @@ It can also be helpful to set up a shared Google Drive if the event is a working
 
 > Throughout the week we will use Slack as our primary communication tool.
 
-> You should have received an invite to join a working group Forest Resiliency Slack workspace–if not, please follow [this link](https://join.slack.com/t/forest2023/shared_invite/zt-1ooxpl7dt-UpkpAjqydh8HyGm_xzyi1w) to join the Slack. If you do not already have Slack downloaded, you will be asked to download the app (free).
+> You should have received an invite to join a [NAME OF EVENT] workspace–if not, please follow [INSERT LINK] to join the Slack. If you do not already have Slack downloaded, you will be asked to download the app (free).
 
 > Prior to arriving on Monday morning, please introduce yourself in the “Welcome” channel. Who are you, why are you here, what gets you excited?!
 
