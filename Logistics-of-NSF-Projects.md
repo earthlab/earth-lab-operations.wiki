@@ -21,6 +21,9 @@ Note that this file upload will NOT work for the PI, whose information must be a
 
 For anyone who worked on a project at one point but is no longer involved, leave the individual on the list. Put their nearest person month at 0, and for contribution put something like "no longer at CU associated with project."
 
+## Impact
+This section is straightforward. Copy-paste in.
+
 
 
 # Submitting NSF Proposals
