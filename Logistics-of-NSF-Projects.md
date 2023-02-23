@@ -13,11 +13,13 @@ This section is straightforward. Copy-paste in. Note that NSF likes to see progr
 Note that all published journals now need to be deposited in the NSF Public Access Repository (NSF-PAR). Once they have been deposited in NSF-PAR you may need to wait a short time for them to be recognized by the system. Then, under the products tab, you should be able to add these products to your report.
 
 ## Participants/Organizations
-It is possible to add information for multiple participants at once! Click "Add/edit multiple participants" and you will be brought to a page to download and re-upload an excel file.
+It is possible to add information for multiple participants at once! Click "Add/edit multiple participants" and you will be brought to a page to download and re-upload an excel file. Make sure to put the nearest person month worked as an integer (i.e. "7" instead of "7.1").
+
+Person-months allocated to the project can be found by contacting your financial officer.
 
 Note that this file upload will NOT work for the PI, whose information must be added MANUALLY.
 
-For anyone who worked on a project at one point but is no longer involved, leave the individual on the list. Put their nearest person month at 0.0, and for contribution put something like "no longer at CU associated with project."
+For anyone who worked on a project at one point but is no longer involved, leave the individual on the list. Put their nearest person month at 0, and for contribution put something like "no longer at CU associated with project."
 
 
 
