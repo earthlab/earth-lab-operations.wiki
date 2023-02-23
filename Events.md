@@ -98,7 +98,7 @@ CU's internal catering service is [UMC Events Planning & Catering](https://www.c
 
 UMC provides [full catering menu options](https://www.colorado.edu/eventsplanning/node/133/attachment), as well as [Express Drop-Off Menu options](https://www.colorado.edu/eventsplanning/node/131/attachment).
 
-Note that you will need to provide finalized numbers **at least 10 business days in advance** of your event.
+Note that you will need to provide finalized numbers **at least 11 business days in advance** of your event.
 
 If you would like decaf and/or tea in addition to regular coffee, you will need to specify this.
 
