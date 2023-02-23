@@ -10,7 +10,9 @@ Under "Awards and reporting," select "Project Reports." Upcoming due dates will 
 This section is straightforward. Copy-paste in. Note that NSF likes to see progression from activities -> outcomes/achievements over the course of an award.
 
 ## Products
-Note that all published journals now need to be deposited in the NSF Public Access Repository (NSF-PAR). Once they have been deposited in NSF-PAR you may need to wait a short time for them to be recognized by the system. Then, under the products tab, you should be able to add these products to your report.
+Note that all published journals need to be deposited in the NSF Public Access Repository (NSF-PAR). Once they have been deposited in NSF-PAR you may need to wait a short time for them to be recognized by the system. Then, under the products tab, you should be able to add these products to your report.
+
+Here are [instructions on depositing publications to NSF-PAR via Research.gov](https://www.research.gov/common/attachment/Desktop/NSF-PAR_Getting_Started_Guide.pdf).
 
 ## Participants/Organizations
 It is possible to add information for multiple participants at once! Click "Add/edit multiple participants" and you will be brought to a page to download and re-upload an excel file. Make sure to put the nearest person month worked as an integer (i.e. "7" instead of "7.1").
