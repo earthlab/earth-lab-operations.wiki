@@ -1,5 +1,25 @@
 # NSF Reporting
 
+An NSF annual report GDoc template is here. When it's ready to go, move on to the below steps:
+
+Monthly and annual reporting for NSF grants is now done through the [Research.gov](https://www.research.gov/research-web/) website.
+
+Under "Awards and reporting," select "Project Reports." Upcoming due dates will be shown. Select 'Create/Edit.' Below you can find additional information on each section to fill out.
+
+## Accomplishments
+This section is straightforward. Copy-paste in. Note that NSF likes to see progression from activities -> outcomes/achievements over the course of an award.
+
+## Products
+Note that all published journals now need to be deposited in the NSF Public Access Repository (NSF-PAR). Once they have been deposited in NSF-PAR you may need to wait a short time for them to be recognized by the system. Then, under the products tab, you should be able to add these products to your report.
+
+## Participants/Organizations
+It is possible to add information for multiple participants at once! Click "Add/edit multiple participants" and you will be brought to a page to download and re-upload an excel file.
+
+Note that this file upload will NOT work for the PI, whose information must be added MANUALLY.
+
+For anyone who worked on a project at one point but is no longer involved, leave the individual on the list. Put their nearest person month at 0.0, and for contribution put something like "no longer at CU associated with project."
+
+
 
 # Submitting NSF Proposals
 
@@ -8,7 +28,7 @@ An NSF proposal requires three documents:
 2) Current & Pending
 3) Conflict of Interest
 
-Use SciENcv for 1 & 2. Download excel table from NSF for 3.
+Use SciENcv for 1 & 2. Download excel table frFom NSF for 3.
 
 Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF ID. Each person submitting needs an NSF ID!
 
