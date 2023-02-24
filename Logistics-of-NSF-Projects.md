@@ -10,7 +10,7 @@ Under "Awards and reporting," select "Project Reports." Upcoming due dates will 
 This section is straightforward. Copy-paste in. Note that NSF likes to see progression from activities -> outcomes/achievements over the course of an award.
 
 ## Products
-Note that all published journals need to be deposited in the NSF Public Access Repository (NSF-PAR). Once they have been deposited in NSF-PAR you may need to wait a short time for them to be recognized by the system. Then, under the products tab, you should be able to add these products to your report.
+Note that all published journals need to be deposited in the NSF Public Access Repository (NSF-PAR). Once they have been deposited in NSF-PAR you may need to wait up to 6 hours for them to be recognized by the system.
 
 Here are [instructions on depositing publications to NSF-PAR via Research.gov](https://www.research.gov/common/attachment/Desktop/NSF-PAR_Getting_Started_Guide.pdf).
 
