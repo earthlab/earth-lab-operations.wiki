@@ -35,7 +35,7 @@ An NSF proposal requires three documents:
 2) Current & Pending
 3) Conflict of Interest
 
-Use SciENcv for 1 & 2. Download excel table frFom NSF for 3.
+Use SciENcv for 1 & 2. Download excel table from NSF for 3.
 
 Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF ID. Each person submitting needs an NSF ID!
 
