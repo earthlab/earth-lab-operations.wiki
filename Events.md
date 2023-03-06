@@ -14,7 +14,7 @@ If your event includes any purchase of alcohol, per-person cost of food/beverage
 If food/beverage costs are over $10,000, or food/beverage costs per person are over $115, approval will need to be pushed up a level of leadership. This will take time, so make sure to submit to your finance officer ahead of time.
 
 # Parking
-A month or so before an event you will want to fill out a [Special Event Parking Request](https://www.colorado.edu/pts/parking-request-special-event-planning). Once you have filled this out, parking should reach out to you and provide a parking map, promo code, and other information. Jackson Bauer currently does campus event parking. Parking for the SEEC building will be provided in Lot 556.
+A month or so before an event you will want to fill out a [Special Event Parking Request](https://www.colorado.edu/pts/parking-request-special-event-planning). Once you have filled this out, parking should reach out to you and provide a parking map, promo code, and other information. Jackson Bauer (jackson.bauer@colorado.edu) currently does campus event parking. Parking for the SEEC building will be provided in Lot 556.
 
 You should be offered two options:
 1. Guests can pay for themselves by card on the website ($20/week)
