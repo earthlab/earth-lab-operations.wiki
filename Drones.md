@@ -102,9 +102,17 @@ Pilots who are certified for FAA Part 107 can fly the equipment by themselves or
 Purchasing can be done as needed under $10000 with a procurement card. Larger invoices must be formally approved by CIRES. When drone is acquired, it needs to be registered with FAA for $5, and registration number attached to drone body. [Register here](https://faadronezone.faa.gov/)
 
 # Agisoft Metashape
-Setting up Agisoft Metashpe on CURC resources should be done with the assistance of CURC staff. There are two things to be aware of when performing this task:
-1) In order to run any Python scripts for Metashape, the user will need access to the location of the Metashape installation.
-2) Information from Agisoft on issues with licensing:
+Setting up Agisoft Metashpe on CURC resources should be done with the assistance of CURC staff. In order to run any Python scripts for Metashape, the user will need access to the location of the Metashape installation.
+
+## Floating licenses
+Earth Lab currently uses floating licenses for Metashape. Ask the Analytics Hub for the .lic license activation file.
+
+[Instructions for floating license activation](https://agisoft.freshdesk.com/support/solutions/articles/31000133073-floating-license-activation-procedure)
+
+## Node-locked licenses
+Earth Lab used to have node-locked licenses.
+
+Information from Agisoft on issues with node-locked licensing:
 > * Please note that during the license activation of node-locked license an additional so-called "rehostable" directory is created. It is used later to validate the available license and stores the system parameters, that why it is important to deactivate the license before applying any major changes to the system, such as OS upgrade/re-install or hardware components replacement. 
 > * The default location of the "rehostable" directory differs depending on the OS used:
 > * on Windows - C:/ProgramData/Reprise/agisoft/photoscan-pro/
