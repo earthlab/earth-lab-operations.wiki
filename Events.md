@@ -32,20 +32,16 @@ To add an event to the CIRES website:
 8. Once you’ve completed all the above categories, fill out the info for your event. 
    - Title 
       Naming conventions:
-     - For monthly repeating events (like town hall, CMC meetings): 
-      "Month YEAR Name of Event" 
-       Examples: 
-       October 2022 CIRES Town Hall 
+     - For monthly repeating events (like town hall, CMC meetings): "Month YEAR Name of Event" 
+       - Examples: October 2022 CIRES Town Hall 
 
-     - For repeating seminar/webinar series (like EDS seminars, NSIDC seminars, etc) 
-       "Seminar name: speaker name, affiliation"  
-       Examples: 
-       Earth Lab EDS Seminar: John Smith, Earth Lab 
-       NSIDC Cryosphere Seminar: Mark Serreze, NSIDC 
+     - For repeating seminar/webinar series (like EDS seminars): "Seminar name: speaker name, affiliation"  
+       - Examples: 
+       - Earth Lab EDS Seminar: John Smith, Earth Lab 
+       - NSIDC Cryosphere Seminar: Mark Serreze, NSIDC 
 
-      - For repeating events with no difference in agenda or speaker (like ESOC coffee)  
-         “date Name of Event” 
-         Example: 10/19/2022 ESOC Coffee Hour 
+     - For repeating events with no difference in agenda or speaker (like ESOC coffee): “date Name of Event” 
+         - Example: 10/19/2022 ESOC Coffee Hour 
          *And overall, single events not part of a monthly/weekly repeat or broader series can just be individual per the event 
 
    - Date (if it’s all on the same day, you can unselect “show end date” to just put one date. 
