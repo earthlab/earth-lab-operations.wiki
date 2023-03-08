@@ -31,7 +31,7 @@ To add an event to the CIRES website:
 7. Event grouping is next. This is an artifact from the current/previous version of the website. Matt Price designed the new events interface to include all the above categories, and so this one will be going away. But if it’s still there, choose the most appropriate option (similar to host). 
 8. Once you’ve completed all the above categories, fill out the info for your event. 
    - Title 
-      **Naming conventions:**
+      Naming conventions:
      - For monthly repeating events (like town hall, CMC meetings): 
       "Month YEAR Name of Event" 
        Examples: 
