@@ -45,7 +45,7 @@ To add an event to the CIRES website:
 
      - And overall, single events not part of a monthly/weekly repeat or broader series can just be individual per the event 
 
-   - Date (if it’s all on the same day, you can unselect “show end date” to just put one date. 
+   - Date - if it’s all on the same day, you can unselect “show end date” to just put one date. 
    - Add an event image if you’d like. 
    - In the body text area, please put a description for the event. If you click “edit summary” this will edit what will show up on the main events page. This can be a short sentence or two. 
 
