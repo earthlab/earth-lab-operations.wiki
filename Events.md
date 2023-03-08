@@ -33,7 +33,7 @@ To add an event to the CIRES website:
    - Title 
       Naming conventions:
      - For monthly repeating events (like town hall, CMC meetings): "Month YEAR Name of Event" <br>
-       *Examples: October 2022 CIRES Town Hall*
+       *Example: October 2022 CIRES Town Hall*
 
      - For repeating seminar/webinar series (like EDS seminars): "Seminar name: speaker name, affiliation" <br>
        *Examples: <br>
