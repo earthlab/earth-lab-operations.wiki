@@ -30,12 +30,12 @@ To add an event to the CIRES website:
 6. Next up is the event type. Is it a seminar? Choose seminar? Is it an HR training? Choose training. For Rendezvous, choose Symposium. Holiday party? Choose annual event. Doesn’t fit into any of these categories? Choose other. 
 7. Event grouping is next. This is an artifact from the current/previous version of the website. Matt Price designed the new events interface to include all the above categories, and so this one will be going away. But if it’s still there, choose the most appropriate option (similar to host). 
 8. Once you’ve completed all the above categories, fill out the info for your event. 
-   a. Title 
-         Naming conventions: 
-         A) For monthly repeating events (like town hall, CMC meetings): 
-        "Month YEAR Name of Event" 
-        Examples: 
-        October 2022 CIRES Town Hall 
+a. Title 
+      Naming conventions: 
+      For monthly repeating events (like town hall, CMC meetings): 
+      "Month YEAR Name of Event" 
+       Examples: 
+       October 2022 CIRES Town Hall 
 
        B) For repeating seminar/webinar series (like EDS seminars, NSIDC seminars, etc) 
          "Seminar name: speaker name, affiliation" 
