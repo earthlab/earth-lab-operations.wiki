@@ -41,7 +41,7 @@ To add an event to the CIRES website:
        NSIDC Cryosphere Seminar: Mark Serreze, NSIDC*
 
      - For repeating events with no difference in agenda or speaker (like ESOC coffee): “date Name of Event” <br>
-       *Example: 10/19/2022 ESOC Coffee Hour* <br>
+       *Example: 10/19/2022 ESOC Coffee Hour* <br/><br/>
        *And overall, single events not part of a monthly/weekly repeat or broader series can just be individual per the event 
 
    - Date (if it’s all on the same day, you can unselect “show end date” to just put one date. 
