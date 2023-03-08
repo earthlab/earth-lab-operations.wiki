@@ -22,7 +22,7 @@ To be included in our Monday AM Weekly Events emails, a CIRES event must be on o
 To be included in the weekly events email, the event must be uploaded to the website (or passed along to [ciresnews@colorado.edu](mailto:ciresnews@colorado.edu) and/or [ciresmc@colorado.edu](mailto:ciresmc@colorado.edu) with an outside link) by COB on Thursdays. If events are added to the website or passed along to us after COB Thursdays, we cannot guarantee they will be included in WE. 
 
 To add an event to the CIRES website: 
-1.       Make sure you are logged in to edit our website. 
+1. Make sure you are logged in to edit our website. 
 2.       At the top of the screen, the black bar: Content>>add content>>event 
 3.       In the first tab: Event info: First, choose availability. Is this event meant only for CIRES employees, eg a “closed” audience? Or can members of the public join? An example of a closed event is our holiday party. Most science webinars and seminars are public. Choose yes or no for this part. 
 4.       Next, choose the host. Some examples: for NSIDC seminars, NSIDC would be the host. For a DLS or IRP session, CIRES would be the host. Atmospheric chem seminars are hosted by CU Boulder.  
