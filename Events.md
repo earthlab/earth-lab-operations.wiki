@@ -13,6 +13,55 @@ If your event includes any purchase of alcohol, per-person cost of food/beverage
 
 If food/beverage costs are over $10,000, or food/beverage costs per person are over $115, approval will need to be pushed up a level of leadership. This will take time, so make sure to submit to your finance officer ahead of time.
 
+# Adding Event to CIRES calendar
+
+How to add events to https://cires.colorado.edu/events  
+
+To be included in our Monday AM Weekly Events emails, a CIRES event must be on our events page (https://cires.colorado.edu/events). See below instructions for uploading events. If you have an event to promote that is not hosted by CIRES or featuring a CIRES person, please email [ciresnews@colorado.edu](mailto:ciresnews@colorado.edu) to request it be included in the weekly email. You must provide an outside URL for your event in this case. 
+
+To be included in the weekly events email, the event must be uploaded to the website (or passed along to [ciresnews@colorado.edu](mailto:ciresnews@colorado.edu) and/or [ciresmc@colorado.edu](mailto:ciresmc@colorado.edu) with an outside link) by COB on Thursdays. If events are added to the website or passed along to us after COB Thursdays, we cannot guarantee they will be included in WE. 
+
+To add an event to the CIRES website: 
+1.       Make sure you are logged in to edit our website. 
+2.       At the top of the screen, the black bar: Content>>add content>>event 
+3.       In the first tab: Event info: First, choose availability. Is this event meant only for CIRES employees, eg a “closed” audience? Or can members of the public join? An example of a closed event is our holiday party. Most science webinars and seminars are public. Choose yes or no for this part. 
+4.       Next, choose the host. Some examples: for NSIDC seminars, NSIDC would be the host. For a DLS or IRP session, CIRES would be the host. Atmospheric chem seminars are hosted by CU Boulder.  
+5.       Next, choose who this event is intended for. You can choose as many as you want here. 
+6.       Next up is the event type. Is it a seminar? Choose seminar? Is it an HR training? Choose training. For Rendezvous, choose Symposium. Holiday party? Choose annual event. Doesn’t fit into any of these categories? Choose other. 
+7.       Event grouping is next. This is an artifact from the current/previous version of the website. Matt Price designed the new events interface to include all the above categories, and so this one will be going away. But if it’s still there, choose the most appropriate option (similar to host). 
+8.       Once you’ve completed all the above categories, fill out the info for your event. 
+a.       Title 
+         Naming conventions: 
+         A) For monthly repeating events (like town hall, CMC meetings): 
+         "Month YEAR Name of Event" 
+       _  Examples: _
+         _October 2022 CIRES Town Hall _
+         _November 2022 CMC Meeting _
+
+       B) For repeating seminar/webinar series (like EDS seminars, NSIDC seminars, etc) 
+         "Seminar name: speaker name, affiliation" 
+       _  Examples: _
+         _Earth Lab EDS Seminar: John Smith, Earth Lab _
+         _NSIDC Cryosphere Seminar: Mark Serreze, NSIDC _
+         _NCASC Seminar: Jennifer Balch, CIRES _
+
+       C) For repeating events with no difference in agenda or speaker (like ESOC coffee)  
+         “date Name of Event” 
+        _ Example: 10/19/2022 ESOC Coffee Hour _
+         *And overall, single events not part of a monthly/weekly repeat or broader series can just be individual per the event 
+
+b.       Date (if it’s all on the same day, you can unselect “show end date” to just put one date. 
+c.       Add an event image if you’d like. 
+d.       In the body text area, please put a description for the event. If you click “edit summary” this will edit what will show up on the main events page. This can be a short sentence or two. 
+
+9.    Move on to the next tab: metadata 
+10.   Enter the Room/building if in person 
+11.   You’ll see a place for a “link.” This is ideal for an online event like a Zoom seminar. For title you can list something like “Zoom link for webinar” and then enter the URL in the next box. It will then display as a hyperlink on the events page. 
+12.   Add a location, and a contact person. 
+13.   If the event will be held in a common location, you can select directions to some preset places to display. If your location is not on the list or the event is online, then skip. 
+14.   You can also choose, if it’s an in-person event, if lunch or refreshments will be provided. 
+15.   Hit save
+
 # Parking
 A month or so before an event you will want to fill out a [Special Event Parking Request](https://www.colorado.edu/pts/parking-request-special-event-planning). Once you have filled this out, parking should reach out to you and provide a parking map, promo code, and other information. Jackson Bauer (jackson.bauer@colorado.edu) currently does campus event parking. Parking for the SEEC building will be provided in Lot 556.
 
