@@ -23,14 +23,14 @@ To be included in the weekly events email, the event must be uploaded to the web
 
 To add an event to the CIRES website: 
 1. Make sure you are logged in to edit our website. 
-2.       At the top of the screen, the black bar: Content>>add content>>event 
-3.       In the first tab: Event info: First, choose availability. Is this event meant only for CIRES employees, eg a “closed” audience? Or can members of the public join? An example of a closed event is our holiday party. Most science webinars and seminars are public. Choose yes or no for this part. 
-4.       Next, choose the host. Some examples: for NSIDC seminars, NSIDC would be the host. For a DLS or IRP session, CIRES would be the host. Atmospheric chem seminars are hosted by CU Boulder.  
-5.       Next, choose who this event is intended for. You can choose as many as you want here. 
-6.       Next up is the event type. Is it a seminar? Choose seminar? Is it an HR training? Choose training. For Rendezvous, choose Symposium. Holiday party? Choose annual event. Doesn’t fit into any of these categories? Choose other. 
-7.       Event grouping is next. This is an artifact from the current/previous version of the website. Matt Price designed the new events interface to include all the above categories, and so this one will be going away. But if it’s still there, choose the most appropriate option (similar to host). 
-8.       Once you’ve completed all the above categories, fill out the info for your event. 
-a.       Title 
+2. At the top of the screen, the black bar: Content>>add content>>event 
+3. In the first tab: Event info: First, choose availability. Is this event meant only for CIRES employees, eg a “closed” audience? Or can members of the public join? An example of a closed event is our holiday party. Most science webinars and seminars are public. Choose yes or no for this part. 
+4. Next, choose the host. Some examples: for NSIDC seminars, NSIDC would be the host. For a DLS or IRP session, CIRES would be the host. Atmospheric chem seminars are hosted by CU Boulder.  
+5. Next, choose who this event is intended for. You can choose as many as you want here. 
+6. Next up is the event type. Is it a seminar? Choose seminar? Is it an HR training? Choose training. For Rendezvous, choose Symposium. Holiday party? Choose annual event. Doesn’t fit into any of these categories? Choose other. 
+7. Event grouping is next. This is an artifact from the current/previous version of the website. Matt Price designed the new events interface to include all the above categories, and so this one will be going away. But if it’s still there, choose the most appropriate option (similar to host). 
+8. Once you’ve completed all the above categories, fill out the info for your event. 
+   a. Title 
          Naming conventions: 
          A) For monthly repeating events (like town hall, CMC meetings): 
         "Month YEAR Name of Event" 
