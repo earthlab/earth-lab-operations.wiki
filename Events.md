@@ -31,27 +31,26 @@ To add an event to the CIRES website:
 7. Event grouping is next. This is an artifact from the current/previous version of the website. Matt Price designed the new events interface to include all the above categories, and so this one will be going away. But if it’s still there, choose the most appropriate option (similar to host). 
 8. Once you’ve completed all the above categories, fill out the info for your event. 
    - Title 
-      **Naming conventions: **
-      For monthly repeating events (like town hall, CMC meetings): 
+      **Naming conventions:**
+     - For monthly repeating events (like town hall, CMC meetings): 
       "Month YEAR Name of Event" 
        Examples: 
        October 2022 CIRES Town Hall 
 
-       For repeating seminar/webinar series (like EDS seminars, NSIDC seminars, etc) 
+     - For repeating seminar/webinar series (like EDS seminars, NSIDC seminars, etc) 
        "Seminar name: speaker name, affiliation"  
        Examples: 
        Earth Lab EDS Seminar: John Smith, Earth Lab 
        NSIDC Cryosphere Seminar: Mark Serreze, NSIDC 
 
-
-       C) For repeating events with no difference in agenda or speaker (like ESOC coffee)  
+      - For repeating events with no difference in agenda or speaker (like ESOC coffee)  
          “date Name of Event” 
-        _ Example: 10/19/2022 ESOC Coffee Hour _
+         Example: 10/19/2022 ESOC Coffee Hour 
          *And overall, single events not part of a monthly/weekly repeat or broader series can just be individual per the event 
 
-b.       Date (if it’s all on the same day, you can unselect “show end date” to just put one date. 
-c.       Add an event image if you’d like. 
-d.       In the body text area, please put a description for the event. If you click “edit summary” this will edit what will show up on the main events page. This can be a short sentence or two. 
+   - Date (if it’s all on the same day, you can unselect “show end date” to just put one date. 
+   - Add an event image if you’d like. 
+   - In the body text area, please put a description for the event. If you click “edit summary” this will edit what will show up on the main events page. This can be a short sentence or two. 
 
 9.    Move on to the next tab: metadata 
 10.   Enter the Room/building if in person 
