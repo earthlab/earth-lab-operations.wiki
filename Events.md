@@ -108,7 +108,7 @@ There are a few different options for providing funding to participants (when bu
 
 Note that processing stipends (if you decide on this approach) will take at least two weeks to process, and the wait time can be up to a month.
 
-There are some complications with non-US participants; if you have any, contact your finance officer.
+There are some complications with non-US participants; if you have any, contact your finance officer. Additionally, when seeking applicants for working groups or workshops that have participant support, **ensure that there is a question asking whether the individual is a CU employee (Y/N)**; covering costs for CU employees is problematic and difficult.
 
 <html>
 <body>
