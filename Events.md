@@ -76,7 +76,7 @@ Note that the website will inform guests that they need to print out the permit;
 > Note that the website will tell you that you need to print out the parking permit and display it on the dashboard of your vehicle–this is NOT correct and you are good to go as long as you enter your correct license plate number into the website when purchasing the permit.
 
 # Physical Space
-Rooms on CU Campus can be reserved through the [EMS system](https://ems.colorado.edu/). Note that the Earth Lab Viz Studio (S348 A&B) cannot usually be reserved through the EMS, and needs to be reserved at least a week in advance by someone in Earth Lab leadership.
+Rooms on CU Campus can be reserved through the [EMS system](https://ems.colorado.edu/). However, they usually restrict EMS bookings to the current semester. If you need to book something in advance, contact Katie Lamb (katrina.lamb@colorado.edu), Operations Coordinator of the SEEC Building. Note that the Earth Lab Viz Studio (S348 A&B) cannot usually be reserved through the EMS, and needs to be reserved at least a week in advance by someone in Earth Lab leadership.
 
 **Potentially useful rooms near Earth Lab**
 
@@ -139,7 +139,7 @@ If you want to have participants book their own accommodations, CU has [a set of
 **Sample language to send to guests**
 > [CU Boulder has set negotiated rates with hotels all around Boulder and the surrounding area](https://www.cu.edu/psc/travel/preferred-hotel-program-local/preferred-hotel-program-local-ucb), which should provide some different options depending on your budget. Of these hotels, the Millennium Harvest House, Marriott Boulder, Residence Inn Boulder Canyon Boulevard, Hilton Garden Inn, and Embassy Suites by Hilton Boulder are the closest to CU Boulder’s East Campus. The Hotel Boulderado and the St. Julien Hotel and Spa are further from East Campus, but are within walking distance of Boulder’s Pearl Street Mall–a lively, walking-only street with many shops and restaurants.
 
-> When booking with one of these restaurants ([instructions on the site](https://www.cu.edu/psc/travel/preferred-hotel-program-local/preferred-hotel-program-local-ucb)), note that you need to mention “The University of Colorado special rate” and that you will be staying for a university-sponsored event. You should be able to get these rates up until the day before the event, but we recommend booking sooner than later to ensure that there is space at your preferred location.
+> When booking with one of these hotels ([instructions on the site](https://www.cu.edu/psc/travel/preferred-hotel-program-local/preferred-hotel-program-local-ucb)), note that you need to mention “The University of Colorado special rate” and that you will be staying for a university-sponsored event. You should be able to get these rates up until the day before the event, but we recommend booking sooner than later to ensure that there is space at your preferred location.
 
 # Catering
 There are a number of catering options available; contact Linda Pendergrass (contact at top) for a full rundown.
