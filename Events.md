@@ -71,12 +71,12 @@ Note that the website will inform guests that they need to print out the permit;
 **Sample language to send to guests**
 > For any of you who will need to park a vehicle on campus, you will need to get a free permit and park in lot 556 near the SEEC building (map below).
 
-> To acquire a permit you will need to go to [cuboulder.pmreserve.com](https://cuboulder.pmreserve.com/) and select “Find Parking” next to “[NAME OF EVENT].” Add the parking permit (it will say that it is 0) to your cart and go to checkout. When you checkout, use code “[CODE]” to reduce your permit price to .
+> To acquire a permit you will need to go to [cuboulder.pmreserve.com](https://cuboulder.pmreserve.com/) and select “Find Parking” next to “[NAME OF EVENT].” Add the parking permit to your cart, and on the next page, use code “[CODE]” to reduce your permit price to 0.
 
 > Note that the website will tell you that you need to print out the parking permit and display it on the dashboard of your vehicle–this is NOT correct and you are good to go as long as you enter your correct license plate number into the website when purchasing the permit.
 
 # Physical Space
-Rooms on CU Campus can be reserved through the [EMS system](https://ems.colorado.edu/). However, they usually restrict EMS bookings to the current semester. If you need to book something in advance, contact Katie Lamb (katrina.lamb@colorado.edu), Operations Coordinator of the SEEC Building. Note that the Earth Lab Viz Studio (S348 A&B) cannot usually be reserved through the EMS, and needs to be reserved at least a week in advance by someone in Earth Lab leadership.
+Rooms on CU Campus can be reserved through the [EMS system](https://ems.colorado.edu/). However, they usually restrict EMS bookings to the current semester. If you need to book something in advance, contact Katie Lamb (katrina.lamb@colorado.edu), Operations Coordinator of the SEEC Building. Note that the Earth Lab Viz Studio (S372 A&B) cannot usually be reserved through the EMS, and needs to be reserved at least a week in advance by someone in Earth Lab leadership.
 
 **Potentially useful rooms near Earth Lab**
 
