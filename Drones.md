@@ -47,6 +47,10 @@ We are set up to use [CU Research Computing scalable compute](https://github.com
 7. Create orthomosaic
 8. Export products needed (e.g., Dense Point Cloud, DEM, orthomosaic)
 
+# Data Management
+
+Flight logs for the M300 can be found by following [these instructions](https://forum.dji.com/forum.php?mod=viewthread&tid=251851). Note that the .txt files you get are encrypted, and will need to be uploaded to a website such as AirData.com to reveal useful information. From AirData.com you can download .csv and .kml files for the flight.
+
 # Drone Maintenance, Repair, and Firmware Updates
 ## Firmware Updates
 The drones should regularly be updated. For the M300, turn on the drone and connect the controller. Turn it on, enter the DJI Pilot App, and click in the top right corner where it shows what device you are connected to. At the left hand side you will see 'Firmware' it will either say 'Latest,' or, if not, you need to click it to update to the latest version. This same process is used for the DJI Intelligent Battery Case.
