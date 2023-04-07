@@ -99,6 +99,9 @@ In MyCUInfo, launch skillsoft and on the left click on "Instructor led training"
 ## On-Campus Flight Training
 Flying anywhere on CU Boulder campus (besides CU South) requires an additional training session. This training takes approximately 15 minutes, and can be set up by emailing any member of the CU Boulder Flight Operations team.
 
+## Currency
+Note that you are required to have 3 landings in the last 90 days to remain "current" in the CU system. Currency is needed for EACH aircraft type (e.g. Type 1, Type 2), but landings with a higher aircraft type will count for currency for a lower type. For example if you are current on the Matrice (Type 2) then you are also current on the Phantom 4 Pro (Type 1), but vice versa is not true.
+
 # Piloting Instructions & COAs
 Pilots who are certified for FAA Part 107 can fly the equipment by themselves or whenever they wish, but need to have contacted the Director of Flight Operations with your Remote Pilot Certificate credentials to be put on the CU Boulder list of approved Part 107 pilots. Pilots who are certified via CU's Certificate of Authorization need to complete CU's flight school. [Sign up here for course offerings](https://www.colorado.edu/isc/flight-operations/ground-school-dates)
 
