@@ -52,12 +52,12 @@ We are set up to use [CU Research Computing scalable compute](https://github.com
 Flight logs for the M300 can be found by following [these instructions](https://forum.dji.com/forum.php?mod=viewthread&tid=251851). Note that the .txt files you get are encrypted, and will need to be uploaded to a website such as AirData.com to reveal useful information. From AirData.com you can download .csv and .kml files for the flight.
 
 # Drone Maintenance, Repair, and Firmware Updates
+
+All drone maintenance and firmware updates should now be recorded in Alaris Pro rather than on the Drone Maintenance Log.
 ## Firmware Updates
 The drones should regularly be updated. For the M300, turn on the drone and connect the controller. Turn it on, enter the DJI Pilot App, and click in the top right corner where it shows what device you are connected to. At the left hand side you will see 'Firmware' it will either say 'Latest,' or, if not, you need to click it to update to the latest version. This same process is used for the DJI Intelligent Battery Case.
 
 The Phantom 4 Pro should be updated by connecting it to a computer with DJI Assistant intalled.
-
-After updating any firmware, make note of it in the [Drone Maintenance Log](https://docs.google.com/spreadsheets/d/1Ez06zdBc2OlXpJQXdglKzWqJuxj-oFxj-5U-D54T_WA/edit?usp=sharing).
 
 ## Maintenance & Repairs
 The drone maintenance log can be found [here](https://docs.google.com/spreadsheets/d/1Ez06zdBc2OlXpJQXdglKzWqJuxj-oFxj-5U-D54T_WA/edit?usp=sharing).
