@@ -141,6 +141,20 @@ If you want to have participants book their own accommodations, CU has [a set of
 
 > When booking with one of these hotels ([instructions on the site](https://www.cu.edu/psc/travel/preferred-hotel-program-local/preferred-hotel-program-local-ucb)), note that you need to mention “The University of Colorado special rate” and that you will be staying for a university-sponsored event. You should be able to get these rates up until the day before the event, but we recommend booking sooner than later to ensure that there is space at your preferred location.
 
+# Childcare
+There are several childcare centers around Boulder that accept drop-ins or short-term care for a variety of age groups. Most childcare centers wont know drop-in availability until about a week or two before care is needed & require an application. 
+Though we **do not endorse** anyone, [this webpage](https://winnie.com/boulder/drop-in-daycares) may be helpful to offer suggestions to the parent based on their specific needs. 
+CU Boulder [Children's Center](https://www.colorado.edu/childcare/) may offer childcare on a longer-term basis.
+
+Below are some suggestions of drop-in daycare centers in Boulder, CO:
+* [Pathways at Grace Commons Church](https://www.pathwayslearningacademy.com/your-local-school/boulder-co-9303/)
+* * 5 day minimum charge. Can offer virtual tour
+* [KinderCare Learning Center at UCAR](https://www.kindercare.com/our-centers/boulder/co/000674?utm_campaign=kc-lg&utm_source=yext&utm_medium=pro&utm_keyword=&utm_platform=&utm_matchtype=&utm_adgroupid=&utm_content=gmb&y_source=1_MTE4OTQ1OTQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) 
+* [YWCA](https://www.ywcaboulder.org/homepage/persimmon-early-learning/enrollment-and-tuition/drop-in-and-short-term-child-care/)
+* * Fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSesOEcBXSrLnh8H_Dwn6FyMMO8s0t8iwq9KBtZMOZ48a9evsw/viewform) to check availability
+
+
+
 # Catering
 There are a number of catering options available; contact Linda Pendergrass (contact at top) for a full rundown.
 
