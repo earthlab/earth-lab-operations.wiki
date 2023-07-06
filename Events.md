@@ -61,7 +61,7 @@ To add an event to the CIRES website:
 Parking Permits
 For fewer than 10 vehicles, you can purchase permits at [Parking Services](https://cuboulder.aimsparking.com/). You will need the License Plate, State, Car Make and Model and guest email address. Daily permits are $10 for non-employees and you can charge this to a p-card. 
 
-Event Parking
+## Event Parking
 What is an event?
 * 10 or more vehicles
 * 1 oversized vehicle (bus, trucks, semi)
