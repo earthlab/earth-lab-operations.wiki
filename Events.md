@@ -163,7 +163,7 @@ Below are some suggestions of drop-in daycare centers in Boulder, CO:
 * * Fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSesOEcBXSrLnh8H_Dwn6FyMMO8s0t8iwq9KBtZMOZ48a9evsw/viewform) to check availability
 
 # Catering
-Important: Make sure that your Speedtype will pay for food before proceeding. See 'Forms' above about completing an Official Function if you expect food costs to be over $500, more than $80 per person or plan to have alcohol at the event.
+**Important:** Make sure that your Speedtype will pay for food before proceeding. See 'Forms' above about completing an Official Function if you expect food costs to be over $500, more than $80 per person or plan to have alcohol at the event.
  
 There are a number of catering options available; contact Linda Pendergrass (contact at top) for a full rundown.
 
