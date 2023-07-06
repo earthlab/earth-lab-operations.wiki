@@ -58,20 +58,29 @@ To add an event to the CIRES website:
 15.   Hit save
 
 # Parking
-A month or so before an event you will want to fill out a [Special Event Parking Request](https://www.colorado.edu/pts/parking-request-special-event-planning). Once you have filled this out, parking should reach out to you and provide a parking map, promo code, and other information. Jackson Bauer (jackson.bauer@colorado.edu) currently does campus event parking. Parking for the SEEC building will be provided in Lot 556.
+Parking Permits
+For fewer than 10 vehicles, you can purchase permits at [Parking Services](https://cuboulder.aimsparking.com/). You will need the License Plate, State, Car Make and Model and guest email address. Daily permits are $10 for non-employees and you can charge this to a p-card. 
+
+Event Parking
+What is an event?
+* 10 or more vehicles
+* 1 oversized vehicle (bus, trucks, semi)
+* Requesting a parking lot or partial lot reservation 
+
+Give plenty of lead time before an event you will want to fill out a [Special Event Parking Request](https://www.colorado.edu/pts/parking-request-special-event-planning). For events with 50 or more vehicles, it's safest to start the process 4-5 weeks in advance. Once you have filled this out, parking should reach out to you and provide a parking map, promo code, and other information. Jackson Bauer (jackson.bauer@colorado.edu) currently does campus event parking. Parking for the SEEC building will be provided in Lot 556.
 
 You should be offered two options:
 1. Guests can pay for themselves by card on the website ($20/week)
 2. Guests can use an event promo code (will be provided by parking) at checkout, which will reduce the price to $0. An invoice will then be sent after the event for the number of codes used by guests.
 
-Guests will go to [PMReserve](https://cuboulder.pmreserve.com/) to purchase their permit.
+Guests will go to [Parking Services](https://cuboulder.aimsparking.com/)to purchase/claim their permit.
 
 Note that the website will inform guests that they need to print out the permit; this is NOT correct, and guests just need to ensure that the correct license plate is used when purchasing the permit.
 
 **Sample language to send to guests**
 > For any of you who will need to park a vehicle on campus, you will need to get a free permit and park in lot 556 near the SEEC building (map below).
 
-> To acquire a permit you will need to go to [cuboulder.pmreserve.com](https://cuboulder.pmreserve.com/) and select “Find Parking” next to “[NAME OF EVENT].” Add the parking permit to your cart, and on the next page, use code “[CODE]” to reduce your permit price to 0.
+> To acquire a permit you will need to go to [Parking Services](https://cuboulder.aimsparking.com/) and select “Purchase Event Parking”, click on “[NAME OF EVENT].” Add the parking permit to your cart, and on the next page, use code “[CODE]” to reduce your permit price to $0.
 
 > Note that the website will tell you that you need to print out the parking permit and display it on the dashboard of your vehicle–this is NOT correct and you are good to go as long as you enter your correct license plate number into the website when purchasing the permit.
 
