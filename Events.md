@@ -70,8 +70,8 @@ What is an event?
 Give plenty of lead time before an event you will want to fill out a [Special Event Parking Request](https://www.colorado.edu/pts/parking-request-special-event-planning). For events with 50 or more vehicles, it's safest to start the process 4-5 weeks in advance. Once you have filled this out, parking should reach out to you and provide a parking map, promo code, and other information. Jackson Bauer (jackson.bauer@colorado.edu) currently does campus event parking. Parking for the SEEC building will be provided in Lot 556.
 
 You should be offered two options:
-1. Guests can pay for themselves by card on the website ($20/week)
-2. Guests can use an event promo code (will be provided by parking) at checkout, which will reduce the price to $0. An invoice will then be sent after the event for the number of codes used by guests.
+1. Guests can pay for themselves by card on the website ($10/day or $20/week)
+2. Guests can use an event promo code (will be provided by parking) at checkout, which will reduce the price to $0. An invoice will then be sent after the event for the number of codes used by guests to be charged to a Speedtype.
 
 Guests will go to [Parking Services](https://cuboulder.aimsparking.com/)to purchase/claim their permit.
 
@@ -162,14 +162,14 @@ Below are some suggestions of drop-in daycare centers in Boulder, CO:
 * [YWCA](https://www.ywcaboulder.org/homepage/persimmon-early-learning/enrollment-and-tuition/drop-in-and-short-term-child-care/)
 * * Fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSesOEcBXSrLnh8H_Dwn6FyMMO8s0t8iwq9KBtZMOZ48a9evsw/viewform) to check availability
 
-
-
 # Catering
+Important: Make sure that your Speedtype will pay for food before proceeding. See 'Forms' above about completing an Official Function if you expect food costs to be over $500, more than $80 per person or plan to have alcohol at the event.
+ 
 There are a number of catering options available; contact Linda Pendergrass (contact at top) for a full rundown.
 
 CU's internal catering service is [UMC Events Planning & Catering](https://www.colorado.edu/eventsplanning/catering). Contact Jessica Tooker ([jessica.tooker@colorado.edu](mailto:jessica.tooker@colorado.edu)) ahead of time and cc Linda if you are interested in using UMC Catering. You will want to provide: location, times you think you will want catering dropped off, generally what you will need (e.g. lunch & coffee), and a ballpark number of people. This will help UMC ensure that they have enough staff and resources available for your event.
 
-UMC provides [full catering menu options](https://www.colorado.edu/eventsplanning/node/133/attachment), as well as [Express Drop-Off Menu options](https://www.colorado.edu/eventsplanning/node/131/attachment).
+UMC provides [full catering menu options](https://www.colorado.edu/eventsplanning/node/133/attachment), as well as [Express Drop-Off Menu options](https://www.colorado.edu/eventsplanning/node/131/attachment). 
 
 Note that you will need to provide finalized numbers **at least 11 business days in advance** of your event.
 
