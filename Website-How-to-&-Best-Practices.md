@@ -10,7 +10,7 @@
    * Explains some specific circumstances & best practices
 
 # Instructions to join a mailing list
-Mailing List Subscription: To join the EDS seminar mailing list follow the instructions below:
+To join the EDS seminar mailing list (as an exmaple) follow the instructions below:
 * Send an email to "[eds_seminar+subscribe@colorado.edu](mailto:eds_seminar+subscribe@colorado.edu)". (Change name of mailing list in email address for different listserv.)
 * You will receive an email response shortly after, please reply to this response email to confirm your addition to our mailing list (Do not click the blue ‘join this group’ button within the email).
 * You will receive a confirmation email shortly after & no further action is needed. You have successfully been added to our mailing list. 
