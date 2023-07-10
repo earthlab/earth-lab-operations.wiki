@@ -9,13 +9,12 @@
 * Drupal Site Resources Guide: [Earth Lab Drupal Site Resources - 6.1.22](https://docs.google.com/document/d/14O9WZQvWzmmfJuWecYlVjlcs_bqTtxGuroTfB45jrn0/edit)
    * Explains some specific circumstances & best practices
 
-#Joining a mailing list
+# Instructions to join a mailing list
 Mailing List Subscription: To join the EDS seminar mailing list follow the instructions below:
-Send an email to "[eds_seminar+subscribe@colorado.edu](mailto:eds_seminar+subscribe@colorado.edu)".
-You will receive a email response shortly after, please reply to this response email to confirm your addition to our mailing list (Do not click the blue ‘join this group’ button within the email).
-You will receive a confirmation email shortly after & no further action is needed.
-You have successfully been added to our mailing list & will begin to receive emails containing the zoom link and information about each week's speaker. 
-To unsubscribe, reply to any of the weekly emails to request removal from the mailing list.
+* Send an email to "[eds_seminar+subscribe@colorado.edu](mailto:eds_seminar+subscribe@colorado.edu)". (Change name of mailing list in email address for different listserv.)
+* You will receive a email response shortly after, please reply to this response email to confirm your addition to our mailing list (Do not click the blue ‘join this group’ button within the email).
+* You will receive a confirmation email shortly after & no further action is needed.
+* You have successfully been added to our mailing list & will begin to receive emails containing the zoom link and information about each week's speaker. 
 
 # Earth Lab Site Structure
 ### Focus Areas
