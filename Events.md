@@ -73,7 +73,7 @@ You should be offered two options:
 1. Guests can pay for themselves by card on the website ($10/day or $20/week)
 2. Guests can use an event promo code (will be provided by parking) at checkout, which will reduce the price to $0. An invoice will then be sent after the event for the number of codes used by guests to be charged to a Speedtype.
 
-Guests will go to [Parking Services](https://cuboulder.aimsparking.com/)to purchase/claim their permit.
+Guests will go to [Parking Services](https://cuboulder.aimsparking.com/) to purchase/claim their permit.
 
 Note that the website will inform guests that they need to print out the permit; this is NOT correct, and guests just need to ensure that the correct license plate is used when purchasing the permit.
 
