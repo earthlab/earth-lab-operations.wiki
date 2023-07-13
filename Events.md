@@ -58,7 +58,7 @@ To add an event to the CIRES website:
 15.   Hit save
 
 # Parking
-Parking Permits
+## Parking Permits
 For fewer than 10 vehicles, you can purchase permits at [Parking Services](https://cuboulder.aimsparking.com/). You will need the License Plate, State, Car Make and Model and guest email address. Daily permits are $10 for non-employees and you can add multiple permits to one cart and charge to a p-card at check-out.
 
 ## Event Parking
