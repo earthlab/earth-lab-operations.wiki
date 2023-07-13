@@ -9,9 +9,9 @@ If you are going to be holding an event, make sure to check in with Linda Pender
 [This spreadsheet](https://docs.google.com/spreadsheets/d/1H7uNwe6YFo3MJBJ_pb584MVy7vCCNVayQK5bW1VFjLk/edit?usp=sharing) holds a template for event planning. If you want to use it, make a COPY of the sheet (do not edit this sheet!), and then change the event date at top (highlighted in yellow).
 
 # Forms
-If your event includes any purchase of alcohol, per-person cost of food/beverage over $115, or total cost of food/beverage over $500, you **MUST** fill out the [CU Boulder Official Function Form](https://www.cu.edu/psc/forms/official-function). This document must be sent to your finance officer prior to the event.
+If your event includes any purchase of alcohol, per-person cost of food/beverage over $85, or total cost of food/beverage over $500, you **MUST** fill out the [CU Boulder Official Function Form](https://www.cu.edu/psc/forms/official-function). This document must be sent to your finance officer for signature prior to the event.
 
-If food/beverage costs are over $10,000, or food/beverage costs per person are over $115, approval will need to be pushed up a level of leadership. This will take time, so make sure to submit to your finance officer ahead of time.
+If food/beverage costs are over $10,000, or food/beverage costs per person are over $85, approval will need to be pushed up a level of leadership. This will take time, so make sure to submit to your finance officer ahead of time.
 
 # Adding Event to CIRES calendar
 
