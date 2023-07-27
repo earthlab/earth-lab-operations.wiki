@@ -22,12 +22,20 @@
             * [Note how to utilize the calibration images in Metashape](https://support.micasense.com/hc/en-us/articles/360002693373-Process-MicaSense-sensor-data-in-Agisoft-Metashape)
         * Red camera SD card filename mapping, IMG_0000_1 == IMG_IMAGNEUMBER_BAND, I believe: Band 1 == Blue, Band 2 == Green, Band 3 == Red, Band 4 == NIR, and Band 5 == Red Edge
         * Blue camera SD card filename mapping, IMG_0000_1 == IMG_IMAGNEUMBER_BAND, I believe: Band 6 == Blue-444, Band 7 == Green-531, Band 8 == Red-650, Band 9 == Red edge-705, and Band 10 == Red edge-740
-        * [Here's the MicaSense Redege workflow that the company has published](https://agisoft.freshdesk.com/support/solutions/articles/31000148780-micasense-rededge-mx-processing-workflow-including-reflectance-calibration-in-agisoft-metashape-pro).
+        * [Here's the MicaSense Rededge workflow that the company has published](https://agisoft.freshdesk.com/support/solutions/articles/31000148780-micasense-rededge-mx-processing-workflow-including-reflectance-calibration-in-agisoft-metashape-pro).
 * DJI Phantom 4 Pro (4-rotor) ID: FA3KNPAXCR
     * Use Cases
          * high-res natural color orthomosaic and structure
     * Vendor for [troubleshooting: DJI support](https://www.dji.com/support)
     * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
+
+# Current Earth Lab Payloads
+[Here's the MicaSense Rededge workflow that the company has published](https://agisoft.freshdesk.com/support/solutions/articles/31000148780-micasense-rededge-mx-processing-workflow-including-reflectance-calibration-in-agisoft-metashape-pro).
+
+The calibration panel for the MicaSense camera may be cleaned according to [this information from the manufacturer](https://support.micasense.com/hc/en-us/articles/360005163934-Calibrated-Reflectance-Panel-Care-Instructions).
+
+
+## MicaSense RedEdge 10-band camera
 
 # Earth Lab 'How-To-Drone' / Checklist Document
 [This document](https://docs.google.com/document/d/1r_OoGRn0J6M--mA5OQc8BaterLIH4j6VHpvokBaC-9o/edit?usp=sharing) contains extensive pilot resources and checklists for UAS activities.
