@@ -61,6 +61,10 @@ To add an event to the CIRES website:
 ## Parking Permits
 For fewer than 10 vehicles, you can purchase permits at [Parking Services](https://cuboulder.aimsparking.com/). You will need the License Plate, State, Car Make and Model and guest email address. Daily permits are $10 for non-employees and you can add multiple permits to one cart and charge to a p-card at check-out.
 
+## Parking for CU employees
+We can only cover parking for someone on campus if they are performing work or conducting CU business at another campus location than their primary work location. We are able to cover parking costs for CU employees If they DO NOT have an office at SEEC.
+View the [CU Procedural Statement](https://www.cu.edu/controller/procedures/finance-procedural-statements/finance-procedural-statement-sensitive-expenses) for more information.
+
 ## Event Parking
 What is an event?
 * 10 or more vehicles
