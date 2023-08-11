@@ -158,7 +158,7 @@ Flights at Boulder County Open Space areas require a [drone permit application](
 
 Permits take approximately two weeks for staff to review.
 
-A Boulder County OSMP [Research Permit](https://bouldercounty.gov/open-space/education/research/) may also be required for flight operations over OSMP lands. The guidance we have received from OSMP is that if ALL research for a project is to take place on OSMP lands (i.e. research specific to the location), then a research permit is required. If it is not (e.g. flight over OSMP is part of a larger, CO-wide study), then a research permit is not needed.
+A Boulder County Parks & Open Space [Research Permit](https://bouldercounty.gov/open-space/education/research/) may also be required for flight operations over OSMP lands. The guidance we have received from Boulder County is that if ALL research for a project is to take place on Boulder County lands (i.e. research specific to the location), then a research permit is required. If it is not (e.g. flight over Boulder County lands is part of a larger, CO-wide study), then a research permit is not needed.
 
 ## Mountain Research Station
 To fly UAS at the MRS, fill out the [Research Application Form](https://www.colorado.edu/mrs/research-natural-history/research-application-form) by May 1st at the latest for the summer field season, and at least 1 month before initiating your research for winter research.
