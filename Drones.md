@@ -145,3 +145,17 @@ Information from Agisoft on issues with node-locked licensing:
 > * Please note that the deactivation is necessary before re-installing or installing new OS or changing hardware components, since these parameters may be used by the activation process to lock the license to the certain system. Also the license should be deactivated in order to be transferred to another computer. To deactivate the license please use the corresponding button in the Help Menu -> Activate Product dialog.
 
 OpenSSL allows for users to view a basemap in Agisoft Metashape. Metashape needs a specific version of libsssl to load the basemap (1.0.x). Andy at CURC has currently loaded the required version into "/projects/tymc5571/software/extralibs/usr/lib64" and Metashape is pulling it from that location.
+
+# Flight Permissions processes for different jurisdictions
+
+## United States Forest Service lands
+
+## Boulder County Open Space
+Flights at Boulder County Open Space areas require a [drone permit application](https://bouldercounty.gov/open-space/management/drone-policy/). When you fill out the application, submit it with CU Boulder Earth Lab as the Organization, and the pilot as the Contact. Also note that, although the website shows that the county requires insurance, that requirement is WAIVED for educational institutions.
+
+Permits take approximately two weeks for staff to review.
+
+A Boulder County OSMP [Research Permit](https://bouldercounty.gov/open-space/education/research/) may also be required for flight operations over OSMP lands. The guidance we have received from OSMP is that if ALL research for a project is to take place on OSMP lands (i.e. research specific to the location), then a research permit is required. If it is not (e.g. flight over OSMP is part of a larger, CO-wide study), then a research permit is not needed.
+
+## Mountain Research Station
+To fly UAS at the MRS, fill out the [Research Application Form](https://www.colorado.edu/mrs/research-natural-history/research-application-form) by May 1st at the latest for the summer field season, and at least 1 month before initiating your research for winter research.
