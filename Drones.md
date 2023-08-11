@@ -113,6 +113,12 @@ Note that you are required to have 3 landings in the last 90 days to remain "cur
 # Piloting Instructions & COAs
 Pilots who are certified for FAA Part 107 can fly the equipment by themselves or whenever they wish, but need to have contacted the Director of Flight Operations with your Remote Pilot Certificate credentials to be put on the CU Boulder list of approved Part 107 pilots. Pilots who are certified via CU's Certificate of Authorization need to complete CU's flight school. [Sign up here for course offerings](https://www.colorado.edu/isc/flight-operations/ground-school-dates)
 
+Here is a list of the differences between flying under CU COAs vs Part 107 (provided by CU Flight Ops):
+* Part 107 operators have to be added to an approved list before they can fly for CU purposes. You'll have to send us your insurance, qualifications (specifically highlighting your FAA drone operator's number), and all the registration numbers of the drones you will fly as a Part 107 operator 48 hours before your first flight so we can add you to it. 
+* Part 107 operators can not fly any drones belonging or leased to the University. 
+* Any Safety Action Reports will have to be submitted to the NTSB as well as the DO. 
+* Part 107 operators are not required to have VOs and they do not have to submit NOTAMs. 
+
 # Drone Purchasing Information
 Purchasing can be done as needed under $10000 with a procurement card. Larger invoices must be formally approved by CIRES. When drone is acquired, it needs to be registered with FAA for $5, and registration number attached to drone body. [Register here](https://faadronezone.faa.gov/)
 
