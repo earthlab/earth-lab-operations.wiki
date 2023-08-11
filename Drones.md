@@ -30,12 +30,15 @@
     * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
 
 # Current Earth Lab Payloads
+
+## MicaSense RedEdge 10-band camera
 [Here's the MicaSense Rededge workflow that the company has published](https://agisoft.freshdesk.com/support/solutions/articles/31000148780-micasense-rededge-mx-processing-workflow-including-reflectance-calibration-in-agisoft-metashape-pro).
 
 The calibration panel for the MicaSense camera may be cleaned according to [this information from the manufacturer](https://support.micasense.com/hc/en-us/articles/360005163934-Calibrated-Reflectance-Panel-Care-Instructions).
 
+Processing of MicaSense RedEdge 10-band imagery requires a .csv file for the reflectance panel, which is here:
+[RP06-2104096-OB.csv](https://github.com/earthlab/earth-lab-operations/files/12325042/RP06-2104096-OB.csv).
 
-## MicaSense RedEdge 10-band camera
 
 # Earth Lab 'How-To-Drone' / Checklist Document
 [This document](https://docs.google.com/document/d/1r_OoGRn0J6M--mA5OQc8BaterLIH4j6VHpvokBaC-9o/edit?usp=sharing) contains extensive pilot resources and checklists for UAS activities.
