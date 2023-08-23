@@ -28,6 +28,7 @@
          * high-res natural color orthomosaic and structure
     * Vendor for [troubleshooting: DJI support](https://www.dji.com/support)
     * Flight Planning: Map Pilot Pro (iOS, currently on iPad)
+* DJI Mavic 3 Enterprise Multispectral ID: FA3LX4TR3C
 
 # Current Earth Lab Payloads
 
