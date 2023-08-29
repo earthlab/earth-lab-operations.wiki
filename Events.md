@@ -151,7 +151,7 @@ There are two options for guest lodging. 1) Reserving a block of rooms for peopl
 
 For information on reserving room blocks, connect with Linda Pendergrass (contact information at top). She can provide guidance on how to deal with requests to sign contracts, best hotels to try, and 'courtesy blocks.'
 
-If you want to have participants book their own accommodations, CU has [a set of negotiated rates with hotels around Boulder](https://www.cu.edu/psc/travel/preferred-hotel-program-local/preferred-hotel-program-local-ucb).
+If you want to have participants book their own accommodations, CU has [a set of negotiated rates with hotels around Boulder](https://www.cu.edu/psc/travel/preferred-hotel-program-local/preferred-hotel-program-local-ucb). Note that these negotiated rates **may** be used for University travelers and guests even if those travelers/guests are NOT part of a larger official event.
 
 **Sample language to send to guests**
 > [CU Boulder has set negotiated rates with hotels all around Boulder and the surrounding area](https://www.cu.edu/psc/travel/preferred-hotel-program-local/preferred-hotel-program-local-ucb), which should provide some different options depending on your budget. Of these hotels, the Millennium Harvest House, Marriott Boulder, Residence Inn Boulder Canyon Boulevard, Hilton Garden Inn, and Embassy Suites by Hilton Boulder are the closest to CU Boulder’s East Campus. The Hotel Boulderado and the St. Julien Hotel and Spa are further from East Campus, but are within walking distance of Boulder’s Pearl Street Mall–a lively, walking-only street with many shops and restaurants.
