@@ -60,8 +60,10 @@ To add an event to the CIRES website:
 # Parking
 ## Parking Permits for Visitors
 Earth Lab no longer uses parking codes. Instead, if someone visiting Earth Lab needs a parking pass, you can purchase a daily permit for them using a p-card. Daily permits are $10 and you can add multiple permits to one cart and charge to a p-card at check-out. (up to 10 permits can be purchased at a time - any group of visitors over 10 cars requires Event parking.)
+Casey, Ming, and I all have p-cards and are able to assist with purchasing visitor parking permits. Prior to purchaseing please send us the speedtype(s) you wish to charge the permit so we can determine if this is an allowable expense. 
 
-In order to purchase a permit you will need the visitor's vehicle information: 
+In order to purchase a permit you will need the following information:
+* The visitor's vehicle information: 
 **License Plate**, **State**, **Make and Model**
 
 **How-to:**
