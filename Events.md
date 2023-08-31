@@ -59,7 +59,11 @@ To add an event to the CIRES website:
 
 # Parking
 ## Parking Permits for Visitors
-Earth Lab no longer uses parking codes. Instead, if someone visiting Earth Lab needs a parking pass, you can purchase a daily permit for them using a p-card. You will need the License Plate, State, Car Make and Model and guest email address. Daily permits are $10 and you can add multiple permits to one cart and charge to a p-card at check-out. (up to 10 permits can be purchased at a time - any group of visitors over 10 cars requires Event parking.)
+Earth Lab no longer uses parking codes. Instead, if someone visiting Earth Lab needs a parking pass, you can purchase a daily permit for them using a p-card. Daily permits are $10 and you can add multiple permits to one cart and charge to a p-card at check-out. (up to 10 permits can be purchased at a time - any group of visitors over 10 cars requires Event parking.)
+
+In order to purchase a permit you will need the visitor's vehicle information: 
+**License Plate**, **State**, **Make and Model**
+
 **How-to:**
 1. Go to [CU Parking Portal](https://cuboulder.aimsparking.com/) (Do not log in to with your employee credentials - you must purchase the $10 daily pass)
 2. Select "Purchase Parking Permit"
