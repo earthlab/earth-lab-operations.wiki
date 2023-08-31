@@ -58,8 +58,18 @@ To add an event to the CIRES website:
 15.   Hit save
 
 # Parking
-## Parking Permits
-For fewer than 10 vehicles, you can purchase permits at [Parking Services](https://cuboulder.aimsparking.com/). You will need the License Plate, State, Car Make and Model and guest email address. Daily permits are $10 for non-employees and you can add multiple permits to one cart and charge to a p-card at check-out.
+## Parking Permits for Visitors
+Earth Lab no longer uses parking codes. Instead, if someone visiting Earth Lab needs a parking pass, you can purchase a daily permit for them using a p-card. You will need the License Plate, State, Car Make and Model and guest email address. Daily permits are $10 and you can add multiple permits to one cart and charge to a p-card at check-out. (up to 10 permits can be purchased at a time - any group of visitors over 10 cars requires Event parking.)
+**How-to:**
+1. Go to [CU Parking Portal](https://cuboulder.aimsparking.com/) (Do not log in to with your employee credentials - you must purchase the $10 daily pass)
+2. Select "Purchase Parking Permit"
+3. Select Daily & Evening parking, then 1 Day Parking
+4. Enter the permit date
+5. Choose the lot (Lot 556 is right behind SEEC)
+6. Add visitor's vehicle information 
+7. Pay for the permit with your p-card & Email address (for receipt)
+
+* Tip: if lot or service is unavailable please call [parking services](https://www.colorado.edu/pts/parking/facultystaff-parking) who can help purchase a permit over the phone (303-735-7275)
 
 ## Parking for CU employees
 We can only cover parking for someone on campus if they are performing work or conducting CU business at another campus location than their primary work location. 
