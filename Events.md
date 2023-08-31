@@ -69,11 +69,11 @@ In order to purchase a permit you will need the visitor's vehicle information:
 2. Select "Purchase Parking Permit"
 3. Select Daily & Evening parking, then 1 Day Parking
 4. Enter the permit date
-5. Choose the lot (Lot 556 is right behind SEEC)
+5. Choose the lot (Lot [556](https://www.google.com/maps/place/546,+Boulder,+CO+80303/@40.0098828,-105.2438786,17.36z/data=!4m6!3m5!1s0x876bede9f38d974f:0x3dee19edf04dacae!8m2!3d40.0112065!4d-105.2416053!16s%2Fg%2F12hnzsvgw?entry=tts&shorturl=1) is right behind SEEC)
 6. Add visitor's vehicle information 
-7. Pay for the permit with your p-card & Email address (for receipt)
+7. Pay for the permit with your p-card & enter your email address to receive the receipt
 
-* Tip: if lot or service is unavailable please call [parking services](https://www.colorado.edu/pts/parking/facultystaff-parking) who can help purchase a permit over the phone (303-735-7275)
+* _Tip: if lot or service is unavailable please call [parking services](https://www.colorado.edu/pts/parking/facultystaff-parking) who can help purchase a permit over the phone (303-735-7275)_
 
 ## Parking for CU employees
 We can only cover parking for someone on campus if they are performing work or conducting CU business at another campus location than their primary work location. 
