@@ -73,7 +73,7 @@ Once you've [downloaded Exiftool](https://exiftool.org/), you'll just need a sin
 
 For example:
 
-C:\Users\tyler\Documents\DroneFiles\exiftool.exe -r -n -all -csv C:\Users\tyler\Documents\DroneFiles\test\t1\*.JPG > C:\Users\tyler\Documents\DroneFiles\metadata.csv
+C:\Users\tyler\Documents\DroneFiles\exiftool.exe -r -n -all -csv C:\Users\tyler\Documents\DroneFiles\test\t1\*.JPG C:\Users\tyler\Documents\DroneFiles\metadata.csv
 
 
 # Drone Maintenance, Repair, and Firmware Updates
