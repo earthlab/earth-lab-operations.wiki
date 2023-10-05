@@ -68,8 +68,11 @@ Flight logs for the M300 can be found by following [these instructions](https://
 To extract image metadata, [Exiftool by Phil Harvey](https://exiftool.org/) is a great option. [Instructions for using it are here](https://support.micasense.com/hc/en-us/articles/4403432185879-How-to-read-and-export-image-metadata-with-Exiftool).
 
 Once you've [downloaded Exiftool](https://exiftool.org/), you'll just need a single line of command line script:
+
 <exiftool.exe location> -r -n -all -csv <image folder location\*.JPG> <desired location and name of metadata csv>
+
 For example:
+
 C:\Users\tyler\Documents\DroneFiles\exiftool.exe -r -n -all -csv C:\Users\tyler\Documents\DroneFiles\test\t1\*.JPG > C:\Users\tyler\Documents\DroneFiles\metadata.csv
 
 
