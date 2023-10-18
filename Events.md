@@ -9,9 +9,9 @@ If you are going to be holding an event, make sure to check in with Linda Pender
 [This spreadsheet](https://docs.google.com/spreadsheets/d/1H7uNwe6YFo3MJBJ_pb584MVy7vCCNVayQK5bW1VFjLk/edit?usp=sharing) holds a template for event planning. If you want to use it, make a COPY of the sheet (do not edit this sheet!), and then change the event date at top (highlighted in yellow).
 
 # Forms
-If your event includes any purchase of alcohol, per-person cost of food/beverage over $85, or total cost of food/beverage over $500, you **MUST** fill out the [CU Boulder Official Function Form](https://www.cu.edu/psc/forms/official-function). This document must be sent to your finance officer for signature prior to the event.
+If your event includes any purchase of alcohol, per-person cost of food/beverage over $115, or total cost of food/beverage over $500, you **MUST** fill out the [CU Boulder Official Function Form](https://www.cu.edu/psc/forms/official-function). This document must be sent to your finance officer for signature prior to the event.
 
-If food/beverage costs are over $10,000, or food/beverage costs per person are over $85, approval will need to be pushed up a level of leadership. This will take time, so make sure to submit to your finance officer ahead of time.
+If food/beverage costs are over $10,000, or food/beverage costs per person are over $115, approval will need to be pushed up a level of leadership. This will take time, so make sure to submit to your finance officer ahead of time.
 
 # Adding Event to CIRES calendar
 
@@ -101,6 +101,9 @@ Guests will go to [Parking Services](https://cuboulder.aimsparking.com/) to purc
 
 Note that the website will inform guests that they need to print out the permit; this is NOT correct, and guests just need to ensure that the correct license plate is used when purchasing the permit.
 
+If you decide to purchase an event parking code so that you can cover your attendees’ parking costs at SEEC, **you need to maintain a logbook for who you provided the parking code to.** The invoices that Parking Services provides only include detail on how many event codes were used and CU’s sensitive expenses policy requires us, at the department level, to maintain our own logbook of parking passes provided.
+
+
 **Sample language to send to guests**
 > For any of you who will need to park a vehicle on campus, you will need to get a free permit and park in lot 556 near the SEEC building (map below).
 
@@ -141,7 +144,10 @@ There are a few different options for providing funding to participants (when bu
 
 Note that processing stipends (if you decide on this approach) will take at least two weeks to process, and the wait time can be up to a month.
 
-There are some complications with non-US participants; if you have any, contact your finance officer. Additionally, when seeking applicants for working groups or workshops that have participant support, **ensure that there is a question asking whether the individual is a CU employee (Y/N)**; covering costs for CU employees is problematic and difficult.
+There are some complications with non-US participants. Payments to non-US persons (whether a travel stipend or reimbursement) may incur a tax liability for the payee. Travel costs covered directly by us on behalf of non-employees may incur a tax liability for CIRES. If you plan to have non-US persons attend your workshop, you’ll want to work with the Finance Manager for the funding source early on to determine how the tax liabilities could impact the total workshop costs and funding source.
+
+Additionally, when seeking applicants for working groups or workshops that have participant support, **ensure that there is a question asking whether the individual is a CU employee (Y/N)**; covering costs for CU employees is problematic and difficult and should be avoided!
+
 
 <html>
 <body>
@@ -169,6 +175,8 @@ For information on reserving room blocks, connect with Linda Pendergrass (contac
 
 If you want to have participants book their own accommodations, CU has [a set of negotiated rates with hotels around Boulder](https://www.cu.edu/psc/travel/preferred-hotel-program-local/preferred-hotel-program-local-ucb). Note that these negotiated rates **may** be used for University travelers and guests even if those travelers/guests are NOT part of a larger official event.
 
+In the event that the total amount paid to a hotel is less than $5K, one team member could cover lodging for each individual traveler using their Travel Card, as long as the hotel agrees to that arrangement ahead of time. Confirm with your Finance Manager that this is appropriate for your event.
+
 **Sample language to send to guests**
 > [CU Boulder has set negotiated rates with hotels all around Boulder and the surrounding area](https://www.cu.edu/psc/travel/preferred-hotel-program-local/preferred-hotel-program-local-ucb), which should provide some different options depending on your budget. Of these hotels, the Millennium Harvest House, Marriott Boulder, Residence Inn Boulder Canyon Boulevard, Hilton Garden Inn, and Embassy Suites by Hilton Boulder are the closest to CU Boulder’s East Campus. The Hotel Boulderado and the St. Julien Hotel and Spa are further from East Campus, but are within walking distance of Boulder’s Pearl Street Mall–a lively, walking-only street with many shops and restaurants.
 
@@ -187,7 +195,7 @@ Below are some suggestions of drop-in daycare centers in Boulder, CO:
 * * Fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSesOEcBXSrLnh8H_Dwn6FyMMO8s0t8iwq9KBtZMOZ48a9evsw/viewform) to check availability
 
 # Catering
-**Important:** Make sure that your Speedtype will pay for food before proceeding. See 'Forms' above about completing an Official Function if you expect food costs to be over $500, more than $85 per person or plan to have alcohol at the event.
+**Important:** Make sure that your Speedtype will pay for food before proceeding. See 'Forms' above about completing an Official Function if you expect food costs to be over $500, more than $115 per person or plan to have alcohol at the event.
  
 There are a number of catering options available; contact Linda Pendergrass (contact at top) for a full rundown.
 
@@ -198,6 +206,8 @@ UMC provides [full catering menu options](https://www.colorado.edu/eventsplannin
 Note that you will need to provide finalized numbers **at least 11 business days in advance** of your event.
 
 If you would like decaf and/or tea in addition to regular coffee, you will need to specify this.
+
+If you are purchasing catering from an EXTERNAL company (i.e. not the UMC), and costs are expected to exceed $10,000, you will need to purchase the catering through a purchase order in CU Marketplace; those POs should be requested at least six weeks prior to the even and coordinated with the Finance Manager.
 
 # Event Evaluation
 It is good to collect evaluation information/data on any event run by Earth Lab/ESIIL so that we can document participant skill development and satisfaction and use feedback to improve future events.
