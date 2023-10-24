@@ -113,26 +113,26 @@ If you decide to purchase an event parking code so that you can cover your atten
 
 # Physical Space
 Rooms on CU Campus can be reserved through the [EMS system](https://ems.colorado.edu/). However, they usually restrict EMS bookings to the current semester. If you need to book something in advance, contact Katie Lamb (katrina.lamb@colorado.edu), Operations Coordinator of the SEEC Building. Note that the Earth Lab Viz Studio (S372 A&B) cannot usually be reserved through the EMS, and needs to be reserved at least a week in advance by someone in Earth Lab leadership.
-* VizStudio S372 A (Max Capacity: 47)
-* VizStudio S372 B (Max Capacity: 30)
+* VizStudio S372 A: Max Capacity: 47
+* VizStudio S372 B: Max Capacity: 30
 
 **Potentially useful rooms near Earth Lab**
 
 3rd Floor
-* C325 - no windows, whiteboard wall (Max Capacity: 14)
-* C315 - no windows, whiteboard, doesn't seem to be reservable in EMS (Max Capacity: 14)
+* C325 - no windows, whiteboard wall. Max Capacity: 14
+* C315 - no windows, whiteboard, doesn't seem to be reservable in EMS. Max Capacity: 14
 
 2nd Floor
-* S249 - Nice room, view of mountains, small whiteboard (Max Capacity: 12)
-* S240 - Smaller room, whiteboard (Max Capacity: 8)
-* S228 - Sievers Room, fancy, nice view, attached kitchen with sliding doors for food drop-off(Max Capacity: 47)
-* S225 - Larger room, whiteboard (Max Capacity: 24)
-* S221 - Small room, no whiteboard (Max Capacity: 8)
+* S249 - Nice room, view of mountains, small whiteboard. Max Capacity: 12
+* S240 - Smaller room, whiteboard. Max Capacity: 8
+* S228 - Sievers Room, fancy, nice view, attached kitchen with sliding doors for food drop-off. Max Capacity: 47
+* S225 - Larger room, whiteboard. Max Capacity: 24
+* S221 - Small room, no whiteboard. Max Capacity: 8
 
 1st Floor -May be available
-* S149 - (Max Capacity: 16)
-* S127 - (Max Capacity: 24)
-* S124 - (Max Capacity: 12)
+* S149 - Max Capacity: 16
+* S127 - Max Capacity: 24
+* S124 - Max Capacity: 12
 
 **Useful links**
 * [SEEC Building Maps](https://seec.colorado.edu/getting-here/building-maps) (these can be useful to print out and highlight so that participants can find assigned rooms)
