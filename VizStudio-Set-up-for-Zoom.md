@@ -12,6 +12,5 @@ How to set up VizStudio, S372 A/B for a presentation or zoom
 
 3. Connect gray audio/visual cord to the same adaptor or directly to computer
    a)  Long USB gray cord. (Is running along the table & back wall under a cable cover next to green thick cord.)
-
-4) 	Set up Via zoom (see below) to check connection, camera angle, & mic/sound
+4. Set up Via zoom (see below) to check connection, camera angle, & mic/sound
 
