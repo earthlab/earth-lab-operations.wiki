@@ -24,6 +24,6 @@ How to set up VizStudio, S372 A/B for a presentation or zoom
 2. Camera view
 * can be adjusted from HDMI wall plate
 3. Sound 
-* Labeled “SEEC 372 A/B Mic/cam”
+* Labeled “SEEC S372 A/B Mic/cam”
 * Microphone will pick up the whole room so presenter should be able to walk around. However, this means the microphone will also pick up all of the sounds in the room, like side conversations/whispers/outside noise. May want to close all the doors.
 4. Additionally, if presenter wants to play a video with sound, they will need to click the ‘share sound’ check box in the share screen button for people on zoom to hear
