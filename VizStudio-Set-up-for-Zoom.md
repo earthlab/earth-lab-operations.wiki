@@ -14,3 +14,8 @@ How to set up VizStudio, S372 A/B for a presentation or zoom
    a)  Long USB gray cord. (Is running along the table & back wall under a cable cover next to green thick cord.)
 4. Set up Via zoom (see below) to check connection, camera angle, & mic/sound
 
+# Zoom set up
+1) 	Open Zoom
+a)   Click “^” on mic & video to check connected to SEEC S372 A/B cam/mic
+
+i) Click test speaker & Microphone
