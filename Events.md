@@ -151,7 +151,17 @@ There are a few different options for providing funding to participants (when bu
 
 Note that processing stipends (if you decide on this approach) will take at least two weeks to process, and the wait time can be up to a month.
 
-There are some complications with non-US participants. Payments to non-US persons (whether a travel stipend or reimbursement) may incur a tax liability for the payee. Travel costs covered directly by us on behalf of non-employees may incur a tax liability for CIRES. If you plan to have non-US persons attend your workshop, you’ll want to work with the Finance Manager for the funding source early on to determine how the tax liabilities could impact the total workshop costs and funding source.
+There are some complications with non-US participants. Payments to non-US persons (whether a travel stipend or reimbursement) may incur a tax liability for the payee. Travel costs covered directly by us on behalf of non-employees may incur a tax liability for CIRES. If you plan to have non-US persons attend your workshop, you’ll want to work with the Finance Manager for the funding source early on to determine how the tax liabilities could impact the total workshop costs and funding source. For these purposes, a 'US person' is a US citizen or green card holder. Non-US persons are anyone else, including those on any of the following visa types:
+* B1/WB, B2/WT, A or G
+* F1 - Resident Alien or F1 - Nonresident Alien
+* J1 Student or Scholar or J2 - Resident Alien or J1 Student or Scholar or J2 - Nonresident Alien
+* H1B - Resident Alien or H1B - Nonresident Alien
+* TN - Resident Alien or TN - Nonresident Alien
+* O-1 (Employer Sponsored) - Resident Alien or O-2 (Employer Sponsored) - Nonresident Alien
+* O-1 (Agent Sponsored)
+* P-1, P-2, or P-3
+
+The CU International Tax Office, in compliance with the IRS policies, may determine that some portion of participant support provided to Non-US Persons travelling to the US using a B1/WB, B2/WT, A, or G visa or for Non-US Persons holding non-resident alien visas may be subject to a tax withholding of up to 30%. If a tax withholding is applied to an individual payment to a Non-US Person, they are able to file a tax return for the appropriate year and may receive a refund of that withholding.
 
 Additionally, when seeking applicants for working groups or workshops that have participant support, **ensure that there is a question asking whether the individual is a CU employee (Y/N)**; covering costs for CU employees is problematic and difficult and should be avoided!
 
