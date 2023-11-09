@@ -16,46 +16,43 @@ If food/beverage costs are over $10,000, or food/beverage costs per person are o
 # Adding Event to CIRES calendar
 
 How to add events to https://cires.colorado.edu/events  
+**New Website Updated Instructions 11/9/2023**
 
-To be included in our Monday AM Weekly Events emails, a CIRES event must be on our events page (https://cires.colorado.edu/events). See below instructions for uploading events. If you have an event to promote that is not hosted by CIRES or featuring a CIRES person, please email [ciresnews@colorado.edu](mailto:ciresnews@colorado.edu) to request it be included in the weekly email. You must provide an outside URL for your event in this case. 
+To be included in our Monday AM Weekly Events emails, a CIRES event must be on our events page (or passed along to [ciresnews@colorado.edu](mailto:ciresnews@colorado.edu) and/or [ciresmc@colorado.edu](mailto:ciresmc@colorado.edu) with an outside link) by COB on Thursdays. If events are added to the website or passed along to us after COB Thursdays, we cannot guarantee they will be included in WE. If you have an event to promote that is not hosted by CIRES or featuring a CIRES person, please email [ciresnews@colorado.edu](mailto:ciresnews@colorado.edu) to request it be included in the weekly email. You must provide an outside URL for your event in this case. 
+See below instructions for uploading events, or view in PDF from from Matt [here.](https://o365coloradoedu.sharepoint.com/:b:/s/CIRES-EarthLab/ET1nDaC9QkdHuMMCa0_SV1QBrkcXIE-iv84CnC8l5T213g?e=OMILwe).
 
-To be included in the weekly events email, the event must be uploaded to the website (or passed along to [ciresnews@colorado.edu](mailto:ciresnews@colorado.edu) and/or [ciresmc@colorado.edu](mailto:ciresmc@colorado.edu) with an outside link) by COB on Thursdays. If events are added to the website or passed along to us after COB Thursdays, we cannot guarantee they will be included in WE. 
 
 To add an event to the CIRES website: 
-1. Make sure you are logged in to edit our website. 
-2. At the top of the screen, the black bar: Content>>add content>>event 
-3. In the first tab: Event info: First, choose availability. Is this event meant only for CIRES employees, eg a “closed” audience? Or can members of the public join? An example of a closed event is our holiday party. Most science webinars and seminars are public. Choose yes or no for this part. 
-4. Next, choose the host. Some examples: for NSIDC seminars, NSIDC would be the host. For a DLS or IRP session, CIRES would be the host. Atmospheric chem seminars are hosted by CU Boulder.  
-5. Next, choose who this event is intended for. You can choose as many as you want here. 
-6. Next up is the event type. Is it a seminar? Choose seminar? Is it an HR training? Choose training. For Rendezvous, choose Symposium. Holiday party? Choose annual event. Doesn’t fit into any of these categories? Choose other. 
-7. Event grouping is next. This is an artifact from the current/previous version of the website. Matt Price designed the new events interface to include all the above categories, and so this one will be going away. But if it’s still there, choose the most appropriate option (similar to host). 
-8. Once you’ve completed all the above categories, fill out the info for your event. 
-   - Title 
-      Naming conventions:
-     - For monthly repeating events (like town hall, CMC meetings): "Month YEAR Name of Event" <br>
-       *Example: October 2022 CIRES Town Hall*
-
-     - For repeating seminar/webinar series (like EDS seminars): "Seminar name: speaker name, affiliation" <br>
-       *Examples: <br>
-       Earth Lab EDS Seminar: John Smith, Earth Lab <br>
-       NSIDC Cryosphere Seminar: Mark Serreze, NSIDC*
-
-     - For repeating events with no difference in agenda or speaker (like ESOC coffee): “date Name of Event” <br>
-       *Example: 10/19/2022 ESOC Coffee Hour* <br>
-
-     - And overall, single events not part of a monthly/weekly repeat or broader series can just be individual per the event 
-
-   - Date - if it’s all on the same day, you can unselect “show end date” to just put one date. 
-   - Add an event image if you’d like. 
-   - In the body text area, please put a description for the event. If you click “edit summary” this will edit what will show up on the main events page. This can be a short sentence or two. 
-
-9.    Move on to the next tab: metadata 
-10.   Enter the Room/building if in person 
-11.   You’ll see a place for a “link.” This is ideal for an online event like a Zoom seminar. For title you can list something like “Zoom link for webinar” and then enter the URL in the next box. It will then display as a hyperlink on the events page. 
-12.   Add a location, and a contact person. 
-13.   If the event will be held in a common location, you can select directions to some preset places to display. If your location is not on the list or the event is online, then skip. 
-14.   You can also choose, if it’s an in-person event, if lunch or refreshments will be provided. 
-15.   Hit save
+1. Log in using your identikey credentials to the new admin website to add content. https://admin-cires.colorado.edu/user/
+2. Using the administrative toolbar, hover over ‘Content’ then select → ‘Add new Content’→ ‘Event’
+3. Fill in event content
+a. Event date, time, duration
+b. Event Title - Unique - note if it is an event that recurs and there are multiple events
+with the same name, please add in a month and year to delineate this event.
+c. Body text - Write about your event. - NOTE, if you have any actionable links, instead of
+placing them inline within your body text, please use the ‘Link’ option detailed below.
+c. Paragraph - Generally, Events _won’t need ‘paragraphs_’ - but should you need to
+embed a video or add some more visual content on your event you may utilize any
+of the following: 
+* Accordion: Add content within a titled and expanding accordion
+* Block Quote: add a quote to your event
+* Contact: Add a custom contact
+* Content Reference: Reference a piece of content on the site
+* Gallery: Add a custom gallery to your event
+* Image: Add an image to your event
+* Video: Add a video to your event
+4. MetaData & contacts
+* Display on → Should this event story display a referenced landing page?
+* Room Building → Where is this event taking place?
+* Links → Add links to this event
+* Availability → Is this event open to the public?
+* Host → Who is hosting this event?
+* Audience → Who is the audience for this event?
+* Event Type → What type of event is this?
+* Migration ID → This is a deprecated field you may see at the footer of an event
+* form, no need to interact with this field, it was used to migrate our old event items to
+* the new site and will be removed down the line.
+5. Save: Event will appear in calendar - may take up to 10 seconds to upload
 
 # Parking
 ## Parking Permits for Visitors
