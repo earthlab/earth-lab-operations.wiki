@@ -23,6 +23,7 @@ See below instructions for uploading events, or view in PDF from from Matt [here
 
 To add an event to the CIRES website: 
 1. Log in using your identikey credentials to the new admin website to add content. https://admin-cires.colorado.edu/user/
+* Note, you must have an existing account on your website please see above PDF or reach out to IT for help.
 2. Using the administrative toolbar, hover over ‘Content’ then select → ‘Add new Content’→ ‘Event’
 3. Fill in event content information
 * Event date, time, duration
