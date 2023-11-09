@@ -24,23 +24,21 @@ See below instructions for uploading events, or view in PDF from from Matt [here
 To add an event to the CIRES website: 
 1. Log in using your identikey credentials to the new admin website to add content. https://admin-cires.colorado.edu/user/
 2. Using the administrative toolbar, hover over ‘Content’ then select → ‘Add new Content’→ ‘Event’
-3. Fill in event content
-* a. Event date, time, duration
-* b. Event Title - Unique - note if it is an event that recurs and there are multiple events
-* with the same name, please add in a month and year to delineate this event.
-* c. Body text - Write about your event. - NOTE, if you have any actionable links, instead of
-* placing them inline within your body text, please use the ‘Link’ option detailed below.
-* c. Paragraph - Generally, Events _won’t need ‘paragraphs_’ - but should you need to
-* embed a video or add some more visual content on your event you may utilize any
+3. Fill in event content information
+* Event date, time, duration
+* Event Title - Unique - note if it is an event that recurs and there are multiple events with the same name, please add in a month and year to delineate this event.
+* Body text - Write about your event. - NOTE, if you have any actionable links, instead of placing them inline within your body text, please use the ‘Link’ option detailed below.
+Paragraph - Generally, Events _won’t need ‘paragraphs_’ - but should you need to embed a video or add some more visual content on your event you may utilize any
 of the following: 
-** Accordion: Add content within a titled and expanding accordion
+* Accordion: Add content within a titled and expanding accordion
 * Block Quote: add a quote to your event
 * Contact: Add a custom contact
 * Content Reference: Reference a piece of content on the site
 * Gallery: Add a custom gallery to your event
 * Image: Add an image to your event
 * Video: Add a video to your event
-4. MetaData & contacts
+4. Event Summary: Next to the body heading click the blue highlighted 'summary' text → add summary of event to appear on the calendar
+5. MetaData & contacts
 * Display on → Should this event story display a referenced landing page?
 * Room Building → Where is this event taking place?
 * Links → Add links to this event
@@ -48,10 +46,8 @@ of the following:
 * Host → Who is hosting this event?
 * Audience → Who is the audience for this event?
 * Event Type → What type of event is this?
-* Migration ID → This is a deprecated field you may see at the footer of an event
-* form, no need to interact with this field, it was used to migrate our old event items to
-* the new site and will be removed down the line.
-5. Save: Event will appear in calendar - may take up to 10 seconds to upload
+* Migration ID → This is a deprecated field you may see at the footer of an event form, no need to interact with this field, it was used to migrate our old event items to the new site and will be removed down the line.
+6. Save: Event will appear in calendar - may take up to 10 seconds to upload
 
 # Parking
 ## Parking Permits for Visitors
