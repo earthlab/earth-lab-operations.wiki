@@ -1,5 +1,5 @@
 How to set up VizStudio, S372 A/B for a presentation or zoom
-View Full PDF with images [https://o365coloradoedu.sharepoint.com/:b:/s/CIRES-EarthLab/EQuV0lNn0AhDnAevSjSsafsB53_v6NK5VcrT0WEeI6Zu_w?e=CddzfW](here.)
+View Full PDF with images [here.](https://o365coloradoedu.sharepoint.com/:b:/s/CIRES-EarthLab/EQuV0lNn0AhDnAevSjSsafsB53_v6NK5VcrT0WEeI6Zu_w?e=3pTU7h)
 * Earth Lab Team may use Earth Lab laptop
 * Can use personal/guest speaker's laptop which may require additional set up & adaptors
 
