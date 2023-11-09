@@ -14,9 +14,8 @@ If your event includes any purchase of alcohol, per-person cost of food/beverage
 If food/beverage costs are over $10,000, or food/beverage costs per person are over $115, approval will need to be pushed up a level of leadership. This will take time, so make sure to submit to your finance officer ahead of time.
 
 # Adding Event to CIRES calendar
-
-How to add events to https://cires.colorado.edu/events  
 **New Website Updated Instructions 11/9/2023**
+How to add events to https://cires.colorado.edu/events  
 
 To be included in our Monday AM Weekly Events emails, a CIRES event must be on our events page (or passed along to [ciresnews@colorado.edu](mailto:ciresnews@colorado.edu) and/or [ciresmc@colorado.edu](mailto:ciresmc@colorado.edu) with an outside link) by COB on Thursdays. If events are added to the website or passed along to us after COB Thursdays, we cannot guarantee they will be included in WE. If you have an event to promote that is not hosted by CIRES or featuring a CIRES person, please email [ciresnews@colorado.edu](mailto:ciresnews@colorado.edu) to request it be included in the weekly email. You must provide an outside URL for your event in this case. 
 See below instructions for uploading events, or view in PDF from from Matt [here.](https://o365coloradoedu.sharepoint.com/:b:/s/CIRES-EarthLab/ET1nDaC9QkdHuMMCa0_SV1QBrkcXIE-iv84CnC8l5T213g?e=OMILwe).
@@ -26,15 +25,15 @@ To add an event to the CIRES website:
 1. Log in using your identikey credentials to the new admin website to add content. https://admin-cires.colorado.edu/user/
 2. Using the administrative toolbar, hover over ‘Content’ then select → ‘Add new Content’→ ‘Event’
 3. Fill in event content
-a. Event date, time, duration
-b. Event Title - Unique - note if it is an event that recurs and there are multiple events
-with the same name, please add in a month and year to delineate this event.
-c. Body text - Write about your event. - NOTE, if you have any actionable links, instead of
-placing them inline within your body text, please use the ‘Link’ option detailed below.
-c. Paragraph - Generally, Events _won’t need ‘paragraphs_’ - but should you need to
-embed a video or add some more visual content on your event you may utilize any
+* a. Event date, time, duration
+* b. Event Title - Unique - note if it is an event that recurs and there are multiple events
+* with the same name, please add in a month and year to delineate this event.
+* c. Body text - Write about your event. - NOTE, if you have any actionable links, instead of
+* placing them inline within your body text, please use the ‘Link’ option detailed below.
+* c. Paragraph - Generally, Events _won’t need ‘paragraphs_’ - but should you need to
+* embed a video or add some more visual content on your event you may utilize any
 of the following: 
-* Accordion: Add content within a titled and expanding accordion
+** Accordion: Add content within a titled and expanding accordion
 * Block Quote: add a quote to your event
 * Contact: Add a custom contact
 * Content Reference: Reference a piece of content on the site
