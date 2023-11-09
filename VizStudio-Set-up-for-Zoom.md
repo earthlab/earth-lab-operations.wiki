@@ -1,6 +1,7 @@
 How to set up VizStudio, S372 A/B for a presentation or zoom
+View Full PDF with images [https://o365coloradoedu.sharepoint.com/:b:/s/CIRES-EarthLab/EQuV0lNn0AhDnAevSjSsafsB53_v6NK5VcrT0WEeI6Zu_w?e=CddzfW](here.)
 * Earth Lab Team may use Earth Lab laptop
-* Can use personal/speakers laptop which may require additional set up & adaptors
+* Can use personal/guest speaker's laptop which may require additional set up & adaptors
 
 # Set up Hardware
 1. Turn on HDMI A Wall plate (located on wall immediately left after walking in the door)
