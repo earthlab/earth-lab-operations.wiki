@@ -134,6 +134,8 @@ Rooms on CU Campus can be reserved through the [EMS system](https://ems.colorado
 # Cyberinfrastructure
 Coordinate with the Earth Lab Analytics Hub team to set up cyberinfrastructure for your event. Do this far in advance of the event to allow time for module teachings and event coordinators to familiarize themselves with the interface and ensure that all code works smoothly on the infrastructure.
 
+Note that you may need to have a new container made for your event, which should contain all packages that you expect to need (or participants to want). All packages should be tested in both Python AND R prior to the event, as package failure can create large bottlenecks in the event agenda.
+
 # Applicant evaluation
 To ensure equity, applicants should be evaluated using a rubric signed off on by the team lead. Here is an [example](https://docs.google.com/document/d/1t7pLwDOTuWKeLSeod9hpvQsx1kPfuWrzORyZRx1X2tM/edit?usp=sharing) of the evaluation criteria used for the NEON Science Summit.
 
