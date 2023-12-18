@@ -282,7 +282,7 @@ _Public transportation to/from airport_
 
 Transit from the Denver airport to Boulder is quite easy via the [AB1 Boulder/Denver airport bus](https://www.rtd-denver.com/app/route/AB1/schedule?direction=westbound). This bus runs at least once an hour during the day, with more frequent trips at popular times. 
 
-To locate the bus, follow signs in the Denver airport baggage claim area to ‘Train to city,’ which will lead you down an escalator. At the base of the escalator, instead of continuing straight towards the visible train station, turn left and you should see a bus terminal with an RTD ticket machine. Tickets for the AB1 can be purchased for 0. Find the gate for the AB1 / Downtown Boulder line.
+To locate the bus, follow signs in the Denver airport baggage claim area to ‘Train to city,’ which will lead you down an escalator. At the base of the escalator, instead of continuing straight towards the visible train station, turn left and you should see a bus terminal with an RTD ticket machine. Tickets for the AB1 can be purchased for $10. Find the gate for the AB1 / Downtown Boulder line.
 
 _Airport shuttle services_
 
