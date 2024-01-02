@@ -1,6 +1,6 @@
 # Submitting NSF Proposals
 
-An NSF proposal requires three documents:
+An NSF proposal requires three documents for each person:
 1) Biosketch
 2) Current & Pending
 3) Conflict of Interest
