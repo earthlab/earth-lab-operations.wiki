@@ -51,7 +51,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 
 ## Current & Pending
 * List other current & future projects to show how time will be allocated
-* Place of performance: Boulder
+* Place of performance: Boulder (or location of your home institution)
 * Important to list start & end dates for each entry
 * List award amount
 * List person-months for each year that receive salary for each grant (what was in original budget)
