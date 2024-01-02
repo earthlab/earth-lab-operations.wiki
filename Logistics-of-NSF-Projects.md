@@ -58,7 +58,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Overall objectives: Provide short description. Ensure clarity about make projects different from one another.
 * There should be no potential overlap
 
-## NSF COA Template
+## NSF Collaborations and Other Affiliations (COA) Template
 * [Link here](https://www.nsf.gov/bfa/dias/policy/coa/coa_template.xlsx).
 * List all collaborators for past 48 months (co-authors & co-proposal writers)
 * Submit as filled-in Excel file
