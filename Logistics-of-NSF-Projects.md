@@ -24,8 +24,8 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Place of performance: Boulder (or location of your home institution)
 * Important to list start & end dates for each entry
 * List award amount
-* List person-months for each year that receive salary for each grant (what was in original budget)
-* Overall objectives: Provide short description. Ensure clarity about make projects different from one another.
+* List person-months for each year that you'll receive salary for each grant (based on original budget)
+* Overall objectives: Provide short description. Be sure to clarify how projects are different from one another.
 * There should be no potential overlap
 
 ## Collaborations and Other Affiliations (COA) Template
