@@ -25,8 +25,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Important to list start & end dates for each entry
 * List award amount
 * List person-months for each year that you'll receive salary for each grant (based on original budget)
-* Overall objectives: Provide short description. Be sure to clarify how projects are different from one another.
-* There should be no potential overlap
+* Overall objectives: Provide short description. Be sure to clarify how projects are different from one another. There should be no potential overlap
 
 ## Collaborations and Other Affiliations (COA) Template
 * [Link here](https://www.nsf.gov/bfa/dias/policy/coa/coa_template.xlsx).
