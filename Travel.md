@@ -1,6 +1,6 @@
 # Group Travel
 
-The University defines group travel as three (3) or more employees/non-employees traveling to the same location for the same official University business. Read more about group travel (here)[https://www.cu.edu/psc/group-travel].
+The University defines group travel as three (3) or more employees/non-employees traveling to the same location for the same official University business. Read more about group travel [here](https://www.cu.edu/psc/group-travel).
 
 # Conference Travel
 
