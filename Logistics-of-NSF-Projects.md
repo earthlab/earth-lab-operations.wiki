@@ -13,7 +13,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Create new document, choose NSF Biosketch
 * Note: Entire biosketch limited to 3 pages
 * Add ORCID ID to link publications
-* Professional preparation: List degrees & postdoc positions chronologically (oldest to newest)
+* Professional preparation: List degrees & postdoc positions in reverse chronological order (newest to oldest)
 * Appointments: list jobs from most to least recent
 * Products: Add citations for bibliography. Choose which ones to include from list.
 * Synergistic activities: Add additional items: outreach, journal editor, board member, extra trainings (add in textbox). Can shorten this section if biosketch too long
