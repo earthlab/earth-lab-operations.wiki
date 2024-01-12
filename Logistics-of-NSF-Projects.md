@@ -20,11 +20,11 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Download PDF (bottom right). Will get error if too long.
 
 ## Current & Pending
-* List other current & future projects to show how time will be allocated
+* List current & future projects to show how your time will be allocated (to show you have the capacity for the proposed project).
 * Place of performance: Boulder (or location of your home institution)
-* Important to list start & end dates for each entry
+* List start & end dates for each entry
 * List award amount
-* List person-months for each year that you'll receive salary for each grant (based on original budget)
+* List person-months for each year that you'll receive salary for each grant (based on budget). Be sure to include this grant as pending.
 * Overall objectives: Provide short description. Be sure to clarify how projects are different from one another. 
 * Potential Overlap: Make sure there is no potential overlap.
 
