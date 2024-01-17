@@ -27,7 +27,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * List person-months for each year that you'll receive salary for each grant (based on budget). Make sure that you are not over 100% committed for each year across your current grants (doesn't matter for pending grants). Be sure to include the proposed grant as pending.
 * Overall objectives: Provide short description. Be sure to clarify how projects are different from one another. 
 * Potential Overlap: Make sure there is no potential overlap.
-*In-Kind Contributions: You do not need to fill out this section unless you have unfunded or donated time to report. Office space will be included in the facilities document submitted with the grant.
+* In-Kind Contributions: You do not need to fill out this section unless you have unfunded or donated time to report. Office space will be included in the facilities document submitted with the grant.
 
 ## Collaborations and Other Affiliations (COA) Template
 * [Link here](https://www.nsf.gov/bfa/dias/policy/coa/coa_template.xlsx).
