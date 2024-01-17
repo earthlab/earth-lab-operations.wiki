@@ -287,8 +287,8 @@ To locate the bus, follow signs in the Denver airport baggage claim area to ‘T
 _Airport shuttle services_
 
 If you would prefer to book a shuttle to/from DIA (Denver International Airport) & Boulder, there are two options:
-*Green Ride Boulder: www.greenrideboulder.com 303-997-0238
-*SuperShuttle: www.supershuttle.com 800-258-3826
+* Green Ride Boulder: [www.greenrideboulder.com](www.greenrideboulder.com) 303-997-0238
+* SuperShuttle: [www.supershuttle.com](www.supershuttle.com) 800-258-3826
 
 _Car Rentals_
 
