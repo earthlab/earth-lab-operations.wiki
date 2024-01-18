@@ -10,29 +10,33 @@ You must use SciENcv for 1 & 2. Download excel table from NSF for 3.
 Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF ID. Each person submitting needs an NSF ID!
 
 ## Biosketch
-* Create new document, choose NSF Biosketch
+* Create new document, choose "NSF Biographical Sketch"
 * Note: Entire biosketch limited to 3 pages
-* Add ORCID ID to link publications
 * Professional preparation: List degrees & postdoc positions in reverse chronological order (newest to oldest)
-* Appointments: list jobs from most to least recent
-* Products: Add citations for bibliography. Choose which ones to include from list.
-* Synergistic activities: Add additional items: outreach, journal editor, board member, extra trainings (add in textbox). Can shorten this section if biosketch too long
-* Download PDF (bottom right). Will get error if too long.
+* Appointments: list jobs from newest to oldest
+* Products: Add citations for bibliography. Link ORCID account to easily link & import publications. Choose which ones to include from the imported list.
+* Synergistic activities: Add additional items: outreach, journal editor, board member, extra trainings (add in textbox). Can shorten this section if biosketch too long.
+* Click "Download PDF" (bottom right). Will throw an error if it's too long.
 
 ## Current & Pending
 * List current & future projects to show how your time will be allocated (to show you have the capacity for the proposed project).
 * Place of performance: Boulder (or location of your home institution)
 * List start & end dates for each entry
 * List award amount
-* List person-months for each year that you'll receive salary for each grant (based on budget). Make sure that you are not over 100% committed for each year across your current grants (doesn't matter for pending grants). Be sure to include the proposed grant as pending.
+* List person-months for each year that you'll receive salary for each grant (based on budget). Make sure that you are not over 100% committed for each year across your current grants (doesn't matter for pending grants). Be sure to include the proposed grant as pending. Do NOT include past years- only include the current year and all future years of funding.
 * Overall objectives: Provide short description. Be sure to clarify how projects are different from one another. 
-* Potential Overlap: Make sure there is no potential overlap.
+* Potential Overlap: Make it clear that there is no potential overlap between projects.
 * In-Kind Contributions: You do not need to fill out this section unless you have unfunded or donated time to report. Office space will be included in the facilities document submitted with the grant.
 
 ## Collaborations and Other Affiliations (COA) Template
 * [Link here](https://www.nsf.gov/bfa/dias/policy/coa/coa_template.xlsx).
-* List all collaborators for past 48 months (co-authors & co-proposal writers)
-* Submit as filled-in Excel file
+* **Make sure all names are listed as last name first (Last name, First name, Middle Initial)!**
+* Table 1: List your current organizational affiliation and other affiliations you've had in the past 12 months.
+* Table 2: List any family or business connections that would prevent someone from being a reviewer for you. Use the drop-down option in the first column to select "R". 
+* Table 3: List your PhD advisors and PhD thesis advisees. Be sure to use the drop-down option in the first column to specify advisor (G) or advisee (T).
+* Table 4: This is usually the longest table. List all co-authors (book, manuscripts, abstracts) and collaborators (on funded awards, graduate research, projects) that you've had over the past 48 months. **Be sure to use the drop-down option in the first column to specify co-author (A) or collaborator (C) for every row.**
+* Table 5: List editorial board, editor-in chief, and co-editors with whom you've interacted in the last 24 months. Use the drop-down option in the first column to select "E".
+* Submit this document as filled-in Excel file
 
 
 
