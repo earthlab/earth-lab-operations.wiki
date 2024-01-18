@@ -22,9 +22,10 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Create new document, choose "NSF Current and Pending (Other) Support"
 * Goal: List current & future projects to show how your time will be allocated (to show you have the capacity for the proposed project).
 * Place of performance: Boulder (or location of your home institution)
-* List start & end dates for each entry
-* List award amount
-* List person-months for each year that you'll receive salary for each grant (based on budget). Make sure that you are not over 100% committed for each year across your current grants (doesn't matter for pending grants). Be sure to include the proposed grant as pending. Do NOT include past years- only include the current year and all future years of funding.
+* List **exact** title for each current or pending grant/proposal
+* List start & end dates for each
+* List **exact** award amount for each
+* For each entry, list person-months for each year that you'll receive salary for each grant (based on budget). Make sure that you are not over 100% committed for each year across your current grants (doesn't matter for pending grants). Be sure to include the proposed grant as pending. Do NOT include past years- only include the current year and all future years of funding.
 * Overall objectives: Provide short description. Be sure to clarify how projects are different from one another. 
 * Potential Overlap: Make it clear that there is no potential overlap between projects.
 * In-Kind Contributions: You do not need to fill out this section unless you have unfunded or donated time to report. Office space will be included in the facilities document submitted with the grant.
