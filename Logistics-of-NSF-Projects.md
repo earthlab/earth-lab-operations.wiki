@@ -15,11 +15,12 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Professional preparation: List degrees & postdoc positions in reverse chronological order (newest to oldest)
 * Appointments: list jobs from newest to oldest
 * Products: Add citations for bibliography. Link ORCID account to easily link & import publications. Choose which ones to include from the imported list.
-* Synergistic activities: Add additional items: outreach, journal editor, board member, extra trainings (add in textbox). Can shorten this section if biosketch too long.
+* Synergistic activities: Add up to 5 additional items: outreach, journal editor, board member, extra trainings (add in textbox). Can shorten this section if biosketch too long.
 * Click "Download PDF" (bottom right). Will throw an error if it's too long.
 
 ## Current & Pending
-* List current & future projects to show how your time will be allocated (to show you have the capacity for the proposed project).
+* Create new document, choose "NSF Current and Pending (Other) Support"
+* Goal: List current & future projects to show how your time will be allocated (to show you have the capacity for the proposed project).
 * Place of performance: Boulder (or location of your home institution)
 * List start & end dates for each entry
 * List award amount
@@ -27,6 +28,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Overall objectives: Provide short description. Be sure to clarify how projects are different from one another. 
 * Potential Overlap: Make it clear that there is no potential overlap between projects.
 * In-Kind Contributions: You do not need to fill out this section unless you have unfunded or donated time to report. Office space will be included in the facilities document submitted with the grant.
+* Click "Download PDF" (bottom right)
 
 ## Collaborations and Other Affiliations (COA) Template
 * [Link here](https://www.nsf.gov/bfa/dias/policy/coa/coa_template.xlsx).
