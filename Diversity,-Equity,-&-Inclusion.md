@@ -4,7 +4,8 @@ Visit the links below to learn more about our vision and commitment to DEI.
 https://cires.colorado.edu/dei 
 
 ### Inside CIRES DEI page: 
-https://insidecires.colorado.edu/dei/index.php
+https://insidecires.colorado.edu/dei/index.php 
+(must be logged in to InsideCIRES to view)
 
 
 ### Upcoming DEI Event
