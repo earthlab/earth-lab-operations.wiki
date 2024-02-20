@@ -111,6 +111,8 @@ Rooms on CU Campus can be reserved through the [EMS system](https://ems.colorado
 
 **Potentially useful rooms near Earth Lab**
 
+SEEC Lactation room: S120, first floor
+
 3rd Floor
 * C325 - no windows, whiteboard wall. Max Capacity: 14
 * C315 - no windows, whiteboard, doesn't seem to be reservable in EMS. Max Capacity: 14
