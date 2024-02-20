@@ -117,15 +117,16 @@ Rooms on CU Campus can be reserved through the [EMS system](https://ems.colorado
 
 2nd Floor
 * S249 - Nice room, view of mountains, small whiteboard. Max Capacity: 12
-* S240 - Smaller room, whiteboard. Max Capacity: 8
+* S240 - Smaller room, whiteboard, no windows. Max Capacity: 8
 * S228 - Sievers Room, fancy, nice view, attached kitchen with sliding doors for food drop-off. Max Capacity: 47
-* S225 - Larger room, whiteboard. Max Capacity: 24
-* S221 - Small room, no whiteboard. Max Capacity: 8
+* S225 - Larger room, whiteboard, no windows. Max Capacity: 24
+* S221 - Small room, no whiteboard, no windows. Max Capacity: 8
+* S243 - Smaller room, no whiteboard, no windows, awkwardly in INSTAAR office space
 
-1st Floor -May be available
-* S149 - Max Capacity: 16
-* S127 - Max Capacity: 24
-* S124 - Max Capacity: 12
+1st Floor - May be available
+* S149 - Whiteboard, windows, nice view of mountains. Max Capacity: 16
+* S127 - Whiteboard, no windows. Max Capacity: 24
+* S124 - Whiteboard, no windows. Max Capacity: 12
 
 **Useful links**
 * [SEEC Building Maps](https://seec.colorado.edu/getting-here/building-maps) (these can be useful to print out and highlight so that participants can find assigned rooms)
