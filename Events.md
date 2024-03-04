@@ -163,6 +163,17 @@ The CU International Tax Office, in compliance with the IRS policies, may determ
 
 Additionally, when seeking applicants for working groups or workshops that have participant support, **ensure that there is a question asking whether the individual is a CU employee (Y/N)**; covering costs for CU employees is problematic and difficult and should be avoided!
 
+Suggested event application questions to help streamline funding include:
+* Are you a CU employee (Y/N)
+* Are you a US citizen or permanent resident?
+* If you answered 'No' to the US citizen/permanent resident question, please select your SPECIFIC visa type below:(add all options)
+* If you answered 'No' to the US citizen/permanent resident question, please select the US IRS definition below that best describes you. Links for relevant tests or documents mentioned in the options:
+[Substantial Presence Test](https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test);
+[Green Card Test](https://www.irs.gov/individuals/international-taxpayers/us-tax-residency-green-card-test);
+[IRS Publication 519, U.S. Tax Guide for Aliens](https://www.irs.gov/forms-pubs/about-publication-519);
+  * I am not a U.S. citizen and DO NOT meet either the Substantial Presence Test or the Green Card Test described in IRS Publication 519, U.S. Tax Guide for Aliens. (i.e., by US IRA definitions I am a 'nonresident alien' or NRA)
+  * I am not a U.S. citizen and DO meet either the Substantial Presence Test or the Green Card Test described in IRS Publication 519, U.S. Tax Guide for Aliens. (i.e., by US IRA definitions I am a 'resident alien' or RA)
+
 
 <html>
 <body>
