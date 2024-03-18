@@ -135,9 +135,15 @@ SEEC Lactation room: S120, first floor
 * [CU Boulder Interactive Map](https://www.colorado.edu/map)
 
 # Cyberinfrastructure
-Coordinate with the Earth Lab Analytics Hub team to set up cyberinfrastructure for your event. Do this far in advance of the event to allow time for module teachings and event coordinators to familiarize themselves with the interface and ensure that all code works smoothly on the infrastructure.
+Coordinate with the Earth Lab Analytics Hub / ESIIL team to set up cyberinfrastructure for your event. Do this far in advance of the event to allow time for module teachings and event coordinators to familiarize themselves with the interface and ensure that all code works smoothly on the infrastructure.
 
 Note that you may need to have a new container made for your event, which should contain all packages that you expect to need (or participants to want). All packages should be tested in both Python AND R prior to the event, as package failure can create large bottlenecks in the event agenda.
+
+# Hackathons
+
+If you will be having participants push to or pull from a GitHub repo, it is recommended to collect GitHub usernames IN THE APPLICATION PHASE! This would force everyone to ensure they have an account prior to the event, and a GitHub team can then be made without having to collect these from participants.
+
+Alternatively, you could have a post-acceptance survey that requests participant GitHub and CyVerse usernames to demonstrate that they have made the accounts.
 
 # Applicant evaluation
 To ensure equity, applicants should be evaluated using a rubric signed off on by the team lead. Here is an [example](https://docs.google.com/document/d/1t7pLwDOTuWKeLSeod9hpvQsx1kPfuWrzORyZRx1X2tM/edit?usp=sharing) of the evaluation criteria used for the NEON Science Summit.
