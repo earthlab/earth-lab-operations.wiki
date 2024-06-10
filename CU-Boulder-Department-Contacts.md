@@ -1,0 +1,21 @@
+# Relevant contacts across CU Boulder for Earth Lab associates
+
+## Academic department contacts for student outreach
+* Geography Department
+   * Graduate program coordinator: Karen Weingarten, [karen.weingarten@colorado.edu](mailto:karen.weingarten@colorado.edu)
+   * Undergraduate program coordinator: Gabriela Sales, [Gabriela.Sales@colorado.edu](mailto:Gabriela.Sales@colorado.edu)
+
+* EBIO Department
+   * Academic operations: Jennifer Kinion, [jennifer.kinion@colorado.edu](mailto:jennifer.kinion@colorado.edu)
+   * Graduate program coordinator: Stephanie Anguiano-Zarate, [Stephanie.Anguiano-Zarate@colorado.edu](mailto:Stephanie.Anguiano-Zarate@colorado.edu)
+   * EBIO undergrad general email: [ebioundergrad@colorado.edu](mailto:ebioundergrad@colorado.edu)
+
+* ENVS Department
+   * Grad & Undergrad Program Coordinator: Amie Redding, [amie.redding@colorado.edu](mailto:amie.redding@colorado.edu)
+   * ENVS general email:
+ [envstudies@colorado.edu](mailto:envstudies@colorado.edu)
+
+* Geology Department
+   * General geology email: [geoupa@colorado.edu](mailto:geoupa@colorado.edu)
+
+* MENV Department
