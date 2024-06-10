@@ -14,13 +14,13 @@ Will this person need access to their @colorado.edu email address and CU systems
 ## Person of Interest (POI)
 A POI status doesn’t require any documents or a background check. Only works if the affiliation will be temporary.
 
-Email CIRES HR and provide relevant info - CIRES HR may need signatures on documents such as Terms of Affiliation agreement and Export Controls review/ Export Compliance agreement, which they will supply if needed. 
+Email CIRES HR (cireshr@colorado.edu) and ask for help establishing POI status for someone. Provide relevant info - CIRES HR may need signatures on documents such as Terms of Affiliation agreement and Export Controls review/ Export Compliance agreement, which they will supply if needed. 
 
 
 ## Research Affiliate
 Must have a faculty sponsor. Required documents include a Terms of Affiliation agreement and a CU position checklist. The person also needs a new CU background check before CU will approve the appointment. 
 
-Email CIRES HR and ask for help starting a Research Affiliate appointment. They will route a couple documents for signatures to complete the appointment (signed by the affiliate, their CIRES sponsor, CIRES HR Director, and CU Research Faculty HR). 
+Email CIRES HR (cireshr@colorado.edu) and ask for help starting a Research Affiliate appointment. They will route a couple documents for signatures to complete the appointment (signed by the affiliate, their CIRES sponsor, CIRES HR Director, and CU Research Faculty HR). 
 
 Detailed Instructions: 
 https://www.colorado.edu/hr/research-faculty#research_affiliate_job_code_1315-1091
