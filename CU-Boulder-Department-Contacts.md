@@ -13,6 +13,7 @@
 * ENVS Department
    * Grad & Undergrad Program Coordinator: Amie Redding, [amie.redding@colorado.edu](mailto:amie.redding@colorado.edu)
    * ENVS general email: [envstudies@colorado.edu](mailto:envstudies@colorado.edu)
+   * ENVS student digests (undergrad & grad): https://www.colorado.edu/envs/news/students
 
 * Geology Department
    * General geology email: [geoupa@colorado.edu](mailto:geoupa@colorado.edu)
