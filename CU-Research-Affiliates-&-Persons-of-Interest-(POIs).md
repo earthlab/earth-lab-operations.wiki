@@ -8,13 +8,26 @@ Within the last couple of years, the university created a new classification for
 
 
 ## Things to consider
+
+### Length of access
 Will this person need access to their @colorado.edu email address and CU systems indefinitely? Or just during the transition period as they start their new position and close out some research projects/publications for X amount of time? The email and system access for either option are pretty similar.
+
+### Turnaround time
+POIs are relatively quick, as they do not require a background check
+
+A week is a good estimate for a Research Affiliate, depending on how long the background check takes.
+
 
 # Process
 ## Person of Interest (POI)
 A POI status doesn’t require any documents or a background check. Only works if the affiliation will be temporary.
 
-Email CIRES HR (cireshr@colorado.edu) and ask for help establishing POI status for someone. Provide relevant info - CIRES HR may need signatures on documents such as Terms of Affiliation agreement and Export Controls review/ Export Compliance agreement, which they will supply if needed. 
+Email CIRES HR (cireshr@colorado.edu) and ask for help establishing POI status for someone.
+
+Provide the following information, or ask for the "Add Person of Interest Worksheet" for the POI to fill out. (If you go with the worksheet, note that POI does NOT need to enter social security number).
+* Name
+* Email address
+* Reason for affiliation
 
 
 ## Research Affiliate
