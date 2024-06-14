@@ -24,7 +24,7 @@ A POI status doesn’t require any documents or a background check. Only works i
 
 Email CIRES HR (cireshr@colorado.edu) and ask for help establishing POI status for someone.
 
-Provide the following information, or ask for the "Add Person of Interest Worksheet" for the POI to fill out. (If you go with the worksheet, note that POI does NOT need to enter social security number).
+Provide the following information, or download the "[Add Person of Interest Worksheet](https://o365coloradoedu.sharepoint.com/:b:/r/sites/CIRES-EarthLab/Shared%20Documents/General/Forms%20%26%20Paperwork/add-person-interest-poi-worksheet.pdf?csf=1&web=1&e=XjXw2b)?csf=1&web=1&e=XjXw2b)" for the POI to fill out. (If you go with the worksheet, note that POI does NOT need to enter social security number).
 * Name
 * Email address
 * Reason for affiliation
