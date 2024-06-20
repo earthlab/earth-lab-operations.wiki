@@ -6,7 +6,7 @@ An NSF proposal requires four documents for each person:
 3) Conflict of Interest
 4) Synergistic Activities
 
-You must use SciENcv for 1 & 2. Download excel table from NSF for 3. See the [NSF website](https://new.nsf.gov/funding/senior-personnel-documents) for more information.
+You must use SciENcv for 1 & 2. Download excel template from NSF for 3 and submit as excel doc. Download Word template for 4 and save/submit as PDF. See the [NSF website](https://new.nsf.gov/funding/senior-personnel-documents) for more information.
 
 Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF ID. Each person submitting needs an NSF ID!
 
@@ -16,7 +16,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Professional preparation: List degrees & postdoc positions in reverse chronological order (newest to oldest)
 * Appointments: list jobs from newest to oldest
 * Products: Add citations for bibliography. Link ORCID account to easily link & import publications. Choose which ones to include from the imported list.
-* [New version (5/2024) of biosketch no longer includes "synergistic activities". That's a separate document instead (see below).]
+* [New version (May 2024) of biosketch no longer includes "synergistic activities". It's included as a separate document instead (see below).]
 * Click "Download PDF" (bottom right). Will throw an error if it's too long.
 
 ## Current & Pending
