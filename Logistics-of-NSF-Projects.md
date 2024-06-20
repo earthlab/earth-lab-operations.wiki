@@ -12,7 +12,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 
 ## Biosketch
 * Create new document, choose "NSF Biographical Sketch"
-* Note: Entire biosketch limited to 3 pages
+* Note: AS of May 2024, there is no longer a page limit for biosketches
 * Professional preparation: List degrees & postdoc positions in reverse chronological order (newest to oldest)
 * Appointments: list jobs from newest to oldest
 * Products: Add citations for bibliography. Link ORCID account to easily link & import publications. Choose which ones to include from the imported list.
