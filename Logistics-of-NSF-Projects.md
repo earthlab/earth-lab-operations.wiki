@@ -12,7 +12,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 
 ## Biosketch
 * Create new document, choose "NSF Biographical Sketch"
-* Note: AS of May 2024, there is no longer a page limit for biosketches
+* Note: As of May 2024, there is no longer a page limit for biosketches
 * Professional preparation: List degrees & postdoc positions in reverse chronological order (newest to oldest)
 * Appointments: list jobs from newest to oldest
 * Products: Add citations for bibliography. Link ORCID account to easily link & import publications. Choose which ones to include from the imported list.
@@ -43,7 +43,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Submit this document as filled-in Excel file
 
 ## Synergistic Acvtivities
-* Complete this template in Word and then save it as a PDF.
+* Complete [this template](/earthlab/earth-lab-operations/blob/main/docs/NSF%20Synergistic%20Activities%20Template.docx) in Word (click "view raw" to download) and then save it as a PDF.
 * No longer that 1 page with 5 activities
 * Directions from NSF: "Each individual identified as a senior/key person must provide a document of up to one-page that includes a list of up to five distinct examples that demonstrates the broader impact of the individual's professional and scholarly activities that focus on the integration and transfer of knowledge as well as its creation... Examples may include, among others: innovations in teaching and training; contributions to the science of learning; development and/or refinement of research tools; computation methodologies and algorithms for problem-solving; development of databases to support research and education; broadening the participation of groups underrepresented in STEM; participation in international research collaborations; participation in national and/or international standards development efforts; and service to the scientific and engineering community outside of the individual's immediate organization."
 
