@@ -1,11 +1,12 @@
 # Submitting NSF Proposals
 
-An NSF proposal requires three documents for each person:
+An NSF proposal requires four documents for each person:
 1) Biosketch
 2) Current & Pending
 3) Conflict of Interest
+4) Synergistic Activities
 
-You must use SciENcv for 1 & 2. Download excel table from NSF for 3.
+You must use SciENcv for 1 & 2. Download excel table from NSF for 3. See the [NSF website](https://new.nsf.gov/funding/senior-personnel-documents) for more information.
 
 Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF ID. Each person submitting needs an NSF ID!
 
@@ -15,7 +16,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Professional preparation: List degrees & postdoc positions in reverse chronological order (newest to oldest)
 * Appointments: list jobs from newest to oldest
 * Products: Add citations for bibliography. Link ORCID account to easily link & import publications. Choose which ones to include from the imported list.
-* Synergistic activities: Add up to 5 additional items: outreach, journal editor, board member, extra trainings (add in textbox). Can shorten this section if biosketch too long.
+* [New version (5/2024) of biosketch no longer includes "synergistic activities". That's a separate document instead (see below).]
 * Click "Download PDF" (bottom right). Will throw an error if it's too long.
 
 ## Current & Pending
@@ -41,6 +42,10 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Table 5: List editorial board, editor-in chief, and co-editors with whom you've interacted in the last 24 months. Use the drop-down option in the first column to select "E".
 * Submit this document as filled-in Excel file
 
+## Synergistic Acvtivities
+* Complete this template in Word and then save it as a PDF.
+* No longer that 1 page with 5 activities
+* Directions from NSF: "Each individual identified as a senior/key person must provide a document of up to one-page that includes a list of up to five distinct examples that demonstrates the broader impact of the individual's professional and scholarly activities that focus on the integration and transfer of knowledge as well as its creation... Examples may include, among others: innovations in teaching and training; contributions to the science of learning; development and/or refinement of research tools; computation methodologies and algorithms for problem-solving; development of databases to support research and education; broadening the participation of groups underrepresented in STEM; participation in international research collaborations; participation in national and/or international standards development efforts; and service to the scientific and engineering community outside of the individual's immediate organization."
 
 
 # NSF Reporting
