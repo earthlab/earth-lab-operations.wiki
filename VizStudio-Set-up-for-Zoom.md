@@ -1,6 +1,6 @@
 How to set up VizStudio, S372 A/B for a presentation or zoom
 
-View Full PDF with images [here.](https://o365coloradoedu.sharepoint.com/:b:/s/CIRES-EarthLab/EQuV0lNn0AhDnAevSjSsafsB53_v6NK5VcrT0WEeI6Zu_w?e=3pTU7h)
+View Full PDF with images [here.](https://o365coloradoedu.sharepoint.com/:b:/s/CIRES-EarthLab/EQZmZp1kO2tGodHyF6T84YQBvFuayUDBFFwTH67ujiZYpA?e=cQzjlA)
 * Earth Lab Team may use Earth Lab laptop
 * Can use personal/guest speaker's laptop which may require additional set up & adaptors
 
@@ -10,7 +10,7 @@ View Full PDF with images [here.](https://o365coloradoedu.sharepoint.com/:b:/s/C
 * Click HDMI A box (left-hand top) – Front big screens should turn on
 2. Connect HDMI cord to adaptor, Connect adaptor to laptop
 * Thick black HDMI cord (is plugged into the wall centered under the screen).
-* Adaptor is a black ‘Dell’ circle that is chained to the podium
+* There is a black ‘Dell’ adaptor that is chained to the podium. This Dell adapter does not work with newer Macs (non-Intel, M1/M2/M3). 
 
 3. Connect gray audio/visual cord to the same adaptor or directly to computer
 * Long USB gray cord. (Is running along the table & back wall under a cable cover next to green thick cord.)
