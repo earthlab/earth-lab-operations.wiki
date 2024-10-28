@@ -11,7 +11,8 @@
    * EBIO undergrad general email: [ebioundergrad@colorado.edu](mailto:ebioundergrad@colorado.edu)
 
 * ENVS Department
-   * Undergrad and Graduate program coordinator: Bobbie Bryant, [bobbie.jones@colorado.edu](mailto:bobbie.jones@colorado.edu)
+   * Undergrad program coordinator: Bobbie Bryant, [bobbie.jones@colorado.edu](mailto:bobbie.jones@colorado.edu)
+   * Assistant director of graduate student success and community: Michelle Cadena, [ michelle.cadena@colorado.edu](michelle.cadena@colorado.edu)
    * ENVS general email: [envstudies@colorado.edu](mailto:envstudies@colorado.edu)
    * ENVS general graduate program email: [envsgrad@colorado.edu](mailto:envsgrad@colorado.edu)
    * ENVS student digests (undergrad & grad): https://www.colorado.edu/envs/news/students. Send announcements to [envsmajors@colorado.edu](mailto:envsmajors@colorado.edu) (Undergrad Digest) and/or [envsgrad@colorado.edu](mailto:envsgrad@colorado.edu) (Graduate Digest)
