@@ -22,3 +22,6 @@
 
 * MENV Department
    * Graduate program coordinator: Bobbie Bryant, [bobbie.jones@colorado.edu](mailto:bobbie.jones@colorado.edu)
+
+* Computer Science
+   * Graduate Program Specialist: Daniel Adams, [Daniel.Adams-3@colorado.edu](Daniel.Adams-3@colorado.edu); Meagan Miller [meagan.miller@colorado.edu](meagan.miller@colorado.edu); Natawsha Mitchell [natawsha.mitchell@colorado.edu](natawsha.mitchell@colorado.edu)
