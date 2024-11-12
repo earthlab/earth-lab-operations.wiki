@@ -24,6 +24,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Goal: List current & future projects to show how your time will be allocated (to show you have the capacity for the proposed project).
 * Place of performance: Boulder (or location of your home institution)
 * List **exact** title for each current or pending grant/proposal
+* **Be sure to include the current proposal you're submitting and list it as "pending"**
 * List start & end dates for each
 * List **exact** award amount for each
 * For each entry, list person-months for each year that you'll receive salary for each grant (based on budget). Make sure that you are not over 100% committed for each year across your current grants (doesn't matter for pending grants). Be sure to include the proposed grant as pending. Do NOT include past years- only include the current year and all future years of funding.
@@ -33,7 +34,8 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Click "Download PDF" (bottom right)
 
 ## Collaborations and Other Affiliations (COA) Template
-* [Link here](https://www.nsf.gov/bfa/dias/policy/coa/coa_template.xlsx).
+* [Template link here](https://www.nsf.gov/bfa/dias/policy/coa/coa_template.xlsx).
+* You can use this third-party [tool](http://bib.experiments.kordinglab.com/nsf-coa) to get a list of all your co-authors on publications over the past 48 months (be sure to review for accuracy).
 * **Make sure all names are listed as last name first (Last name, First name, Middle Initial)!**
 * Table 1: List your current organizational affiliation and other affiliations you've had in the past 12 months.
 * Table 2: List any family or business connections that would prevent someone from being a reviewer for you. Use the drop-down option in the first column to select "R". 
@@ -42,7 +44,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Table 5: List editorial board, editor-in chief, and co-editors with whom you've interacted in the last 24 months. Use the drop-down option in the first column to select "E".
 * Submit this document as filled-in Excel file
 
-## Synergistic Acvtivities
+## Synergistic Activities
 * Complete [this template](/earthlab/earth-lab-operations/blob/main/docs/NSF%20Synergistic%20Activities%20Template.docx) in Word (click "view raw" to download) and then save it as a PDF.
 * No longer that 1 page with 5 activities
 * Directions from NSF: "Each individual identified as a senior/key person must provide a document of up to one-page that includes a list of up to five distinct examples that demonstrates the broader impact of the individual's professional and scholarly activities that focus on the integration and transfer of knowledge as well as its creation... Examples may include, among others: innovations in teaching and training; contributions to the science of learning; development and/or refinement of research tools; computation methodologies and algorithms for problem-solving; development of databases to support research and education; broadening the participation of groups underrepresented in STEM; participation in international research collaborations; participation in national and/or international standards development efforts; and service to the scientific and engineering community outside of the individual's immediate organization."
