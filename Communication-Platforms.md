@@ -22,7 +22,8 @@ We also have listservs to send broad announcements out to the larger Earth Lab a
 
 
 
-# Relevant contacts across CU Boulder for Earth Lab associates (for event/hiring advertisements)
+# Relevant contacts across CU Boulder
+_(For broad event/hiring advertisements)_
 
 ## Academic department contacts for student outreach
 * Geography Department
