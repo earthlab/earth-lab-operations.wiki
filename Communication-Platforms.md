@@ -1,7 +1,7 @@
 # Earth Lab/ESIIL Slack and Listservs
 
 ## Slack
-**"Earth Lab" Slack:** All Earth Lab and ESIIL members (who are local) are part of this workspace. Use the #general channel to communicate with the entire team. The intention is to keep this workspace for internal communication - please don't invite people outside our team to this group.
+**"Earth Lab" Slack:** All Earth Lab and ESIIL members (who are local) are part of this workspace. Use the **#general channel** to communicate with the entire team. The intention is to keep this workspace for internal communication - please don't invite people outside our team to this group.
 
 **"ESIIL Network" Slack:** This is a slack workspace for the growing ESIIL network (>200 members). It includes ESIIL staff, postdocs, as well as members of the broader ESIIL community. Please be aware that when you post to the #general channel, everyone can see that post. There is a private **#esiil-team channel** that includes all ESIIL staff and postdocs (local and remote) that you can use to communicate with just the ESIIL internal team. 
 
