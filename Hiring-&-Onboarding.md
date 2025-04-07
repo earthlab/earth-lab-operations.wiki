@@ -52,3 +52,7 @@ Earth Lab uses cloud and high-performance computing resources to enable scalable
 - [Post-doctoral Scholar Expectations and Contributions at Earth Lab](https://docs.google.com/document/d/1ri8oo-R75hwzL6VwGb8hUxy9gRHQoAg1wSW3S0eG8rA/edit)
 
 
+# Onboarding undergrads
+
+Please see this document for details about onboarding undergraduate researchers.
+
