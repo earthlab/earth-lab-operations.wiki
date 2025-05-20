@@ -46,7 +46,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 
 ## Synergistic Activities
 * Complete [this template](/earthlab/earth-lab-operations/blob/main/docs/NSF%20Synergistic%20Activities%20Template.docx) in Word (click "view raw" to download) and then save it as a PDF.
-* No longer that 1 page with 5 activities
+* Page limit: 1 page with 5 activities
 * Directions from NSF: "Each individual identified as a senior/key person must provide a document of up to one-page that includes a list of up to five distinct examples that demonstrates the broader impact of the individual's professional and scholarly activities that focus on the integration and transfer of knowledge as well as its creation... Examples may include, among others: innovations in teaching and training; contributions to the science of learning; development and/or refinement of research tools; computation methodologies and algorithms for problem-solving; development of databases to support research and education; broadening the participation of groups underrepresented in STEM; participation in international research collaborations; participation in national and/or international standards development efforts; and service to the scientific and engineering community outside of the individual's immediate organization."
 
 
