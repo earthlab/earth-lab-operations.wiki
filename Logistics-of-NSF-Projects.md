@@ -1,5 +1,6 @@
 # Submitting NSF Proposals
 
+## Required Co-PI/Senior Personnel Docs
 An NSF proposal requires four documents for each person:
 1) Biosketch
 2) Current & Pending
@@ -10,7 +11,7 @@ You must use SciENcv for 1 & 2. Download excel template from NSF for 3 and submi
 
 Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF ID. Each person submitting needs an NSF ID!
 
-## Biosketch
+### Biosketch
 * Create new document, choose "NSF Biographical Sketch"
 * Note: As of May 2024, there is no longer a page limit for biosketches
 * Professional preparation: List degrees & postdoc positions in reverse chronological order (newest to oldest)
@@ -19,7 +20,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * [New version (May 2024) of biosketch no longer includes "synergistic activities". It's included as a separate document instead (see below).]
 * Click "Download PDF" (bottom right). Will throw an error if it's too long.
 
-## Current & Pending
+### Current & Pending
 * Create new document, choose "NSF Current and Pending (Other) Support"
 * Goal: List current & future projects to show how your time will be allocated (to show you have the capacity for the proposed project).
 * Place of performance: Boulder (or location of your home institution)
@@ -33,7 +34,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * In-Kind Contributions: You do not need to fill out this section unless you have unfunded or donated time to report. Office space will be included in the facilities document submitted with the grant.
 * Click "Download PDF" (bottom right)
 
-## Collaborations and Other Affiliations (COA) Template
+### Collaborations and Other Affiliations (COA) Template
 * [Template link here](https://www.nsf.gov/bfa/dias/policy/coa/coa_template.xlsx).
 * You can use this third-party [tool](http://bib.experiments.kordinglab.com/nsf-coa) to get a list of all your co-authors on publications over the past 48 months (be sure to review for accuracy).
 * **Make sure all names are listed as last name first (Last name, First name, Middle Initial)!**
@@ -44,11 +45,25 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Table 5: List editorial board, editor-in chief, and co-editors with whom you've interacted in the last 24 months. Use the drop-down option in the first column to select "E".
 * Submit this document as filled-in Excel file
 
-## Synergistic Activities
+### Synergistic Activities
 * Complete [this template](/earthlab/earth-lab-operations/blob/main/docs/NSF%20Synergistic%20Activities%20Template.docx) in Word (click "view raw" to download) and then save it as a PDF.
 * Page limit: 1 page with 5 activities
 * Directions from NSF: "Each individual identified as a senior/key person must provide a document of up to one-page that includes a list of up to five distinct examples that demonstrates the broader impact of the individual's professional and scholarly activities that focus on the integration and transfer of knowledge as well as its creation... Examples may include, among others: innovations in teaching and training; contributions to the science of learning; development and/or refinement of research tools; computation methodologies and algorithms for problem-solving; development of databases to support research and education; broadening the participation of groups underrepresented in STEM; participation in international research collaborations; participation in national and/or international standards development efforts; and service to the scientific and engineering community outside of the individual's immediate organization."
 
+
+***
+
+## NEW: Research Security Training 
+_Required starting fall 2025_
+
+All principal investigators and key/senior personnel submitting new proposals to DOE from May 1, 2025 onward (and NSF in fall 2025) are required to complete the research security training within 12 months before proposals can be submitted.
+
+The training link can be [accessed here](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fshare.percipio.com%2Fcd%2FNrt5IHqsY&data=05%7C02%7Caly.krimmer%40colorado.edu%7C9090e018958946c9e5c208dd8f127dc2%7C3ded8b1b070d462982e4c0b019f46057%7C1%7C0%7C638824031810078609%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=CMunUH117TOhcQ4DBwXIQt%2BQcmHm%2BK2qTsJcy7oBBJA%3D&reserved=0).
+
+See the [CIRES blog post](https://ciresblogs.colorado.edu/cires-admin/2025/05/14/new-research-security-training-requirements-for-federal-grant-proposal-submissions/) for additional details.
+
+
+***
 
 # NSF Reporting
 
