@@ -25,7 +25,7 @@ Navigate to [SciENcv](https://www.ncbi.nlm.nih.gov/sciencv/) and log in with NSF
 * Goal: List current & future projects to show how your time will be allocated (to show you have the capacity for the proposed project).
 * Place of performance: Boulder (or location of your home institution)
 * List **exact** title for each current or pending grant/proposal
-* **Be sure to include the current proposal you're submitting and list it as "pending"**
+* **Be sure to include the current proposal you're submitting and list it as "pending". Include the words "(this proposal)" after the title.** 
 * List start & end dates for each
 * List **exact** award amount for each
 * For each entry, list person-months for each year that you'll receive salary for each grant (based on budget). Make sure that you are not over 100% committed for each year across your current grants (doesn't matter for pending grants). Be sure to include the proposed grant as pending. Do NOT include past years- only include the current year and all future years of funding.
