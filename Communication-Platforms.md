@@ -37,7 +37,7 @@ _(For broad event/hiring advertisements)_
 
 * ENVS Department
    * Undergrad program coordinator: Bobbie Bryant, [bobbie.jones@colorado.edu](mailto:bobbie.jones@colorado.edu)
-   * Assistant director of graduate student success and community: Michelle Cadena, [ michelle.cadena@colorado.edu](michelle.cadena@colorado.edu)
+   * Assistant director of graduate student success and community: Michelle Cadena, [michelle.cadena@colorado.edu](mailto:michelle.cadena@colorado.edu)
    * ENVS general email: [envstudies@colorado.edu](mailto:envstudies@colorado.edu)
    * ENVS general graduate program email: [envsgrad@colorado.edu](mailto:envsgrad@colorado.edu)
    * ENVS student digests (undergrad & grad): https://www.colorado.edu/envs/news/students. Send announcements to [envsmajors@colorado.edu](mailto:envsmajors@colorado.edu) (Undergrad Digest) and/or [envsgrad@colorado.edu](mailto:envsgrad@colorado.edu) (Graduate Digest)
@@ -49,4 +49,10 @@ _(For broad event/hiring advertisements)_
    * Graduate program coordinator: Bobbie Bryant, [bobbie.jones@colorado.edu](mailto:bobbie.jones@colorado.edu)
 
 * Computer Science
-   * Graduate Program Specialist: Daniel Adams, [Daniel.Adams-3@colorado.edu](Daniel.Adams-3@colorado.edu); Meagan Miller [meagan.miller@colorado.edu](meagan.miller@colorado.edu); Natawsha Mitchell [natawsha.mitchell@colorado.edu](natawsha.mitchell@colorado.edu)
+   * Graduate Program Specialist: Daniel Adams, [Daniel.Adams-3@colorado.edu](mailto:Daniel.Adams-3@colorado.edu); Meagan Miller [mailto:meagan.miller@colorado.edu](meagan.miller@colorado.edu); Natawsha Mitchell [natawsha.mitchell@colorado.edu](mailto:natawsha.mitchell@colorado.edu)
+
+* Math
+   * Graduate Program Assistant: Kellie Geldreich, [Kellie.Geldreich@colorado.edu](mailto:Kellie.Geldreich@colorado.edu)
+  
+
+
