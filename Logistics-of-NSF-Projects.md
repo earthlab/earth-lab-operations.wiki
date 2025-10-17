@@ -4,7 +4,7 @@
 An NSF proposal requires four documents for each person:
 1) Biosketch
 2) Current & Pending
-3) Conflict of Interest
+3) Collaborations and Other Affiliations (COA)
 4) Synergistic Activities
 
 You must use SciENcv for 1 & 2. Download excel template from NSF for 3 and submit as excel doc. Download Word template for 4 and save/submit as PDF. See the [NSF website](https://new.nsf.gov/funding/senior-personnel-documents) for more information.
