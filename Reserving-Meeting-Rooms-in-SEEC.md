@@ -1,4 +1,4 @@
-A guide for Earth Lab Research Scientists and Postdocs to reserve conference rooms in SEEC for any purpose. These rooms are particularly useful for attending video call meetings. These instructions can also be found in [this Google Doc](https://docs.google.com/document/d/11rTfRf3DU_spEz04HTR37bCHGYEU8-xD7ShNUasTjXg/edit).
+A guide for Earth Lab Research Scientists and Postdocs to reserve conference rooms in SEEC for any purpose. These instructions can also be found in [this Google Doc](https://docs.google.com/document/d/11rTfRf3DU_spEz04HTR37bCHGYEU8-xD7ShNUasTjXg/edit).
 
 Notes before booking: 
 - Be sure to mention that you're booking a room for an Earth Lab or ESIIL event. Rooms in SEEC should be free to us. 
