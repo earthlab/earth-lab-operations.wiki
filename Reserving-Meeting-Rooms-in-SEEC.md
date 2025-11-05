@@ -1,7 +1,7 @@
 A guide for Earth Lab Research Scientists and Postdocs to reserve conference rooms in SEEC for any purpose. These rooms are particularly useful for attending video call meetings. These instructions can also be found in [this Google Doc](https://docs.google.com/document/d/11rTfRf3DU_spEz04HTR37bCHGYEU8-xD7ShNUasTjXg/edit).
 
-Notes: 
-- Be sure to mention you're booking a room for an Earth Lab or ESIIL event. Rooms in SEEC should be free to us. 
+Notes before booking: 
+- Be sure to mention that you're booking a room for an Earth Lab or ESIIL event. Rooms in SEEC should be free to us. 
 - You can see pictures and descriptions of all the SEEC rooms here: https://seec.colorado.edu/resources/conference-rooms
  
 1. Navigate to https://ems.colorado.edu/
