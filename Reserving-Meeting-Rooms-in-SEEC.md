@@ -1,6 +1,4 @@
 A guide for Earth Lab Research Scientists and Postdocs to reserve conference rooms in SEEC for any purpose. These rooms are particularly useful for attending video call meetings. These instructions can also be found in [this Google Doc](https://docs.google.com/document/d/11rTfRf3DU_spEz04HTR37bCHGYEU8-xD7ShNUasTjXg/edit).
-
- Helpful how-to video from CIRES folks: https://www.youtube.com/watch?v=j6UE1DI7TuM
  
 1. Navigate to https://ems.colorado.edu/
 
