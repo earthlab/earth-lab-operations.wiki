@@ -12,6 +12,7 @@ Anyone is able to send an email to the listservs that they are members of, so fe
 * [earthlab_internal@colorado.edu](mailto:earthlab_internal@colorado.edu): Includes everyone (staff, researchers, postdocs, grad students) who works locally at Earth Lab and ESIIL (but NOT remote ESIIL staff)
 * [earthlabseec_offices@colorado.edu](mailto:earthlabseec_offices@lists.colorado.edu): Includes the same people as above, in addition to the NC CASC people with SEEC offices (everyone located in the Earth Lab, ESIIL, & NC CASC office suites)
 * [earthlabpostdocs@colorado.edu](mailto:earthlabpostdocs@lists.colorado.edu): Includes Earth Lab (only) postdocs and research scientists 
+* [earthlabstaff@colorado.edu](mailto:earthlabstaff@colorado.edu): Includes Earth Lab staff only (NOT postdocs and research scientists)
 * [esiil-extended-team@colorado.edu](mailto:esiil-extended-team@colorado.edu): Includes all of the ESIIL team (local and remote)
 
 We also have listservs to send broad announcements out to the larger Earth Lab and ESIIL communities. Please contact Alison (Earth Lab) or Rachel (ESIIL) to send announcements to those larger groups.
