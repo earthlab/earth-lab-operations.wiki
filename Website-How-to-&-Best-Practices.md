@@ -1,10 +1,6 @@
 <img width="700" alt="Home" src="https://user-images.githubusercontent.com/116755959/199325358-bc4547d5-4836-490b-8792-f18b6f8aeba5.png">
 
 # Relevant Links
-* [Blog writing sign-up sheet](https://docs.google.com/spreadsheets/d/1nka6tr1naADJZGHNcUf_n9kqyGQudDMxwrOkVpBQPIw/edit#gid=1631326218) - This is a document where you can sign up to write a blog for the Earth Lab website and see what others are writing about.
-* [Earth lab Website Drupal 8 user guide](https://docs.google.com/document/d/1hb50RSUUqu8QmMC6OZ6drD5KWsaYy_4a/edit#) - This Drupal 8 guide explains how to create pages and make edits to the Earth Lab website.
-* Analytics Hub Website Content: [Analytics Hub Website and Strategy](https://docs.google.com/document/d/1OdugKX0tviEe9rIZzKlFsYM7Rn4QmrdgrVwmSu6HV-o/edit#)
-* Analytics Hub Website To Dos: [Analytics Hub - Website To Do](https://docs.google.com/spreadsheets/d/1_Lj88yeMqa4stp3fzRFz8ARd37krQO1m4m7O0mOl7zo/edit#gid=0)
 * Tutorial Video: https://www.youtube.com/watch?v=JqZNB1ajALU
 * Drupal Site Resources Guide: [Earth Lab Drupal Site Resources - 6.1.22](https://docs.google.com/document/d/14O9WZQvWzmmfJuWecYlVjlcs_bqTtxGuroTfB45jrn0/edit)
    * Explains some specific circumstances & best practices
