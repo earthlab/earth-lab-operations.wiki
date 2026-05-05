@@ -131,18 +131,18 @@ If the account is a **management (payer) account**, you must:
 2. Delete the organization  
 3. Then close the management account  
 
-### Steps:
+Steps:
 - Go to **AWS Organizations → Accounts** and remove member accounts  
 - Ensure all services are stopped (EC2, S3, etc.)  
 - Navigate to **AWS Account Settings → Close Account**  
 - Follow prompts to confirm closure  
 
-### ⚠️ Common Pitfalls
+Common Pitfalls:
 - Accounts in **“Pending Activation”** cannot be removed  
 - Missing phone verification or billing info blocks removal  
 - These cases often require **AWS Support intervention**  
 
-### References:
+References:
 - https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_accounts_remove.html  
 - https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-closing.html  
 
