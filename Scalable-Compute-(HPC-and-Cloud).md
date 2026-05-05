@@ -119,6 +119,33 @@ Once you are connected, you are ready to launch your RStudio or Jupyter server v
 ### **Terminate an instance**
 [To totally remove an instance and all of its data, you can terminate the instance.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html)
 ***
+
+### **Closing an AWS Account**
+
+Before closing an AWS account, ensure that all active resources and services are stopped or terminated to avoid unexpected charges. This includes EC2 instances, S3 buckets, RDS databases, and any running workloads.
+
+For accounts that are part of an AWS Organization (e.g., CU Federated AWS), you must first remove the member account from the organization before it can be closed. This requires that the account is fully activated and has all required information (such as billing details and phone verification) to operate as a standalone account.
+
+If the account is a **management (payer) account**, you must:
+1. Remove or close all member accounts  
+2. Delete the organization  
+3. Then close the management account  
+
+### Steps:
+- Go to **AWS Organizations → Accounts** and remove member accounts  
+- Ensure all services are stopped (EC2, S3, etc.)  
+- Navigate to **AWS Account Settings → Close Account**  
+- Follow prompts to confirm closure  
+
+### ⚠️ Common Pitfalls
+- Accounts in **“Pending Activation”** cannot be removed  
+- Missing phone verification or billing info blocks removal  
+- These cases often require **AWS Support intervention**  
+
+### References:
+- https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_accounts_remove.html  
+- https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-closing.html  
+
 ### **Stop an instance**
 If you are done working with an instance for now, but want to return to it later, you have [the option to stop the instance and then start it again later.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html)
 While stopped, charges only accrue for disk space that is being held for the instance.
